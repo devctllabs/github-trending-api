@@ -4,7 +4,7 @@
   "period": "monthly",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python?since=monthly",
-  "observedAt": "2026-12-03T07:14:31Z",
+  "observedAt": "2026-12-04T07:54:49Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "programmingLanguage": "Python",
-      "stars": 203773,
-      "forks": 23855,
-      "starsInPeriod": 17562
+      "stars": 204165,
+      "forks": 23913,
+      "starsInPeriod": 17590
     },
     {
       "rank": 2,
@@ -24,9 +24,9 @@
       "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
       "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
       "programmingLanguage": "Python",
-      "stars": 11401,
-      "forks": 1796,
-      "starsInPeriod": 6818
+      "stars": 11904,
+      "forks": 1840,
+      "starsInPeriod": 6997
     },
     {
       "rank": 3,
@@ -34,159 +34,169 @@
       "url": "https://github.com/HKUDS/DeepTutor",
       "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/ .",
       "programmingLanguage": "Python",
-      "stars": 65256,
-      "forks": 7859,
-      "starsInPeriod": 11282
+      "stars": 65512,
+      "forks": 7878,
+      "starsInPeriod": 11071
     },
     {
       "rank": 4,
+      "fullName": "Jakeschincariol/replica-skill",
+      "url": "https://github.com/Jakeschincariol/replica-skill",
+      "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
+      "programmingLanguage": "Python",
+      "stars": 11457,
+      "forks": 2092,
+      "starsInPeriod": 4073
+    },
+    {
+      "rank": 5,
       "fullName": "sherlock-project/sherlock",
       "url": "https://github.com/sherlock-project/sherlock",
       "description": "Hunt down social media accounts by username across social networks",
       "programmingLanguage": "Python",
-      "stars": 120551,
-      "forks": 13703,
-      "starsInPeriod": 25298
+      "stars": 120888,
+      "forks": 13720,
+      "starsInPeriod": 25668
     },
     {
-      "rank": 5,
+      "rank": 6,
       "fullName": "AgriciDaniel/claude-seo",
       "url": "https://github.com/AgriciDaniel/claude-seo",
       "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
       "programmingLanguage": "Python",
-      "stars": 34326,
-      "forks": 4250,
-      "starsInPeriod": 8474
+      "stars": 34573,
+      "forks": 4334,
+      "starsInPeriod": 8402
     },
     {
-      "rank": 6,
+      "rank": 7,
       "fullName": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "programmingLanguage": "Python",
-      "stars": 33522,
-      "forks": 3323,
-      "starsInPeriod": 27436
+      "stars": 34813,
+      "forks": 3404,
+      "starsInPeriod": 28887
     },
     {
-      "rank": 7,
+      "rank": 8,
       "fullName": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "programmingLanguage": "Python",
-      "stars": 13800,
-      "forks": 1087,
-      "starsInPeriod": 9296
+      "stars": 14110,
+      "forks": 1106,
+      "starsInPeriod": 9538
     },
     {
-      "rank": 8,
+      "rank": 9,
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "programmingLanguage": "Python",
-      "stars": 157807,
-      "forks": 16629,
-      "starsInPeriod": 13831
+      "stars": 158427,
+      "forks": 16683,
+      "starsInPeriod": 13999
     },
     {
-      "rank": 9,
+      "rank": 10,
       "fullName": "anthropics/knowledge-work-plugins",
       "url": "https://github.com/anthropics/knowledge-work-plugins",
       "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
       "programmingLanguage": "Python",
-      "stars": 37548,
-      "forks": 4188,
-      "starsInPeriod": 3183
+      "stars": 37594,
+      "forks": 4190,
+      "starsInPeriod": 3101
     },
     {
-      "rank": 10,
+      "rank": 11,
       "fullName": "TauricResearch/TradingAgents",
       "url": "https://github.com/TauricResearch/TradingAgents",
       "description": "TradingAgents: Towards Agentic Finance Research",
       "programmingLanguage": "TypeScript",
-      "stars": 124491,
-      "forks": 23804,
-      "starsInPeriod": 4902
+      "stars": 124687,
+      "forks": 23839,
+      "starsInPeriod": 4689
     },
     {
-      "rank": 11,
+      "rank": 12,
       "fullName": "NVIDIA/SkillSpector",
       "url": "https://github.com/NVIDIA/SkillSpector",
       "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
       "programmingLanguage": "Python",
-      "stars": 28618,
-      "forks": 2574,
-      "starsInPeriod": 4653
+      "stars": 28739,
+      "forks": 2592,
+      "starsInPeriod": 4564
     },
     {
-      "rank": 12,
+      "rank": 13,
       "fullName": "D4Vinci/Scrapling",
       "url": "https://github.com/D4Vinci/Scrapling",
       "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
       "programmingLanguage": "Python",
-      "stars": 107746,
-      "forks": 11348,
-      "starsInPeriod": 15653
+      "stars": 107917,
+      "forks": 11371,
+      "starsInPeriod": 14050
     },
     {
-      "rank": 13,
+      "rank": 14,
       "fullName": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "programmingLanguage": "Python",
-      "stars": 79770,
-      "forks": 7319,
-      "starsInPeriod": 13425
+      "stars": 80415,
+      "forks": 7427,
+      "starsInPeriod": 14019
     },
     {
-      "rank": 14,
+      "rank": 15,
       "fullName": "AstrBotDevs/AstrBot",
       "url": "https://github.com/AstrBotDevs/AstrBot",
       "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
       "programmingLanguage": "Python",
-      "stars": 47881,
-      "forks": 3733,
-      "starsInPeriod": 2465
+      "stars": 47929,
+      "forks": 3738,
+      "starsInPeriod": 2314
     },
     {
-      "rank": 15,
+      "rank": 16,
       "fullName": "The-PR-Agent/pr-agent",
       "url": "https://github.com/The-PR-Agent/pr-agent",
       "description": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
       "programmingLanguage": "Python",
-      "stars": 16836,
-      "forks": 2272,
-      "starsInPeriod": 3000
+      "stars": 16863,
+      "forks": 2277,
+      "starsInPeriod": 2560
     },
     {
-      "rank": 16,
+      "rank": 17,
       "fullName": "harry0703/MoneyPrinterTurbo",
       "url": "https://github.com/harry0703/MoneyPrinterTurbo",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
       "programmingLanguage": "Python",
-      "stars": 147335,
-      "forks": 23783,
-      "starsInPeriod": 10533
+      "stars": 147504,
+      "forks": 23813,
+      "starsInPeriod": 9855
     },
     {
-      "rank": 17,
+      "rank": 18,
       "fullName": "blader/humanizer",
       "url": "https://github.com/blader/humanizer",
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "programmingLanguage": "Python",
-      "stars": 76411,
-      "forks": 6018,
-      "starsInPeriod": 12586
+      "stars": 76831,
+      "forks": 6052,
+      "starsInPeriod": 12604
     },
     {
-      "rank": 18,
+      "rank": 19,
       "fullName": "fastapi/fastapi",
       "url": "https://github.com/fastapi/fastapi",
       "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
       "programmingLanguage": "Python",
-      "stars": 105206,
-      "forks": 10410,
-      "starsInPeriod": 2305
+      "stars": 105242,
+      "forks": 10411,
+      "starsInPeriod": 2307
     }
   ]
 }

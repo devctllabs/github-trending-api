@@ -4,7 +4,7 @@
   "period": "monthly",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go?since=monthly",
-  "observedAt": "2026-12-03T07:14:52Z",
+  "observedAt": "2026-12-04T07:55:12Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/yetone/magpie",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "programmingLanguage": "Go",
-      "stars": 45080,
-      "forks": 4141,
-      "starsInPeriod": 17005
+      "stars": 45531,
+      "forks": 4188,
+      "starsInPeriod": 16764
     },
     {
       "rank": 2,
@@ -24,209 +24,219 @@
       "url": "https://github.com/egoist/mygo",
       "description": "Develop desktop apps with native UI or web frontend in Go",
       "programmingLanguage": "Go",
-      "stars": 7429,
-      "forks": 489,
-      "starsInPeriod": 3304
+      "stars": 7509,
+      "forks": 495,
+      "starsInPeriod": 3180
     },
     {
       "rank": 3,
+      "fullName": "jiwoochris/artex-global",
+      "url": "https://github.com/jiwoochris/artex-global",
+      "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
+      "programmingLanguage": "Go",
+      "stars": 5885,
+      "forks": 4339,
+      "starsInPeriod": 3164
+    },
+    {
+      "rank": 4,
       "fullName": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "programmingLanguage": "Go",
-      "stars": 188943,
-      "forks": 19351,
-      "starsInPeriod": 4136
+      "stars": 189051,
+      "forks": 19381,
+      "starsInPeriod": 4155
     },
     {
-      "rank": 4,
+      "rank": 5,
       "fullName": "prometheus/prometheus",
       "url": "https://github.com/prometheus/prometheus",
       "description": "The Prometheus monitoring system and time series database.",
       "programmingLanguage": "Go",
-      "stars": 68130,
-      "forks": 11088,
-      "starsInPeriod": 1665
+      "stars": 68163,
+      "forks": 11093,
+      "starsInPeriod": 1681
     },
     {
-      "rank": 5,
+      "rank": 6,
       "fullName": "docker/compose",
       "url": "https://github.com/docker/compose",
       "description": "Define and run multi-container applications with Docker",
       "programmingLanguage": "Go",
-      "stars": 39216,
-      "forks": 6084,
-      "starsInPeriod": 1742
+      "stars": 39236,
+      "forks": 6079,
+      "starsInPeriod": 1748
     },
     {
-      "rank": 6,
+      "rank": 7,
       "fullName": "getarcaneapp/arcane",
       "url": "https://github.com/getarcaneapp/arcane",
       "description": "Modern Docker Management, Designed for Everyone",
       "programmingLanguage": "Go",
-      "stars": 10797,
-      "forks": 568,
-      "starsInPeriod": 2679
+      "stars": 10821,
+      "forks": 566,
+      "starsInPeriod": 2690
     },
     {
-      "rank": 7,
+      "rank": 8,
       "fullName": "aquasecurity/trivy",
       "url": "https://github.com/aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "programmingLanguage": "Go",
-      "stars": 39985,
-      "forks": 987,
-      "starsInPeriod": 1109
+      "stars": 40019,
+      "forks": 992,
+      "starsInPeriod": 1121
     },
     {
-      "rank": 8,
+      "rank": 9,
       "fullName": "strelov1/freehire",
       "url": "https://github.com/strelov1/freehire",
       "description": "freehire — the open-source search engine for job seekers",
       "programmingLanguage": "Go",
-      "stars": 3859,
-      "forks": 411,
-      "starsInPeriod": 599
+      "stars": 3862,
+      "forks": 414,
+      "starsInPeriod": 584
     },
     {
-      "rank": 9,
+      "rank": 10,
       "fullName": "moby/moby",
       "url": "https://github.com/moby/moby",
       "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
       "programmingLanguage": "Go",
-      "stars": 72342,
-      "forks": 19382,
-      "starsInPeriod": 451
+      "stars": 72345,
+      "forks": 19379,
+      "starsInPeriod": 443
     },
     {
-      "rank": 10,
+      "rank": 11,
       "fullName": "netbirdio/netbird",
       "url": "https://github.com/netbirdio/netbird",
       "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "programmingLanguage": "Go",
-      "stars": 31486,
+      "stars": 31523,
       "forks": 1901,
-      "starsInPeriod": 973
+      "starsInPeriod": 957
     },
     {
-      "rank": 11,
+      "rank": 12,
       "fullName": "argoproj/argo-cd",
       "url": "https://github.com/argoproj/argo-cd",
       "description": "Declarative Continuous Deployment for Kubernetes",
       "programmingLanguage": "Go",
-      "stars": 24737,
-      "forks": 8145,
-      "starsInPeriod": 270
+      "stars": 24747,
+      "forks": 8156,
+      "starsInPeriod": 260
     },
     {
-      "rank": 12,
+      "rank": 13,
       "fullName": "cli/cli",
       "url": "https://github.com/cli/cli",
       "description": "GitHub’s official command line tool",
       "programmingLanguage": "Go",
-      "stars": 47449,
-      "forks": 9512,
-      "starsInPeriod": 719
+      "stars": 47483,
+      "forks": 9514,
+      "starsInPeriod": 745
     },
     {
-      "rank": 13,
+      "rank": 14,
       "fullName": "infiniflow/ragflow",
       "url": "https://github.com/infiniflow/ragflow",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "programmingLanguage": "Go",
-      "stars": 95083,
-      "forks": 11487,
-      "starsInPeriod": 1903
+      "stars": 95151,
+      "forks": 11506,
+      "starsInPeriod": 1878
     },
     {
-      "rank": 14,
+      "rank": 15,
       "fullName": "opensandbox-group/OpenSandbox",
       "url": "https://github.com/opensandbox-group/OpenSandbox",
       "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
       "programmingLanguage": "Go",
-      "stars": 18123,
-      "forks": 1770,
-      "starsInPeriod": 1765
+      "stars": 18151,
+      "forks": 1775,
+      "starsInPeriod": 1753
     },
     {
-      "rank": 15,
+      "rank": 16,
       "fullName": "gosom/google-maps-scraper",
       "url": "https://github.com/gosom/google-maps-scraper",
       "description": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.",
       "programmingLanguage": "Go",
-      "stars": 8592,
-      "forks": 1362,
-      "starsInPeriod": 1416
+      "stars": 8610,
+      "forks": 1370,
+      "starsInPeriod": 1391
     },
     {
-      "rank": 16,
+      "rank": 17,
       "fullName": "go-gitea/gitea",
       "url": "https://github.com/go-gitea/gitea",
       "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
       "programmingLanguage": "Go",
-      "stars": 59435,
-      "forks": 7465,
-      "starsInPeriod": 742
+      "stars": 59455,
+      "forks": 7464,
+      "starsInPeriod": 729
     },
     {
-      "rank": 17,
+      "rank": 18,
       "fullName": "multica-ai/multica",
       "url": "https://github.com/multica-ai/multica",
       "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
       "programmingLanguage": "Go",
-      "stars": 58903,
-      "forks": 7758,
-      "starsInPeriod": 4424
+      "stars": 59104,
+      "forks": 7789,
+      "starsInPeriod": 4459
     },
     {
-      "rank": 18,
+      "rank": 19,
       "fullName": "rclone/rclone",
       "url": "https://github.com/rclone/rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
       "programmingLanguage": "Go",
-      "stars": 61486,
-      "forks": 5800,
-      "starsInPeriod": 870
+      "stars": 61516,
+      "forks": 5807,
+      "starsInPeriod": 854
     },
     {
-      "rank": 19,
+      "rank": 20,
       "fullName": "google/osv-scanner",
       "url": "https://github.com/google/osv-scanner",
       "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
       "programmingLanguage": "Go",
-      "stars": 11694,
-      "forks": 883,
-      "starsInPeriod": 345
+      "stars": 11704,
+      "forks": 885,
+      "starsInPeriod": 340
     },
     {
-      "rank": 20,
+      "rank": 21,
       "fullName": "etcd-io/etcd",
       "url": "https://github.com/etcd-io/etcd",
       "description": "Distributed reliable key-value store for the most critical data of a distributed system",
       "programmingLanguage": "Go",
-      "stars": 52695,
-      "forks": 10645,
-      "starsInPeriod": 523
+      "stars": 52698,
+      "forks": 10650,
+      "starsInPeriod": 525
     },
     {
-      "rank": 21,
+      "rank": 22,
       "fullName": "tailscale/tailscale",
       "url": "https://github.com/tailscale/tailscale",
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "programmingLanguage": "Go",
-      "stars": 40136,
-      "forks": 3619,
-      "starsInPeriod": 1673
+      "stars": 40228,
+      "forks": 3632,
+      "starsInPeriod": 1718
     },
     {
-      "rank": 22,
+      "rank": 23,
       "fullName": "VictoriaMetrics/VictoriaMetrics",
       "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
       "description": "VictoriaMetrics: fast, cost-effective monitoring solution and time series database",
       "programmingLanguage": "Go",
-      "stars": 18290,
-      "forks": 1823,
-      "starsInPeriod": 322
+      "stars": 18314,
+      "forks": 1826,
+      "starsInPeriod": 333
     }
   ]
 }

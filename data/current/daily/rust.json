@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "observedAt": "2026-12-03T07:14:35Z",
+  "observedAt": "2026-12-04T07:54:52Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/janhq/jan",
       "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
       "programmingLanguage": "Rust",
-      "stars": 46357,
-      "forks": 3313,
-      "starsInPeriod": 29
+      "stars": 46394,
+      "forks": 3318,
+      "starsInPeriod": 25
     },
     {
       "rank": 2,
@@ -24,9 +24,9 @@
       "url": "https://github.com/oxc-project/tsrs",
       "description": "Rust port of the TypeScript 7 type checker",
       "programmingLanguage": "Rust",
-      "stars": 3558,
-      "forks": 89,
-      "starsInPeriod": 38
+      "stars": 3585,
+      "forks": 90,
+      "starsInPeriod": 30
     },
     {
       "rank": 3,
@@ -34,9 +34,9 @@
       "url": "https://github.com/malisper/pgrust",
       "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
       "programmingLanguage": "Rust",
-      "stars": 6375,
+      "stars": 6394,
       "forks": 262,
-      "starsInPeriod": 19
+      "starsInPeriod": 25
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
       "url": "https://github.com/pola-rs/polars",
       "description": "Extremely fast Query Engine for DataFrames, written in Rust",
       "programmingLanguage": "Rust",
-      "stars": 40674,
+      "stars": 40702,
       "forks": 3286,
-      "starsInPeriod": 31
+      "starsInPeriod": 37
     },
     {
       "rank": 5,
@@ -54,8 +54,8 @@
       "url": "https://github.com/t8y2/dbx",
       "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "programmingLanguage": "Rust",
-      "stars": 32271,
-      "forks": 2957,
+      "stars": 32399,
+      "forks": 2967,
       "starsInPeriod": 130
     },
     {
@@ -64,9 +64,9 @@
       "url": "https://github.com/juspay/hyperswitch",
       "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
       "programmingLanguage": "Rust",
-      "stars": 45965,
-      "forks": 6707,
-      "starsInPeriod": 10
+      "stars": 45966,
+      "forks": 6705,
+      "starsInPeriod": 12
     },
     {
       "rank": 7,
@@ -74,9 +74,9 @@
       "url": "https://github.com/lbjlaq/Antigravity-Manager",
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "programmingLanguage": "Rust",
-      "stars": 34801,
-      "forks": 3643,
-      "starsInPeriod": 97
+      "stars": 34892,
+      "forks": 3655,
+      "starsInPeriod": 88
     },
     {
       "rank": 8,
@@ -84,9 +84,9 @@
       "url": "https://github.com/SaladDay/cc-switch-cli",
       "description": "⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.",
       "programmingLanguage": "Rust",
-      "stars": 5660,
+      "stars": 5665,
       "forks": 536,
-      "starsInPeriod": 22
+      "starsInPeriod": 11
     },
     {
       "rank": 9,
@@ -94,9 +94,9 @@
       "url": "https://github.com/0xPlaygrounds/rig",
       "description": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
       "programmingLanguage": "Rust",
-      "stars": 9367,
-      "forks": 1043,
-      "starsInPeriod": 17
+      "stars": 9381,
+      "forks": 1045,
+      "starsInPeriod": 16
     },
     {
       "rank": 10,
@@ -104,9 +104,9 @@
       "url": "https://github.com/rtk-ai/rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
       "programmingLanguage": "Rust",
-      "stars": 88623,
-      "forks": 5717,
-      "starsInPeriod": 136
+      "stars": 88737,
+      "forks": 5726,
+      "starsInPeriod": 140
     },
     {
       "rank": 11,
@@ -114,9 +114,9 @@
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "programmingLanguage": "Rust",
-      "stars": 132897,
-      "forks": 21625,
-      "starsInPeriod": 297
+      "stars": 133114,
+      "forks": 21681,
+      "starsInPeriod": 263
     },
     {
       "rank": 12,
@@ -124,9 +124,9 @@
       "url": "https://github.com/perspective-dev/perspective",
       "description": "A data visualization and analytics component, especially well-suited for large and/or streaming datasets.",
       "programmingLanguage": "Rust",
-      "stars": 11980,
-      "forks": 1391,
-      "starsInPeriod": 29
+      "stars": 12018,
+      "forks": 1395,
+      "starsInPeriod": 37
     },
     {
       "rank": 13,
@@ -134,9 +134,9 @@
       "url": "https://github.com/louis-e/arnis",
       "description": "Generate any location from the real world in Minecraft with a high level of detail.",
       "programmingLanguage": "Rust",
-      "stars": 18981,
-      "forks": 1605,
-      "starsInPeriod": 24
+      "stars": 18994,
+      "forks": 1608,
+      "starsInPeriod": 16
     },
     {
       "rank": 14,
@@ -144,9 +144,9 @@
       "url": "https://github.com/wealthfolio/wealthfolio",
       "description": "A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.",
       "programmingLanguage": "Rust",
-      "stars": 9873,
-      "forks": 867,
-      "starsInPeriod": 12
+      "stars": 9884,
+      "forks": 868,
+      "starsInPeriod": 13
     },
     {
       "rank": 15,
@@ -154,9 +154,9 @@
       "url": "https://github.com/ruffle-rs/ruffle",
       "description": "A Flash Player emulator written in Rust",
       "programmingLanguage": "Rust",
-      "stars": 19031,
-      "forks": 1218,
-      "starsInPeriod": 7
+      "stars": 19038,
+      "forks": 1221,
+      "starsInPeriod": 17
     }
   ]
 }
