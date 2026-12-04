@@ -4,189 +4,179 @@
   "period": "daily",
   "language": "typescript",
   "sourceUrl": "https://github.com/trending/typescript",
-  "observedAt": "2026-12-04T07:55:26Z",
+  "observedAt": "2026-12-04T20:48:46Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
+      "fullName": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "programmingLanguage": "TypeScript",
+      "stars": 17071,
+      "forks": 1174,
+      "starsInPeriod": 222
+    },
+    {
+      "rank": 2,
+      "fullName": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "programmingLanguage": "TypeScript",
+      "stars": 31269,
+      "forks": 2545,
+      "starsInPeriod": 102
+    },
+    {
+      "rank": 3,
       "fullName": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "programmingLanguage": "TypeScript",
-      "stars": 21468,
-      "forks": 2553,
-      "starsInPeriod": 290
-    },
-    {
-      "rank": 2,
-      "fullName": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "programmingLanguage": "TypeScript",
-      "stars": 216517,
-      "forks": 11565,
-      "starsInPeriod": 966
-    },
-    {
-      "rank": 3,
-      "fullName": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "programmingLanguage": "TypeScript",
-      "stars": 16283,
-      "forks": 1859,
-      "starsInPeriod": 490
+      "stars": 21629,
+      "forks": 2613,
+      "starsInPeriod": 279
     },
     {
       "rank": 4,
-      "fullName": "toeverything/AFFiNE",
-      "url": "https://github.com/toeverything/AFFiNE",
-      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "fullName": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
       "programmingLanguage": "TypeScript",
-      "stars": 82264,
-      "forks": 6190,
-      "starsInPeriod": 446
+      "stars": 60562,
+      "forks": 4888,
+      "starsInPeriod": 156
     },
     {
       "rank": 5,
-      "fullName": "bendlang/bend",
-      "url": "https://github.com/bendlang/bend",
-      "description": "Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh",
+      "fullName": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
       "programmingLanguage": "TypeScript",
-      "stars": 26173,
-      "forks": 845,
-      "starsInPeriod": 25
+      "stars": 125014,
+      "forks": 23893,
+      "starsInPeriod": 212
     },
     {
       "rank": 6,
-      "fullName": "appwrite/appwrite",
-      "url": "https://github.com/appwrite/appwrite",
-      "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "fullName": "CopilotKit/CopilotKit",
+      "url": "https://github.com/CopilotKit/CopilotKit",
+      "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol",
       "programmingLanguage": "TypeScript",
-      "stars": 58833,
-      "forks": 5923,
-      "starsInPeriod": 59
+      "stars": 39135,
+      "forks": 4883,
+      "starsInPeriod": 22
     },
     {
       "rank": 7,
-      "fullName": "mastra-ai/mastra",
-      "url": "https://github.com/mastra-ai/mastra",
-      "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+      "fullName": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "programmingLanguage": "TypeScript",
-      "stars": 30006,
-      "forks": 3176,
-      "starsInPeriod": 27
+      "stars": 156319,
+      "forks": 10041,
+      "starsInPeriod": 2417
     },
     {
       "rank": 8,
-      "fullName": "tianma-if/edgeever",
-      "url": "https://github.com/tianma-if/edgeever",
-      "description": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
+      "fullName": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
       "programmingLanguage": "TypeScript",
-      "stars": 3954,
-      "forks": 2036,
-      "starsInPeriod": 27
+      "stars": 34908,
+      "forks": 2722,
+      "starsInPeriod": 269
     },
     {
       "rank": 9,
-      "fullName": "twentyhq/twenty",
-      "url": "https://github.com/twentyhq/twenty",
-      "description": "The open alternative to Salesforce, designed for AI.",
+      "fullName": "margelo/nitro-ui",
+      "url": "https://github.com/margelo/nitro-ui",
+      "description": "Build native iOS and Android apps with React and TypeScript.",
       "programmingLanguage": "TypeScript",
-      "stars": 61873,
-      "forks": 10290,
-      "starsInPeriod": 50
+      "stars": 1599,
+      "forks": 53,
+      "starsInPeriod": 120
     },
     {
       "rank": 10,
+      "fullName": "e2e-inc/e2e",
+      "url": "https://github.com/e2e-inc/e2e",
+      "description": "Next generation e2e testing framework for web and mobile apps.",
+      "programmingLanguage": "TypeScript",
+      "stars": 14760,
+      "forks": 831,
+      "starsInPeriod": 96
+    },
+    {
+      "rank": 11,
+      "fullName": "likec4/likec4",
+      "url": "https://github.com/likec4/likec4",
+      "description": "Visualize, collaborate, and evolve the software architecture with always actual and live diagrams from your code",
+      "programmingLanguage": "TypeScript",
+      "stars": 6438,
+      "forks": 468,
+      "starsInPeriod": 112
+    },
+    {
+      "rank": 12,
+      "fullName": "flyhero/antumi",
+      "url": "https://github.com/flyhero/antumi",
+      "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
+      "programmingLanguage": "TypeScript",
+      "stars": 888,
+      "forks": 121,
+      "starsInPeriod": 190
+    },
+    {
+      "rank": 13,
       "fullName": "hieunc229/mailflare",
       "url": "https://github.com/hieunc229/mailflare",
       "description": "Email and Workspace, open-source for Professionals and Teams",
       "programmingLanguage": "TypeScript",
-      "stars": 8634,
-      "forks": 1563,
-      "starsInPeriod": 176
-    },
-    {
-      "rank": 11,
-      "fullName": "colbymchenry/codegraph",
-      "url": "https://github.com/colbymchenry/codegraph",
-      "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
-      "programmingLanguage": "TypeScript",
-      "stars": 79524,
-      "forks": 5317,
-      "starsInPeriod": 83
-    },
-    {
-      "rank": 12,
-      "fullName": "visgl/deck.gl",
-      "url": "https://github.com/visgl/deck.gl",
-      "description": "WebGL2 powered visualization framework",
-      "programmingLanguage": "TypeScript",
-      "stars": 14863,
-      "forks": 2314,
-      "starsInPeriod": 5
-    },
-    {
-      "rank": 13,
-      "fullName": "Fission-AI/OpenSpec",
-      "url": "https://github.com/Fission-AI/OpenSpec",
-      "description": "Spec-driven development (SDD) for AI coding assistants.",
-      "programmingLanguage": "TypeScript",
-      "stars": 76378,
-      "forks": 5248,
-      "starsInPeriod": 81
+      "stars": 8682,
+      "forks": 1572,
+      "starsInPeriod": 108
     },
     {
       "rank": 14,
-      "fullName": "solidjs/solid",
-      "url": "https://github.com/solidjs/solid",
-      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "fullName": "Hao0321/Editkin",
+      "url": "https://github.com/Hao0321/Editkin",
+      "description": "Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands",
       "programmingLanguage": "TypeScript",
-      "stars": 37101,
-      "forks": 1234,
-      "starsInPeriod": 18
+      "stars": 726,
+      "forks": 92,
+      "starsInPeriod": 116
     },
     {
       "rank": 15,
-      "fullName": "NYLLON-SOFTWARE/SignuDoc",
-      "url": "https://github.com/NYLLON-SOFTWARE/SignuDoc",
-      "description": "Open-source document signature platform. Not affiliated with DocuSign.",
+      "fullName": "pmndrs/react-three-rapier",
+      "url": "https://github.com/pmndrs/react-three-rapier",
+      "description": "🤺 Rapier physics in React",
       "programmingLanguage": "TypeScript",
-      "stars": 4018,
-      "forks": 886,
-      "starsInPeriod": 44
+      "stars": 2007,
+      "forks": 160,
+      "starsInPeriod": 76
     },
     {
       "rank": 16,
-      "fullName": "croffasia/itsaplan",
-      "url": "https://github.com/croffasia/itsaplan",
-      "description": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
+      "fullName": "deepcoldy/botmux",
+      "url": "https://github.com/deepcoldy/botmux",
+      "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-streaming CLI session",
       "programmingLanguage": "TypeScript",
-      "stars": 2863,
-      "forks": 386,
-      "starsInPeriod": 23
+      "stars": 2310,
+      "forks": 526,
+      "starsInPeriod": 20
     },
     {
       "rank": 17,
-      "fullName": "anomalyco/opencode",
-      "url": "https://github.com/anomalyco/opencode",
-      "description": "The open source coding agent.",
+      "fullName": "WhiteTowerAI/ohmygame",
+      "url": "https://github.com/WhiteTowerAI/ohmygame",
+      "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.",
       "programmingLanguage": "TypeScript",
-      "stars": 230943,
-      "forks": 31550,
-      "starsInPeriod": 251
-    },
-    {
-      "rank": 18,
-      "fullName": "earendil-works/pi",
-      "url": "https://github.com/earendil-works/pi",
-      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "programmingLanguage": "TypeScript",
-      "stars": 125547,
-      "forks": 16259,
-      "starsInPeriod": 215
+      "stars": 5320,
+      "forks": 609,
+      "starsInPeriod": 282
     }
   ]
 }

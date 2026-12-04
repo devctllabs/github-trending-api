@@ -4,149 +4,159 @@
   "period": "daily",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go",
-  "observedAt": "2026-12-04T07:55:05Z",
+  "observedAt": "2026-12-04T20:48:26Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "datazip-inc/olake-go",
-      "url": "https://github.com/datazip-inc/olake-go",
-      "description": "OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc/olake. Table maintenance lives in datazip-inc/olake-fusion.",
-      "programmingLanguage": "Go",
-      "stars": 2581,
-      "forks": 379,
-      "starsInPeriod": 19
-    },
-    {
-      "rank": 2,
-      "fullName": "vxcontrol/pentagi",
-      "url": "https://github.com/vxcontrol/pentagi",
-      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
-      "programmingLanguage": "Go",
-      "stars": 35664,
-      "forks": 5816,
-      "starsInPeriod": 88
-    },
-    {
-      "rank": 3,
-      "fullName": "Tencent/LoopForge",
-      "url": "https://github.com/Tencent/LoopForge",
-      "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
-      "programmingLanguage": "Go",
-      "stars": 6296,
-      "forks": 883,
-      "starsInPeriod": 118
-    },
-    {
-      "rank": 4,
-      "fullName": "agent-substrate/substrate",
-      "url": "https://github.com/agent-substrate/substrate",
-      "description": "Agent Substrate: the core system",
-      "programmingLanguage": "Go",
-      "stars": 8764,
-      "forks": 982,
-      "starsInPeriod": 41
-    },
-    {
-      "rank": 5,
-      "fullName": "getarcaneapp/arcane",
-      "url": "https://github.com/getarcaneapp/arcane",
-      "description": "Modern Docker Management, Designed for Everyone",
-      "programmingLanguage": "Go",
-      "stars": 10821,
-      "forks": 566,
-      "starsInPeriod": 27
-    },
-    {
-      "rank": 6,
-      "fullName": "multica-ai/multica",
-      "url": "https://github.com/multica-ai/multica",
-      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
-      "programmingLanguage": "Go",
-      "stars": 59104,
-      "forks": 7789,
-      "starsInPeriod": 164
-    },
-    {
-      "rank": 7,
-      "fullName": "opensandbox-group/OpenSandbox",
-      "url": "https://github.com/opensandbox-group/OpenSandbox",
-      "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
-      "programmingLanguage": "Go",
-      "stars": 18151,
-      "forks": 1775,
-      "starsInPeriod": 22
-    },
-    {
-      "rank": 8,
-      "fullName": "nats-io/nats-server",
-      "url": "https://github.com/nats-io/nats-server",
-      "description": "High-Performance server for NATS.io, the cloud and edge native messaging system.",
-      "programmingLanguage": "Go",
-      "stars": 21312,
-      "forks": 2083,
-      "starsInPeriod": 26
-    },
-    {
-      "rank": 9,
-      "fullName": "gastownhall/beads",
-      "url": "https://github.com/gastownhall/beads",
-      "description": "Beads - A memory upgrade for your coding agent",
-      "programmingLanguage": "Go",
-      "stars": 29371,
-      "forks": 1978,
-      "starsInPeriod": 36
-    },
-    {
-      "rank": 10,
       "fullName": "jiwoochris/artex-global",
       "url": "https://github.com/jiwoochris/artex-global",
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "programmingLanguage": "Go",
-      "stars": 5885,
-      "forks": 4339,
-      "starsInPeriod": 135
+      "stars": 5950,
+      "forks": 4365,
+      "starsInPeriod": 203
     },
     {
-      "rank": 11,
-      "fullName": "TencentCloud/CubeSandbox",
-      "url": "https://github.com/TencentCloud/CubeSandbox",
-      "description": "Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.",
+      "rank": 2,
+      "fullName": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
       "programmingLanguage": "Go",
-      "stars": 13553,
-      "forks": 1258,
+      "stars": 5701,
+      "forks": 197,
       "starsInPeriod": 15
     },
     {
-      "rank": 12,
-      "fullName": "Autumn-27/ScopeSentry",
-      "url": "https://github.com/Autumn-27/ScopeSentry",
-      "description": "ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive information discovery, vulnerability scanning, distributed nodes",
+      "rank": 3,
+      "fullName": "Wei-Shaw/sub2api",
+      "url": "https://github.com/Wei-Shaw/sub2api",
+      "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
       "programmingLanguage": "Go",
-      "stars": 2797,
-      "forks": 768,
+      "stars": 47017,
+      "forks": 10245,
+      "starsInPeriod": 43
+    },
+    {
+      "rank": 4,
+      "fullName": "Asymptote-Labs/agent-beacon",
+      "url": "https://github.com/Asymptote-Labs/agent-beacon",
+      "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+      "programmingLanguage": "Go",
+      "stars": 3974,
+      "forks": 350,
+      "starsInPeriod": 107
+    },
+    {
+      "rank": 5,
+      "fullName": "project-zot/zot",
+      "url": "https://github.com/project-zot/zot",
+      "description": "zot - A scale-out production-ready vendor-neutral OCI-native container image/artifact registry (purely based on OCI Distribution Specification)",
+      "programmingLanguage": "Go",
+      "stars": 3127,
+      "forks": 321,
+      "starsInPeriod": 6
+    },
+    {
+      "rank": 6,
+      "fullName": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "programmingLanguage": "Go",
+      "stars": 30582,
+      "forks": 7952,
       "starsInPeriod": 12
     },
     {
-      "rank": 13,
-      "fullName": "egoist/mygo",
-      "url": "https://github.com/egoist/mygo",
-      "description": "Develop desktop apps with native UI or web frontend in Go",
+      "rank": 7,
+      "fullName": "multica-ai/multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
       "programmingLanguage": "Go",
-      "stars": 7509,
-      "forks": 495,
-      "starsInPeriod": 65
+      "stars": 59181,
+      "forks": 7795,
+      "starsInPeriod": 202
+    },
+    {
+      "rank": 8,
+      "fullName": "Tencent/WeKnora",
+      "url": "https://github.com/Tencent/WeKnora",
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "programmingLanguage": "Go",
+      "stars": 38859,
+      "forks": 5503,
+      "starsInPeriod": 99
+    },
+    {
+      "rank": 9,
+      "fullName": "FiloSottile/age",
+      "url": "https://github.com/FiloSottile/age",
+      "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
+      "programmingLanguage": "Go",
+      "stars": 24719,
+      "forks": 706,
+      "starsInPeriod": 50
+    },
+    {
+      "rank": 10,
+      "fullName": "kyverno/kyverno",
+      "url": "https://github.com/kyverno/kyverno",
+      "description": "Unified Policy as Code",
+      "programmingLanguage": "Go",
+      "stars": 8413,
+      "forks": 1790,
+      "starsInPeriod": 5
+    },
+    {
+      "rank": 11,
+      "fullName": "samber/cc-skills-golang",
+      "url": "https://github.com/samber/cc-skills-golang",
+      "description": "🧑‍🎨 A collection of Golang agentic skills that works",
+      "programmingLanguage": "Go",
+      "stars": 4070,
+      "forks": 276,
+      "starsInPeriod": 18
+    },
+    {
+      "rank": 12,
+      "fullName": "slavakurilyak/awesome-ai-agents",
+      "url": "https://github.com/slavakurilyak/awesome-ai-agents",
+      "description": "Awesome list of 300+ agentic AI resources",
+      "programmingLanguage": "Go",
+      "stars": 3061,
+      "forks": 800,
+      "starsInPeriod": 19
+    },
+    {
+      "rank": 13,
+      "fullName": "jesseduffield/lazygit",
+      "url": "https://github.com/jesseduffield/lazygit",
+      "description": "simple terminal UI for git commands",
+      "programmingLanguage": "Go",
+      "stars": 84310,
+      "forks": 3252,
+      "starsInPeriod": 32
     },
     {
       "rank": 14,
-      "fullName": "putyy/res-downloader",
-      "url": "https://github.com/putyy/res-downloader",
-      "description": "视频号、小程序、抖音、快手、小红书、直播流、m3u8、酷狗、QQ音乐等常见网络资源下载!",
+      "fullName": "vxcontrol/pentagi",
+      "url": "https://github.com/vxcontrol/pentagi",
+      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
       "programmingLanguage": "Go",
-      "stars": 21728,
-      "forks": 2660,
-      "starsInPeriod": 17
+      "stars": 35696,
+      "forks": 5823,
+      "starsInPeriod": 83
+    },
+    {
+      "rank": 15,
+      "fullName": "goreleaser/goreleaser",
+      "url": "https://github.com/goreleaser/goreleaser",
+      "description": "Release engineering, simplified",
+      "programmingLanguage": "Go",
+      "stars": 16184,
+      "forks": 1220,
+      "starsInPeriod": 8
     }
   ]
 }

@@ -4,193 +4,229 @@
     <title>GitHub Trending — weekly — go</title>
     <link>https://github.com/trending/go?since=weekly</link>
     <description>GitHub Trending — weekly — go</description>
-    <lastBuildDate>Fri, 04 Dec 2026 07:55:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:48:29 GMT</lastBuildDate>
     <ght:schemaVersion>1</ght:schemaVersion>
     <ght:kind>snapshot</ght:kind>
     <ght:period>weekly</ght:period>
     <ght:language>go</ght:language>
-    <ght:observedAt>2026-12-04T07:55:08Z</ght:observedAt>
+    <ght:observedAt>2026-12-04T20:48:29Z</ght:observedAt>
     <ght:status>complete</ght:status>
     <ght:issues />
     <item>
-      <title>alibaba/open-code-review</title>
-      <link>https://github.com/alibaba/open-code-review</link>
-      <description>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
-      <guid isPermaLink="true">https://github.com/alibaba/open-code-review</guid>
-      <pubDate>Fri, 04 Dec 2026 07:55:08 GMT</pubDate>
+      <title>google/agentmesh</title>
+      <link>https://github.com/google/agentmesh</link>
+      <description>Agent Mesh</description>
+      <guid isPermaLink="true">https://github.com/google/agentmesh</guid>
+      <pubDate>Fri, 04 Dec 2026 20:48:29 GMT</pubDate>
       <ght:rank>1</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>58134</ght:stars>
-      <ght:forks>4625</ght:forks>
-      <ght:starsInPeriod>1511</ght:starsInPeriod>
+      <ght:stars>1874</ght:stars>
+      <ght:forks>256</ght:forks>
+      <ght:starsInPeriod>362</ght:starsInPeriod>
     </item>
     <item>
-      <title>jiwoochris/artex-global</title>
-      <link>https://github.com/jiwoochris/artex-global</link>
-      <description>Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)</description>
-      <guid isPermaLink="true">https://github.com/jiwoochris/artex-global</guid>
-      <pubDate>Fri, 04 Dec 2026 07:55:08 GMT</pubDate>
+      <title>zzet/gortex</title>
+      <link>https://github.com/zzet/gortex</link>
+      <description>High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d</description>
+      <guid isPermaLink="true">https://github.com/zzet/gortex</guid>
+      <pubDate>Fri, 04 Dec 2026 20:48:29 GMT</pubDate>
       <ght:rank>2</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>5885</ght:stars>
-      <ght:forks>4339</ght:forks>
-      <ght:starsInPeriod>658</ght:starsInPeriod>
+      <ght:stars>2801</ght:stars>
+      <ght:forks>286</ght:forks>
+      <ght:starsInPeriod>698</ght:starsInPeriod>
     </item>
     <item>
-      <title>getarcaneapp/arcane</title>
-      <link>https://github.com/getarcaneapp/arcane</link>
-      <description>Modern Docker Management, Designed for Everyone</description>
-      <guid isPermaLink="true">https://github.com/getarcaneapp/arcane</guid>
-      <pubDate>Fri, 04 Dec 2026 07:55:08 GMT</pubDate>
+      <title>tailscale/tailcat</title>
+      <link>https://github.com/tailscale/tailcat</link>
+      <description>like netcat, but over Tailscale's data plane, without Tailscale's control plane</description>
+      <guid isPermaLink="true">https://github.com/tailscale/tailcat</guid>
+      <pubDate>Fri, 04 Dec 2026 20:48:29 GMT</pubDate>
       <ght:rank>3</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>10821</ght:stars>
-      <ght:forks>566</ght:forks>
-      <ght:starsInPeriod>272</ght:starsInPeriod>
+      <ght:stars>11980</ght:stars>
+      <ght:forks>569</ght:forks>
+      <ght:starsInPeriod>1751</ght:starsInPeriod>
     </item>
     <item>
-      <title>agent-substrate/substrate</title>
-      <link>https://github.com/agent-substrate/substrate</link>
-      <description>Agent Substrate: the core system</description>
-      <guid isPermaLink="true">https://github.com/agent-substrate/substrate</guid>
-      <pubDate>Fri, 04 Dec 2026 07:55:08 GMT</pubDate>
+      <title>grafana/grafana</title>
+      <link>https://github.com/grafana/grafana</link>
+      <description>The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.</description>
+      <guid isPermaLink="true">https://github.com/grafana/grafana</guid>
+      <pubDate>Fri, 04 Dec 2026 20:48:29 GMT</pubDate>
       <ght:rank>4</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>8764</ght:stars>
-      <ght:forks>982</ght:forks>
-      <ght:starsInPeriod>364</ght:starsInPeriod>
+      <ght:stars>78469</ght:stars>
+      <ght:forks>15078</ght:forks>
+      <ght:starsInPeriod>334</ght:starsInPeriod>
     </item>
     <item>
-      <title>runkids/skillshare</title>
-      <link>https://github.com/runkids/skillshare</link>
-      <description>📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.</description>
-      <guid isPermaLink="true">https://github.com/runkids/skillshare</guid>
-      <pubDate>Fri, 04 Dec 2026 07:55:08 GMT</pubDate>
+      <title>netdata/netdata</title>
+      <link>https://github.com/netdata/netdata</link>
+      <description>Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations</description>
+      <guid isPermaLink="true">https://github.com/netdata/netdata</guid>
+      <pubDate>Fri, 04 Dec 2026 20:48:29 GMT</pubDate>
       <ght:rank>5</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>3568</ght:stars>
-      <ght:forks>307</ght:forks>
-      <ght:starsInPeriod>201</ght:starsInPeriod>
+      <ght:stars>81776</ght:stars>
+      <ght:forks>6752</ght:forks>
+      <ght:starsInPeriod>143</ght:starsInPeriod>
     </item>
     <item>
-      <title>Tencent/LoopForge</title>
-      <link>https://github.com/Tencent/LoopForge</link>
-      <description>Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.</description>
-      <guid isPermaLink="true">https://github.com/Tencent/LoopForge</guid>
-      <pubDate>Fri, 04 Dec 2026 07:55:08 GMT</pubDate>
+      <title>FiloSottile/age</title>
+      <link>https://github.com/FiloSottile/age</link>
+      <description>A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.</description>
+      <guid isPermaLink="true">https://github.com/FiloSottile/age</guid>
+      <pubDate>Fri, 04 Dec 2026 20:48:29 GMT</pubDate>
       <ght:rank>6</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>6296</ght:stars>
-      <ght:forks>883</ght:forks>
-      <ght:starsInPeriod>713</ght:starsInPeriod>
+      <ght:stars>24719</ght:stars>
+      <ght:forks>706</ght:forks>
+      <ght:starsInPeriod>206</ght:starsInPeriod>
     </item>
     <item>
-      <title>opensandbox-group/OpenSandbox</title>
-      <link>https://github.com/opensandbox-group/OpenSandbox</link>
-      <description>Secure, Fast, and Extensible Sandbox runtime for AI agents.</description>
-      <guid isPermaLink="true">https://github.com/opensandbox-group/OpenSandbox</guid>
-      <pubDate>Fri, 04 Dec 2026 07:55:08 GMT</pubDate>
+      <title>avelino/awesome-go</title>
+      <link>https://github.com/avelino/awesome-go</link>
+      <description>A curated list of awesome Go frameworks, libraries and software</description>
+      <guid isPermaLink="true">https://github.com/avelino/awesome-go</guid>
+      <pubDate>Fri, 04 Dec 2026 20:48:29 GMT</pubDate>
       <ght:rank>7</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>18151</ght:stars>
-      <ght:forks>1775</ght:forks>
-      <ght:starsInPeriod>204</ght:starsInPeriod>
+      <ght:stars>197559</ght:stars>
+      <ght:forks>13818</ght:forks>
+      <ght:starsInPeriod>1357</ght:starsInPeriod>
     </item>
     <item>
-      <title>JuliusBrussee/caveman</title>
-      <link>https://github.com/JuliusBrussee/caveman</link>
-      <description>why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.</description>
-      <guid isPermaLink="true">https://github.com/JuliusBrussee/caveman</guid>
-      <pubDate>Fri, 04 Dec 2026 07:55:08 GMT</pubDate>
+      <title>meshery/meshery</title>
+      <link>https://github.com/meshery/meshery</link>
+      <description>Meshery, the cloud native manager</description>
+      <guid isPermaLink="true">https://github.com/meshery/meshery</guid>
+      <pubDate>Fri, 04 Dec 2026 20:48:29 GMT</pubDate>
       <ght:rank>8</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>124777</ght:stars>
-      <ght:forks>7308</ght:forks>
-      <ght:starsInPeriod>1776</ght:starsInPeriod>
+      <ght:stars>12423</ght:stars>
+      <ght:forks>4385</ght:forks>
+      <ght:starsInPeriod>87</ght:starsInPeriod>
     </item>
     <item>
-      <title>kagent-dev/kagent</title>
-      <link>https://github.com/kagent-dev/kagent</link>
-      <description>Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord</description>
-      <guid isPermaLink="true">https://github.com/kagent-dev/kagent</guid>
-      <pubDate>Fri, 04 Dec 2026 07:55:08 GMT</pubDate>
+      <title>go-chi/chi</title>
+      <link>https://github.com/go-chi/chi</link>
+      <description>lightweight, idiomatic and composable router for building Go HTTP services</description>
+      <guid isPermaLink="true">https://github.com/go-chi/chi</guid>
+      <pubDate>Fri, 04 Dec 2026 20:48:29 GMT</pubDate>
       <ght:rank>9</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>4627</ght:stars>
-      <ght:forks>961</ght:forks>
-      <ght:starsInPeriod>74</ght:starsInPeriod>
+      <ght:stars>23272</ght:stars>
+      <ght:forks>1671</ght:forks>
+      <ght:starsInPeriod>101</ght:starsInPeriod>
     </item>
     <item>
-      <title>gogs/gogs</title>
-      <link>https://github.com/gogs/gogs</link>
-      <description>The painless way to host your own Git service</description>
-      <guid isPermaLink="true">https://github.com/gogs/gogs</guid>
-      <pubDate>Fri, 04 Dec 2026 07:55:08 GMT</pubDate>
+      <title>tinygo-org/tinygo</title>
+      <link>https://github.com/tinygo-org/tinygo</link>
+      <description>Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.</description>
+      <guid isPermaLink="true">https://github.com/tinygo-org/tinygo</guid>
+      <pubDate>Fri, 04 Dec 2026 20:48:29 GMT</pubDate>
       <ght:rank>10</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>48027</ght:stars>
-      <ght:forks>5075</ght:forks>
-      <ght:starsInPeriod>30</ght:starsInPeriod>
+      <ght:stars>18180</ght:stars>
+      <ght:forks>1139</ght:forks>
+      <ght:starsInPeriod>241</ght:starsInPeriod>
     </item>
     <item>
-      <title>cli/cli</title>
-      <link>https://github.com/cli/cli</link>
-      <description>GitHub’s official command line tool</description>
-      <guid isPermaLink="true">https://github.com/cli/cli</guid>
-      <pubDate>Fri, 04 Dec 2026 07:55:08 GMT</pubDate>
+      <title>google-gemini/gemini-api-cli</title>
+      <link>https://github.com/google-gemini/gemini-api-cli</link>
+      <description>An (experimental) CLI for the Gemini API</description>
+      <guid isPermaLink="true">https://github.com/google-gemini/gemini-api-cli</guid>
+      <pubDate>Fri, 04 Dec 2026 20:48:29 GMT</pubDate>
       <ght:rank>11</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>47483</ght:stars>
-      <ght:forks>9514</ght:forks>
-      <ght:starsInPeriod>280</ght:starsInPeriod>
+      <ght:stars>4891</ght:stars>
+      <ght:forks>343</ght:forks>
+      <ght:starsInPeriod>828</ght:starsInPeriod>
     </item>
     <item>
-      <title>Billionmail/BillionMail</title>
-      <link>https://github.com/Billionmail/BillionMail</link>
-      <description>BillionMail gives you open-source MailServer, NewsLetter, Email Marketing — fully self-hosted, dev-friendly, and free from monthly fees. Join the discord: https://discord.gg/asfXzBUhZr</description>
-      <guid isPermaLink="true">https://github.com/Billionmail/BillionMail</guid>
-      <pubDate>Fri, 04 Dec 2026 07:55:08 GMT</pubDate>
+      <title>hashicorp/terraform</title>
+      <link>https://github.com/hashicorp/terraform</link>
+      <description>Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.</description>
+      <guid isPermaLink="true">https://github.com/hashicorp/terraform</guid>
+      <pubDate>Fri, 04 Dec 2026 20:48:29 GMT</pubDate>
       <ght:rank>12</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>16521</ght:stars>
-      <ght:forks>1842</ght:forks>
-      <ght:starsInPeriod>47</ght:starsInPeriod>
+      <ght:stars>50492</ght:stars>
+      <ght:forks>10608</ght:forks>
+      <ght:starsInPeriod>168</ght:starsInPeriod>
     </item>
     <item>
-      <title>kubescape/kubescape</title>
-      <link>https://github.com/kubescape/kubescape</link>
-      <description>Kubescape is an open-source Kubernetes security platform for your IDE, CI/CD pipelines, and clusters. It includes risk analysis, security, compliance, and misconfiguration scanning, saving Kubernetes users and administrators precious time, effort, and resources.</description>
-      <guid isPermaLink="true">https://github.com/kubescape/kubescape</guid>
-      <pubDate>Fri, 04 Dec 2026 07:55:08 GMT</pubDate>
+      <title>spf13/viper</title>
+      <link>https://github.com/spf13/viper</link>
+      <description>Go configuration with fangs</description>
+      <guid isPermaLink="true">https://github.com/spf13/viper</guid>
+      <pubDate>Fri, 04 Dec 2026 20:48:29 GMT</pubDate>
       <ght:rank>13</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>12036</ght:stars>
-      <ght:forks>1152</ght:forks>
-      <ght:starsInPeriod>44</ght:starsInPeriod>
+      <ght:stars>30606</ght:stars>
+      <ght:forks>2354</ght:forks>
+      <ght:starsInPeriod>60</ght:starsInPeriod>
     </item>
     <item>
-      <title>docker/compose</title>
-      <link>https://github.com/docker/compose</link>
-      <description>Define and run multi-container applications with Docker</description>
-      <guid isPermaLink="true">https://github.com/docker/compose</guid>
-      <pubDate>Fri, 04 Dec 2026 07:55:08 GMT</pubDate>
+      <title>jaegertracing/jaeger</title>
+      <link>https://github.com/jaegertracing/jaeger</link>
+      <description>CNCF Jaeger, a Distributed Tracing Platform</description>
+      <guid isPermaLink="true">https://github.com/jaegertracing/jaeger</guid>
+      <pubDate>Fri, 04 Dec 2026 20:48:29 GMT</pubDate>
       <ght:rank>14</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>39236</ght:stars>
-      <ght:forks>6079</ght:forks>
-      <ght:starsInPeriod>430</ght:starsInPeriod>
+      <ght:stars>23489</ght:stars>
+      <ght:forks>3309</ght:forks>
+      <ght:starsInPeriod>49</ght:starsInPeriod>
     </item>
     <item>
-      <title>aquasecurity/trivy</title>
-      <link>https://github.com/aquasecurity/trivy</link>
-      <description>Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
-      <guid isPermaLink="true">https://github.com/aquasecurity/trivy</guid>
-      <pubDate>Fri, 04 Dec 2026 07:55:08 GMT</pubDate>
+      <title>d2lang/d2</title>
+      <link>https://github.com/d2lang/d2</link>
+      <description>D2 is a modern diagram scripting language that turns text to diagrams.</description>
+      <guid isPermaLink="true">https://github.com/d2lang/d2</guid>
+      <pubDate>Fri, 04 Dec 2026 20:48:29 GMT</pubDate>
       <ght:rank>15</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>40019</ght:stars>
-      <ght:forks>992</ght:forks>
-      <ght:starsInPeriod>236</ght:starsInPeriod>
+      <ght:stars>26034</ght:stars>
+      <ght:forks>797</ght:forks>
+      <ght:starsInPeriod>80</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>charmbracelet/bubbletea</title>
+      <link>https://github.com/charmbracelet/bubbletea</link>
+      <description>A powerful little TUI framework 🏗</description>
+      <guid isPermaLink="true">https://github.com/charmbracelet/bubbletea</guid>
+      <pubDate>Fri, 04 Dec 2026 20:48:29 GMT</pubDate>
+      <ght:rank>16</ght:rank>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>46035</ght:stars>
+      <ght:forks>1829</ght:forks>
+      <ght:starsInPeriod>157</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>NdoleStudio/httpsms</title>
+      <link>https://github.com/NdoleStudio/httpsms</link>
+      <description>Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.</description>
+      <guid isPermaLink="true">https://github.com/NdoleStudio/httpsms</guid>
+      <pubDate>Fri, 04 Dec 2026 20:48:29 GMT</pubDate>
+      <ght:rank>17</ght:rank>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>7132</ght:stars>
+      <ght:forks>1252</ght:forks>
+      <ght:starsInPeriod>752</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>GopeedLab/gopeed</title>
+      <link>https://github.com/GopeedLab/gopeed</link>
+      <description>A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.</description>
+      <guid isPermaLink="true">https://github.com/GopeedLab/gopeed</guid>
+      <pubDate>Fri, 04 Dec 2026 20:48:29 GMT</pubDate>
+      <ght:rank>18</ght:rank>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>28740</ght:stars>
+      <ght:forks>1879</ght:forks>
+      <ght:starsInPeriod>659</ght:starsInPeriod>
     </item>
   </channel>
 </rss>

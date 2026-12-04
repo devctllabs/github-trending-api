@@ -5,7 +5,7 @@
   "period": "weekly",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust?since=weekly",
-  "updatedAt": "2026-12-04T07:54:58Z",
+  "updatedAt": "2026-12-04T20:48:19Z",
   "latestStatus": "complete",
   "latestIssues": [],
   "items": [
@@ -24,6 +24,20 @@
       "appearances": 1
     },
     {
+      "fullName": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "programmingLanguage": "Rust",
+      "stars": 9721,
+      "forks": 724,
+      "starsInPeriod": 705,
+      "bestRank": 1,
+      "latestRank": 1,
+      "firstSeenAt": "2026-12-04T20:48:19Z",
+      "lastSeenAt": "2026-12-04T20:48:19Z",
+      "appearances": 1
+    },
+    {
       "fullName": "block/buzz",
       "url": "https://github.com/block/buzz",
       "description": "A hive mind communication platform",
@@ -35,6 +49,20 @@
       "latestRank": 2,
       "firstSeenAt": "2026-12-04T07:54:58Z",
       "lastSeenAt": "2026-12-04T07:54:58Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "lbjlaq/Antigravity-Manager",
+      "url": "https://github.com/lbjlaq/Antigravity-Manager",
+      "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
+      "programmingLanguage": "Rust",
+      "stars": 34933,
+      "forks": 3658,
+      "starsInPeriod": 661,
+      "bestRank": 2,
+      "latestRank": 2,
+      "firstSeenAt": "2026-12-04T20:48:19Z",
+      "lastSeenAt": "2026-12-04T20:48:19Z",
       "appearances": 1
     },
     {
@@ -52,6 +80,20 @@
       "appearances": 1
     },
     {
+      "fullName": "starship/starship",
+      "url": "https://github.com/starship/starship",
+      "description": "☄🌌️ The minimal, blazing-fast, and infinitely customizable prompt for any shell!",
+      "programmingLanguage": "Rust",
+      "stars": 61166,
+      "forks": 2899,
+      "starsInPeriod": 267,
+      "bestRank": 3,
+      "latestRank": 3,
+      "firstSeenAt": "2026-12-04T20:48:19Z",
+      "lastSeenAt": "2026-12-04T20:48:19Z",
+      "appearances": 1
+    },
+    {
       "fullName": "martin-olivier/airgorah",
       "url": "https://github.com/martin-olivier/airgorah",
       "description": "A WiFi security auditing software",
@@ -63,6 +105,20 @@
       "latestRank": 4,
       "firstSeenAt": "2026-12-04T07:54:58Z",
       "lastSeenAt": "2026-12-04T07:54:58Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "sharkdp/bat",
+      "url": "https://github.com/sharkdp/bat",
+      "description": "A cat(1) clone with wings.",
+      "programmingLanguage": "Rust",
+      "stars": 61770,
+      "forks": 2339,
+      "starsInPeriod": 324,
+      "bestRank": 4,
+      "latestRank": 4,
+      "firstSeenAt": "2026-12-04T20:48:19Z",
+      "lastSeenAt": "2026-12-04T20:48:19Z",
       "appearances": 1
     },
     {
@@ -80,6 +136,20 @@
       "appearances": 1
     },
     {
+      "fullName": "rustdesk/rustdesk",
+      "url": "https://github.com/rustdesk/rustdesk",
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "programmingLanguage": "Rust",
+      "stars": 133219,
+      "forks": 21708,
+      "starsInPeriod": 1490,
+      "bestRank": 5,
+      "latestRank": 5,
+      "firstSeenAt": "2026-12-04T20:48:19Z",
+      "lastSeenAt": "2026-12-04T20:48:19Z",
+      "appearances": 1
+    },
+    {
       "fullName": "rustfs/rustfs",
       "url": "https://github.com/rustfs/rustfs",
       "description": "RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.",
@@ -94,6 +164,20 @@
       "appearances": 1
     },
     {
+      "fullName": "biomejs/biome",
+      "url": "https://github.com/biomejs/biome",
+      "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
+      "programmingLanguage": "Rust",
+      "stars": 26349,
+      "forks": 1544,
+      "starsInPeriod": 133,
+      "bestRank": 6,
+      "latestRank": 6,
+      "firstSeenAt": "2026-12-04T20:48:19Z",
+      "lastSeenAt": "2026-12-04T20:48:19Z",
+      "appearances": 1
+    },
+    {
       "fullName": "ViceVerse-cz/Serein",
       "url": "https://github.com/ViceVerse-cz/Serein",
       "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
@@ -105,6 +189,90 @@
       "latestRank": 7,
       "firstSeenAt": "2026-12-04T07:54:58Z",
       "lastSeenAt": "2026-12-04T07:54:58Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "hyperium/hyper",
+      "url": "https://github.com/hyperium/hyper",
+      "description": "An HTTP library for Rust",
+      "programmingLanguage": "Rust",
+      "stars": 16540,
+      "forks": 1860,
+      "starsInPeriod": 66,
+      "bestRank": 7,
+      "latestRank": 7,
+      "firstSeenAt": "2026-12-04T20:48:19Z",
+      "lastSeenAt": "2026-12-04T20:48:19Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "programmingLanguage": "Rust",
+      "stars": 9245,
+      "forks": 531,
+      "starsInPeriod": 233,
+      "bestRank": 8,
+      "latestRank": 8,
+      "firstSeenAt": "2026-12-04T20:48:19Z",
+      "lastSeenAt": "2026-12-04T20:48:19Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "programmingLanguage": "Rust",
+      "stars": 34227,
+      "forks": 2577,
+      "starsInPeriod": 1153,
+      "bestRank": 9,
+      "latestRank": 9,
+      "firstSeenAt": "2026-12-04T20:48:19Z",
+      "lastSeenAt": "2026-12-04T20:48:19Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "jub0t/Concat",
+      "url": "https://github.com/jub0t/Concat",
+      "description": "The open-source CapCut alternative.",
+      "programmingLanguage": "Rust",
+      "stars": 24625,
+      "forks": 3040,
+      "starsInPeriod": 2529,
+      "bestRank": 10,
+      "latestRank": 10,
+      "firstSeenAt": "2026-12-04T20:48:19Z",
+      "lastSeenAt": "2026-12-04T20:48:19Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "stalwartlabs/stalwart",
+      "url": "https://github.com/stalwartlabs/stalwart",
+      "description": "All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).",
+      "programmingLanguage": "Rust",
+      "stars": 16752,
+      "forks": 1125,
+      "starsInPeriod": 306,
+      "bestRank": 11,
+      "latestRank": 11,
+      "firstSeenAt": "2026-12-04T20:48:19Z",
+      "lastSeenAt": "2026-12-04T20:48:19Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "programmingLanguage": "Rust",
+      "stars": 70424,
+      "forks": 3389,
+      "starsInPeriod": 855,
+      "bestRank": 12,
+      "latestRank": 12,
+      "firstSeenAt": "2026-12-04T20:48:19Z",
+      "lastSeenAt": "2026-12-04T20:48:19Z",
       "appearances": 1
     }
   ]

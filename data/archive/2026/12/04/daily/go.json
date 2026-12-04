@@ -5,7 +5,7 @@
   "period": "daily",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go",
-  "updatedAt": "2026-12-04T07:55:05Z",
+  "updatedAt": "2026-12-04T20:48:26Z",
   "latestStatus": "complete",
   "latestIssues": [],
   "items": [
@@ -24,17 +24,45 @@
       "appearances": 1
     },
     {
+      "fullName": "jiwoochris/artex-global",
+      "url": "https://github.com/jiwoochris/artex-global",
+      "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
+      "programmingLanguage": "Go",
+      "stars": 5950,
+      "forks": 4365,
+      "starsInPeriod": 203,
+      "bestRank": 1,
+      "latestRank": 1,
+      "firstSeenAt": "2026-12-04T07:55:05Z",
+      "lastSeenAt": "2026-12-04T20:48:26Z",
+      "appearances": 2
+    },
+    {
       "fullName": "vxcontrol/pentagi",
       "url": "https://github.com/vxcontrol/pentagi",
       "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
       "programmingLanguage": "Go",
-      "stars": 35664,
-      "forks": 5816,
-      "starsInPeriod": 88,
+      "stars": 35696,
+      "forks": 5823,
+      "starsInPeriod": 83,
+      "bestRank": 2,
+      "latestRank": 14,
+      "firstSeenAt": "2026-12-04T07:55:05Z",
+      "lastSeenAt": "2026-12-04T20:48:26Z",
+      "appearances": 2
+    },
+    {
+      "fullName": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "programmingLanguage": "Go",
+      "stars": 5701,
+      "forks": 197,
+      "starsInPeriod": 15,
       "bestRank": 2,
       "latestRank": 2,
-      "firstSeenAt": "2026-12-04T07:55:05Z",
-      "lastSeenAt": "2026-12-04T07:55:05Z",
+      "firstSeenAt": "2026-12-04T20:48:26Z",
+      "lastSeenAt": "2026-12-04T20:48:26Z",
       "appearances": 1
     },
     {
@@ -52,6 +80,20 @@
       "appearances": 1
     },
     {
+      "fullName": "Wei-Shaw/sub2api",
+      "url": "https://github.com/Wei-Shaw/sub2api",
+      "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+      "programmingLanguage": "Go",
+      "stars": 47017,
+      "forks": 10245,
+      "starsInPeriod": 43,
+      "bestRank": 3,
+      "latestRank": 3,
+      "firstSeenAt": "2026-12-04T20:48:26Z",
+      "lastSeenAt": "2026-12-04T20:48:26Z",
+      "appearances": 1
+    },
+    {
       "fullName": "agent-substrate/substrate",
       "url": "https://github.com/agent-substrate/substrate",
       "description": "Agent Substrate: the core system",
@@ -63,6 +105,20 @@
       "latestRank": 4,
       "firstSeenAt": "2026-12-04T07:55:05Z",
       "lastSeenAt": "2026-12-04T07:55:05Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "Asymptote-Labs/agent-beacon",
+      "url": "https://github.com/Asymptote-Labs/agent-beacon",
+      "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+      "programmingLanguage": "Go",
+      "stars": 3974,
+      "forks": 350,
+      "starsInPeriod": 107,
+      "bestRank": 4,
+      "latestRank": 4,
+      "firstSeenAt": "2026-12-04T20:48:26Z",
+      "lastSeenAt": "2026-12-04T20:48:26Z",
       "appearances": 1
     },
     {
@@ -80,17 +136,45 @@
       "appearances": 1
     },
     {
+      "fullName": "project-zot/zot",
+      "url": "https://github.com/project-zot/zot",
+      "description": "zot - A scale-out production-ready vendor-neutral OCI-native container image/artifact registry (purely based on OCI Distribution Specification)",
+      "programmingLanguage": "Go",
+      "stars": 3127,
+      "forks": 321,
+      "starsInPeriod": 6,
+      "bestRank": 5,
+      "latestRank": 5,
+      "firstSeenAt": "2026-12-04T20:48:26Z",
+      "lastSeenAt": "2026-12-04T20:48:26Z",
+      "appearances": 1
+    },
+    {
       "fullName": "multica-ai/multica",
       "url": "https://github.com/multica-ai/multica",
       "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
       "programmingLanguage": "Go",
-      "stars": 59104,
-      "forks": 7789,
-      "starsInPeriod": 164,
+      "stars": 59181,
+      "forks": 7795,
+      "starsInPeriod": 202,
+      "bestRank": 6,
+      "latestRank": 7,
+      "firstSeenAt": "2026-12-04T07:55:05Z",
+      "lastSeenAt": "2026-12-04T20:48:26Z",
+      "appearances": 2
+    },
+    {
+      "fullName": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "programmingLanguage": "Go",
+      "stars": 30582,
+      "forks": 7952,
+      "starsInPeriod": 12,
       "bestRank": 6,
       "latestRank": 6,
-      "firstSeenAt": "2026-12-04T07:55:05Z",
-      "lastSeenAt": "2026-12-04T07:55:05Z",
+      "firstSeenAt": "2026-12-04T20:48:26Z",
+      "lastSeenAt": "2026-12-04T20:48:26Z",
       "appearances": 1
     },
     {
@@ -122,6 +206,20 @@
       "appearances": 1
     },
     {
+      "fullName": "Tencent/WeKnora",
+      "url": "https://github.com/Tencent/WeKnora",
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "programmingLanguage": "Go",
+      "stars": 38859,
+      "forks": 5503,
+      "starsInPeriod": 99,
+      "bestRank": 8,
+      "latestRank": 8,
+      "firstSeenAt": "2026-12-04T20:48:26Z",
+      "lastSeenAt": "2026-12-04T20:48:26Z",
+      "appearances": 1
+    },
+    {
       "fullName": "gastownhall/beads",
       "url": "https://github.com/gastownhall/beads",
       "description": "Beads - A memory upgrade for your coding agent",
@@ -136,17 +234,31 @@
       "appearances": 1
     },
     {
-      "fullName": "jiwoochris/artex-global",
-      "url": "https://github.com/jiwoochris/artex-global",
-      "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
+      "fullName": "FiloSottile/age",
+      "url": "https://github.com/FiloSottile/age",
+      "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
       "programmingLanguage": "Go",
-      "stars": 5885,
-      "forks": 4339,
-      "starsInPeriod": 135,
+      "stars": 24719,
+      "forks": 706,
+      "starsInPeriod": 50,
+      "bestRank": 9,
+      "latestRank": 9,
+      "firstSeenAt": "2026-12-04T20:48:26Z",
+      "lastSeenAt": "2026-12-04T20:48:26Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "kyverno/kyverno",
+      "url": "https://github.com/kyverno/kyverno",
+      "description": "Unified Policy as Code",
+      "programmingLanguage": "Go",
+      "stars": 8413,
+      "forks": 1790,
+      "starsInPeriod": 5,
       "bestRank": 10,
       "latestRank": 10,
-      "firstSeenAt": "2026-12-04T07:55:05Z",
-      "lastSeenAt": "2026-12-04T07:55:05Z",
+      "firstSeenAt": "2026-12-04T20:48:26Z",
+      "lastSeenAt": "2026-12-04T20:48:26Z",
       "appearances": 1
     },
     {
@@ -164,6 +276,20 @@
       "appearances": 1
     },
     {
+      "fullName": "samber/cc-skills-golang",
+      "url": "https://github.com/samber/cc-skills-golang",
+      "description": "🧑‍🎨 A collection of Golang agentic skills that works",
+      "programmingLanguage": "Go",
+      "stars": 4070,
+      "forks": 276,
+      "starsInPeriod": 18,
+      "bestRank": 11,
+      "latestRank": 11,
+      "firstSeenAt": "2026-12-04T20:48:26Z",
+      "lastSeenAt": "2026-12-04T20:48:26Z",
+      "appearances": 1
+    },
+    {
       "fullName": "Autumn-27/ScopeSentry",
       "url": "https://github.com/Autumn-27/ScopeSentry",
       "description": "ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive information discovery, vulnerability scanning, distributed nodes",
@@ -175,6 +301,20 @@
       "latestRank": 12,
       "firstSeenAt": "2026-12-04T07:55:05Z",
       "lastSeenAt": "2026-12-04T07:55:05Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "slavakurilyak/awesome-ai-agents",
+      "url": "https://github.com/slavakurilyak/awesome-ai-agents",
+      "description": "Awesome list of 300+ agentic AI resources",
+      "programmingLanguage": "Go",
+      "stars": 3061,
+      "forks": 800,
+      "starsInPeriod": 19,
+      "bestRank": 12,
+      "latestRank": 12,
+      "firstSeenAt": "2026-12-04T20:48:26Z",
+      "lastSeenAt": "2026-12-04T20:48:26Z",
       "appearances": 1
     },
     {
@@ -192,6 +332,20 @@
       "appearances": 1
     },
     {
+      "fullName": "jesseduffield/lazygit",
+      "url": "https://github.com/jesseduffield/lazygit",
+      "description": "simple terminal UI for git commands",
+      "programmingLanguage": "Go",
+      "stars": 84310,
+      "forks": 3252,
+      "starsInPeriod": 32,
+      "bestRank": 13,
+      "latestRank": 13,
+      "firstSeenAt": "2026-12-04T20:48:26Z",
+      "lastSeenAt": "2026-12-04T20:48:26Z",
+      "appearances": 1
+    },
+    {
       "fullName": "putyy/res-downloader",
       "url": "https://github.com/putyy/res-downloader",
       "description": "视频号、小程序、抖音、快手、小红书、直播流、m3u8、酷狗、QQ音乐等常见网络资源下载!",
@@ -203,6 +357,20 @@
       "latestRank": 14,
       "firstSeenAt": "2026-12-04T07:55:05Z",
       "lastSeenAt": "2026-12-04T07:55:05Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "goreleaser/goreleaser",
+      "url": "https://github.com/goreleaser/goreleaser",
+      "description": "Release engineering, simplified",
+      "programmingLanguage": "Go",
+      "stars": 16184,
+      "forks": 1220,
+      "starsInPeriod": 8,
+      "bestRank": 15,
+      "latestRank": 15,
+      "firstSeenAt": "2026-12-04T20:48:26Z",
+      "lastSeenAt": "2026-12-04T20:48:26Z",
       "appearances": 1
     }
   ]

@@ -4,159 +4,179 @@
   "period": "weekly",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python?since=weekly",
-  "observedAt": "2026-12-04T07:54:45Z",
+  "observedAt": "2026-12-04T20:48:10Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "fullName": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "programmingLanguage": "Python",
-      "stars": 80415,
-      "forks": 7427,
-      "starsInPeriod": 4623
+      "stars": 45461,
+      "forks": 8554,
+      "starsInPeriod": 2043
     },
     {
       "rank": 2,
-      "fullName": "tradermonty/claude-trading-skills",
-      "url": "https://github.com/tradermonty/claude-trading-skills",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "programmingLanguage": "Python",
-      "stars": 9688,
-      "forks": 1519,
-      "starsInPeriod": 1089
-    },
-    {
-      "rank": 3,
-      "fullName": "kajisho5/ffmpeg-skill",
-      "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "programmingLanguage": "Python",
-      "stars": 14110,
-      "forks": 1106,
-      "starsInPeriod": 2577
-    },
-    {
-      "rank": 4,
-      "fullName": "ZhuLinsen/daily_stock_analysis",
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "programmingLanguage": "Python",
-      "stars": 75902,
-      "forks": 59434,
-      "starsInPeriod": 1161
-    },
-    {
-      "rank": 5,
-      "fullName": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": null,
-      "programmingLanguage": "Python",
-      "stars": 20151,
-      "forks": 2896,
-      "starsInPeriod": 297
-    },
-    {
-      "rank": 6,
-      "fullName": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "programmingLanguage": "Python",
-      "stars": 204165,
-      "forks": 23913,
-      "starsInPeriod": 3228
-    },
-    {
-      "rank": 7,
-      "fullName": "jingyaogong/minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "programmingLanguage": "Python",
-      "stars": 75447,
-      "forks": 10007,
-      "starsInPeriod": 3814
-    },
-    {
-      "rank": 8,
-      "fullName": "FujiwaraChoki/supoclip",
-      "url": "https://github.com/FujiwaraChoki/supoclip",
-      "description": "An open-source OpusClip alternative",
-      "programmingLanguage": "Python",
-      "stars": 4381,
-      "forks": 1044,
-      "starsInPeriod": 138
-    },
-    {
-      "rank": 9,
-      "fullName": "davila7/claude-code-templates",
-      "url": "https://github.com/davila7/claude-code-templates",
-      "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
-      "programmingLanguage": "Python",
-      "stars": 34775,
-      "forks": 4245,
-      "starsInPeriod": 559
-    },
-    {
-      "rank": 10,
-      "fullName": "microsoft/PyRIT",
-      "url": "https://github.com/microsoft/PyRIT",
-      "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI.",
-      "programmingLanguage": "Python",
-      "stars": 5267,
-      "forks": 1176,
-      "starsInPeriod": 152
-    },
-    {
-      "rank": 11,
-      "fullName": "soxoj/maigret",
-      "url": "https://github.com/soxoj/maigret",
-      "description": "🕵️‍♂️ Collect a dossier on a person by username from 6K websites",
-      "programmingLanguage": "Python",
-      "stars": 41565,
-      "forks": 3396,
-      "starsInPeriod": 268
-    },
-    {
-      "rank": 12,
       "fullName": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "programmingLanguage": "Python",
-      "stars": 34813,
-      "forks": 3404,
+      "stars": 35232,
+      "forks": 3480,
       "starsInPeriod": 10237
     },
     {
-      "rank": 13,
-      "fullName": "ComposioHQ/awesome-claude-skills",
-      "url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
-      "programmingLanguage": "Python",
-      "stars": 80964,
-      "forks": 10044,
-      "starsInPeriod": 613
-    },
-    {
-      "rank": 14,
-      "fullName": "PostHog/posthog",
-      "url": "https://github.com/PostHog/posthog",
-      "description": "🦔 PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
-      "programmingLanguage": "Python",
-      "stars": 41357,
-      "forks": 3770,
-      "starsInPeriod": 215
-    },
-    {
-      "rank": 15,
+      "rank": 3,
       "fullName": "zhouxiaoka/autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "programmingLanguage": "Python",
-      "stars": 21809,
-      "forks": 3019,
+      "stars": 22048,
+      "forks": 3069,
       "starsInPeriod": 4778
+    },
+    {
+      "rank": 4,
+      "fullName": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "programmingLanguage": "Python",
+      "stars": 80638,
+      "forks": 7481,
+      "starsInPeriod": 4623
+    },
+    {
+      "rank": 5,
+      "fullName": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "programmingLanguage": "Python",
+      "stars": 70944,
+      "forks": 6684,
+      "starsInPeriod": 4253
+    },
+    {
+      "rank": 6,
+      "fullName": "CloakHQ/CloakBrowser",
+      "url": "https://github.com/CloakHQ/CloakBrowser",
+      "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+      "programmingLanguage": "Python",
+      "stars": 35423,
+      "forks": 3032,
+      "starsInPeriod": 2356
+    },
+    {
+      "rank": 7,
+      "fullName": "majidmanzarpour/threejs-game-skills",
+      "url": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "description": "Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.",
+      "programmingLanguage": "Python",
+      "stars": 3397,
+      "forks": 347,
+      "starsInPeriod": 475
+    },
+    {
+      "rank": 8,
+      "fullName": "encode/httpx",
+      "url": "https://github.com/encode/httpx",
+      "description": "A next generation HTTP client for Python. 🦋",
+      "programmingLanguage": "Python",
+      "stars": 15964,
+      "forks": 2019,
+      "starsInPeriod": 110
+    },
+    {
+      "rank": 9,
+      "fullName": "XiaoYouChR/Ghost-Downloader-3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "programmingLanguage": "Python",
+      "stars": 24682,
+      "forks": 1780,
+      "starsInPeriod": 5164
+    },
+    {
+      "rank": 10,
+      "fullName": "anthropics/claude-plugins-official",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+      "programmingLanguage": "Python",
+      "stars": 49154,
+      "forks": 5203,
+      "starsInPeriod": 744
+    },
+    {
+      "rank": 11,
+      "fullName": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "programmingLanguage": "Python",
+      "stars": 5066,
+      "forks": 552,
+      "starsInPeriod": 294
+    },
+    {
+      "rank": 12,
+      "fullName": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "programmingLanguage": "Python",
+      "stars": 75574,
+      "forks": 10046,
+      "starsInPeriod": 3814
+    },
+    {
+      "rank": 13,
+      "fullName": "henriquesebastiao/downtify",
+      "url": "https://github.com/henriquesebastiao/downtify",
+      "description": "Download and listen to your music, playlists, and podcasts, along with album art and metadata",
+      "programmingLanguage": "Python",
+      "stars": 1254,
+      "forks": 140,
+      "starsInPeriod": 297
+    },
+    {
+      "rank": 14,
+      "fullName": "ayghri/i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "programmingLanguage": "Python",
+      "stars": 64302,
+      "forks": 3789,
+      "starsInPeriod": 1532
+    },
+    {
+      "rank": 15,
+      "fullName": "PostHog/posthog",
+      "url": "https://github.com/PostHog/posthog",
+      "description": "🦔 PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
+      "programmingLanguage": "Python",
+      "stars": 41366,
+      "forks": 3775,
+      "starsInPeriod": 215
+    },
+    {
+      "rank": 16,
+      "fullName": "ManimCommunity/manim",
+      "url": "https://github.com/ManimCommunity/manim",
+      "description": "A community-maintained Python framework for creating mathematical animations.",
+      "programmingLanguage": "Python",
+      "stars": 43446,
+      "forks": 3496,
+      "starsInPeriod": 457
+    },
+    {
+      "rank": 17,
+      "fullName": "k2-fsa/OmniVoice",
+      "url": "https://github.com/k2-fsa/OmniVoice",
+      "description": "High-Quality Voice Cloning TTS for 600+ Languages",
+      "programmingLanguage": "Python",
+      "stars": 17744,
+      "forks": 2604,
+      "starsInPeriod": 745
     }
   ]
 }

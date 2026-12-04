@@ -5,7 +5,7 @@
   "period": "weekly",
   "language": "all",
   "sourceUrl": "https://github.com/trending?since=weekly",
-  "updatedAt": "2026-12-04T07:54:35Z",
+  "updatedAt": "2026-12-04T20:47:59Z",
   "latestStatus": "complete",
   "latestIssues": [],
   "items": [
@@ -24,17 +24,45 @@
       "appearances": 1
     },
     {
+      "fullName": "anthropics/formal-math",
+      "url": "https://github.com/anthropics/formal-math",
+      "description": null,
+      "programmingLanguage": "Lean",
+      "stars": 1900,
+      "forks": 245,
+      "starsInPeriod": 757,
+      "bestRank": 1,
+      "latestRank": 1,
+      "firstSeenAt": "2026-12-04T20:47:59Z",
+      "lastSeenAt": "2026-12-04T20:47:59Z",
+      "appearances": 1
+    },
+    {
       "fullName": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "programmingLanguage": "TypeScript",
-      "stars": 16283,
-      "forks": 1859,
+      "stars": 16443,
+      "forks": 1896,
       "starsInPeriod": 2852,
       "bestRank": 2,
-      "latestRank": 2,
+      "latestRank": 10,
       "firstSeenAt": "2026-12-04T07:54:35Z",
-      "lastSeenAt": "2026-12-04T07:54:35Z",
+      "lastSeenAt": "2026-12-04T20:47:59Z",
+      "appearances": 2
+    },
+    {
+      "fullName": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "programmingLanguage": "Python",
+      "stars": 45461,
+      "forks": 8554,
+      "starsInPeriod": 2043,
+      "bestRank": 2,
+      "latestRank": 2,
+      "firstSeenAt": "2026-12-04T20:47:59Z",
+      "lastSeenAt": "2026-12-04T20:47:59Z",
       "appearances": 1
     },
     {
@@ -52,6 +80,20 @@
       "appearances": 1
     },
     {
+      "fullName": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "programmingLanguage": "Python",
+      "stars": 35232,
+      "forks": 3480,
+      "starsInPeriod": 10237,
+      "bestRank": 3,
+      "latestRank": 3,
+      "firstSeenAt": "2026-12-04T20:47:59Z",
+      "lastSeenAt": "2026-12-04T20:47:59Z",
+      "appearances": 1
+    },
+    {
       "fullName": "n8n-io/nod",
       "url": "https://github.com/n8n-io/nod",
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
@@ -63,6 +105,20 @@
       "latestRank": 4,
       "firstSeenAt": "2026-12-04T07:54:35Z",
       "lastSeenAt": "2026-12-04T07:54:35Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "programmingLanguage": "Python",
+      "stars": 22048,
+      "forks": 3069,
+      "starsInPeriod": 4778,
+      "bestRank": 4,
+      "latestRank": 4,
+      "firstSeenAt": "2026-12-04T20:47:59Z",
+      "lastSeenAt": "2026-12-04T20:47:59Z",
       "appearances": 1
     },
     {
@@ -84,13 +140,27 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "programmingLanguage": "Python",
-      "stars": 80415,
-      "forks": 7427,
+      "stars": 80638,
+      "forks": 7481,
       "starsInPeriod": 4623,
+      "bestRank": 5,
+      "latestRank": 5,
+      "firstSeenAt": "2026-12-04T07:54:35Z",
+      "lastSeenAt": "2026-12-04T20:47:59Z",
+      "appearances": 2
+    },
+    {
+      "fullName": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "programmingLanguage": null,
+      "stars": 133138,
+      "forks": 14618,
+      "starsInPeriod": 3096,
       "bestRank": 6,
       "latestRank": 6,
-      "firstSeenAt": "2026-12-04T07:54:35Z",
-      "lastSeenAt": "2026-12-04T07:54:35Z",
+      "firstSeenAt": "2026-12-04T20:47:59Z",
+      "lastSeenAt": "2026-12-04T20:47:59Z",
       "appearances": 1
     },
     {
@@ -108,6 +178,20 @@
       "appearances": 1
     },
     {
+      "fullName": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "programmingLanguage": "HTML",
+      "stars": 79138,
+      "forks": 5542,
+      "starsInPeriod": 4878,
+      "bestRank": 7,
+      "latestRank": 7,
+      "firstSeenAt": "2026-12-04T20:47:59Z",
+      "lastSeenAt": "2026-12-04T20:47:59Z",
+      "appearances": 1
+    },
+    {
       "fullName": "tradermonty/claude-trading-skills",
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
@@ -122,6 +206,20 @@
       "appearances": 1
     },
     {
+      "fullName": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "programmingLanguage": "Python",
+      "stars": 70944,
+      "forks": 6684,
+      "starsInPeriod": 4253,
+      "bestRank": 8,
+      "latestRank": 8,
+      "firstSeenAt": "2026-12-04T20:47:59Z",
+      "lastSeenAt": "2026-12-04T20:47:59Z",
+      "appearances": 1
+    },
+    {
       "fullName": "ag-ui-protocol/ag-ui",
       "url": "https://github.com/ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
@@ -133,6 +231,20 @@
       "latestRank": 9,
       "firstSeenAt": "2026-12-04T07:54:35Z",
       "lastSeenAt": "2026-12-04T07:54:35Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "programmingLanguage": "Shell",
+      "stars": 332780,
+      "forks": 29824,
+      "starsInPeriod": 6302,
+      "bestRank": 9,
+      "latestRank": 9,
+      "firstSeenAt": "2026-12-04T20:47:59Z",
+      "lastSeenAt": "2026-12-04T20:47:59Z",
       "appearances": 1
     },
     {
@@ -164,6 +276,20 @@
       "appearances": 1
     },
     {
+      "fullName": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "programmingLanguage": "TypeScript",
+      "stars": 156319,
+      "forks": 10040,
+      "starsInPeriod": 14192,
+      "bestRank": 11,
+      "latestRank": 11,
+      "firstSeenAt": "2026-12-04T20:47:59Z",
+      "lastSeenAt": "2026-12-04T20:47:59Z",
+      "appearances": 1
+    },
+    {
       "fullName": "we-promise/sure",
       "url": "https://github.com/we-promise/sure",
       "description": "The personal finance app for everyone (by everyone)",
@@ -175,6 +301,20 @@
       "latestRank": 12,
       "firstSeenAt": "2026-12-04T07:54:35Z",
       "lastSeenAt": "2026-12-04T07:54:35Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "toeverything/AFFiNE",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "programmingLanguage": "TypeScript",
+      "stars": 82371,
+      "forks": 6224,
+      "starsInPeriod": 3284,
+      "bestRank": 12,
+      "latestRank": 12,
+      "firstSeenAt": "2026-12-04T20:47:59Z",
+      "lastSeenAt": "2026-12-04T20:47:59Z",
       "appearances": 1
     },
     {
@@ -192,6 +332,20 @@
       "appearances": 1
     },
     {
+      "fullName": "yc-software/qm",
+      "url": "https://github.com/yc-software/qm",
+      "description": "Multiplayer agent harness for teams",
+      "programmingLanguage": "TypeScript",
+      "stars": 16255,
+      "forks": 2019,
+      "starsInPeriod": 436,
+      "bestRank": 13,
+      "latestRank": 13,
+      "firstSeenAt": "2026-12-04T20:47:59Z",
+      "lastSeenAt": "2026-12-04T20:47:59Z",
+      "appearances": 1
+    },
+    {
       "fullName": "dream-num/univer",
       "url": "https://github.com/dream-num/univer",
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
@@ -203,6 +357,20 @@
       "latestRank": 14,
       "firstSeenAt": "2026-12-04T07:54:35Z",
       "lastSeenAt": "2026-12-04T07:54:35Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "programmingLanguage": "TypeScript",
+      "stars": 21628,
+      "forks": 2612,
+      "starsInPeriod": 1666,
+      "bestRank": 14,
+      "latestRank": 14,
+      "firstSeenAt": "2026-12-04T20:47:59Z",
+      "lastSeenAt": "2026-12-04T20:47:59Z",
       "appearances": 1
     },
     {
