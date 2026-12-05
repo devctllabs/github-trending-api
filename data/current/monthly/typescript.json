@@ -4,7 +4,7 @@
   "period": "monthly",
   "language": "typescript",
   "sourceUrl": "https://github.com/trending/typescript?since=monthly",
-  "observedAt": "2026-12-05T07:44:01Z",
+  "observedAt": "2026-12-05T20:28:28Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "programmingLanguage": "TypeScript",
-      "stars": 16524,
-      "forks": 1396,
+      "stars": 16597,
+      "forks": 1429,
       "starsInPeriod": 6704
     },
     {
@@ -24,29 +24,29 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "programmingLanguage": "TypeScript",
-      "stars": 16561,
-      "forks": 1908,
+      "stars": 16691,
+      "forks": 1918,
       "starsInPeriod": 7782
     },
     {
       "rank": 3,
-      "fullName": "milind-soni/OpenMausBot",
-      "url": "https://github.com/milind-soni/OpenMausBot",
-      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-      "programmingLanguage": "TypeScript",
-      "stars": 30690,
-      "forks": 4368,
-      "starsInPeriod": 18877
-    },
-    {
-      "rank": 4,
       "fullName": "pingdotgg/t3code",
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "programmingLanguage": "TypeScript",
-      "stars": 89722,
-      "forks": 15476,
+      "stars": 90179,
+      "forks": 15548,
       "starsInPeriod": 44283
+    },
+    {
+      "rank": 4,
+      "fullName": "milind-soni/OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+      "programmingLanguage": "TypeScript",
+      "stars": 30810,
+      "forks": 4383,
+      "starsInPeriod": 18877
     },
     {
       "rank": 5,
@@ -54,69 +54,69 @@
       "url": "https://github.com/nightly-labs/openbot",
       "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
       "programmingLanguage": "TypeScript",
-      "stars": 14401,
-      "forks": 1395,
+      "stars": 14551,
+      "forks": 1405,
       "starsInPeriod": 8864
     },
     {
       "rank": 6,
-      "fullName": "lobehub/lobehub",
-      "url": "https://github.com/lobehub/lobehub",
-      "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
-      "programmingLanguage": "TypeScript",
-      "stars": 86443,
-      "forks": 16401,
-      "starsInPeriod": 2817
-    },
-    {
-      "rank": 7,
       "fullName": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "programmingLanguage": "TypeScript",
-      "stars": 216937,
-      "forks": 11631,
+      "stars": 217179,
+      "forks": 11638,
       "starsInPeriod": 19059
     },
     {
+      "rank": 7,
+      "fullName": "lobehub/lobehub",
+      "url": "https://github.com/lobehub/lobehub",
+      "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+      "programmingLanguage": "TypeScript",
+      "stars": 86451,
+      "forks": 16402,
+      "starsInPeriod": 2817
+    },
+    {
       "rank": 8,
-      "fullName": "vercel-labs/skills",
-      "url": "https://github.com/vercel-labs/skills",
-      "description": "The open agent skills tool - npx skills",
-      "programmingLanguage": "TypeScript",
-      "stars": 42410,
-      "forks": 3784,
-      "starsInPeriod": 4391
-    },
-    {
-      "rank": 9,
-      "fullName": "tashfeenahmed/freellmapi",
-      "url": "https://github.com/tashfeenahmed/freellmapi",
-      "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
-      "programmingLanguage": "TypeScript",
-      "stars": 62357,
-      "forks": 9154,
-      "starsInPeriod": 15143
-    },
-    {
-      "rank": 10,
-      "fullName": "ag-ui-protocol/ag-ui",
-      "url": "https://github.com/ag-ui-protocol/ag-ui",
-      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "programmingLanguage": "TypeScript",
-      "stars": 22636,
-      "forks": 2062,
-      "starsInPeriod": 5677
-    },
-    {
-      "rank": 11,
       "fullName": "Vincentwei1021/video-shotcraft",
       "url": "https://github.com/Vincentwei1021/video-shotcraft",
       "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
       "programmingLanguage": "TypeScript",
-      "stars": 24934,
-      "forks": 2246,
+      "stars": 25090,
+      "forks": 2259,
       "starsInPeriod": 8057
+    },
+    {
+      "rank": 9,
+      "fullName": "vercel-labs/skills",
+      "url": "https://github.com/vercel-labs/skills",
+      "description": "The open agent skills tool - npx skills",
+      "programmingLanguage": "TypeScript",
+      "stars": 42475,
+      "forks": 3792,
+      "starsInPeriod": 4391
+    },
+    {
+      "rank": 10,
+      "fullName": "tashfeenahmed/freellmapi",
+      "url": "https://github.com/tashfeenahmed/freellmapi",
+      "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+      "programmingLanguage": "TypeScript",
+      "stars": 62570,
+      "forks": 9208,
+      "starsInPeriod": 15143
+    },
+    {
+      "rank": 11,
+      "fullName": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "programmingLanguage": "TypeScript",
+      "stars": 22657,
+      "forks": 2063,
+      "starsInPeriod": 5677
     },
     {
       "rank": 12,
@@ -124,69 +124,69 @@
       "url": "https://github.com/microsoft/playwright",
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
       "programmingLanguage": "TypeScript",
-      "stars": 101820,
-      "forks": 7078,
+      "stars": 101879,
+      "forks": 7085,
       "starsInPeriod": 2678
     },
     {
       "rank": 13,
-      "fullName": "CopilotKit/OpenBot",
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "programmingLanguage": "TypeScript",
-      "stars": 14707,
-      "forks": 1872,
-      "starsInPeriod": 4688
-    },
-    {
-      "rank": 14,
-      "fullName": "a2ui-project/a2ui",
-      "url": "https://github.com/a2ui-project/a2ui",
-      "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
-      "programmingLanguage": "TypeScript",
-      "stars": 19348,
-      "forks": 1542,
-      "starsInPeriod": 2400
-    },
-    {
-      "rank": 15,
       "fullName": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "programmingLanguage": "TypeScript",
-      "stars": 21736,
-      "forks": 2669,
+      "stars": 21867,
+      "forks": 2738,
       "starsInPeriod": 6360
     },
     {
+      "rank": 14,
+      "fullName": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "programmingLanguage": "TypeScript",
+      "stars": 14742,
+      "forks": 1875,
+      "starsInPeriod": 4688
+    },
+    {
+      "rank": 15,
+      "fullName": "a2ui-project/a2ui",
+      "url": "https://github.com/a2ui-project/a2ui",
+      "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
+      "programmingLanguage": "TypeScript",
+      "stars": 19379,
+      "forks": 1546,
+      "starsInPeriod": 2400
+    },
+    {
       "rank": 16,
-      "fullName": "QwenLM/qwen-code",
-      "url": "https://github.com/QwenLM/qwen-code",
-      "description": "An open-source AI coding agent that lives in your terminal.",
-      "programmingLanguage": "TypeScript",
-      "stars": 31122,
-      "forks": 3608,
-      "starsInPeriod": 2261
-    },
-    {
-      "rank": 17,
-      "fullName": "garrytan/gbrain",
-      "url": "https://github.com/garrytan/gbrain",
-      "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
-      "programmingLanguage": "TypeScript",
-      "stars": 33908,
-      "forks": 5080,
-      "starsInPeriod": 2481
-    },
-    {
-      "rank": 18,
       "fullName": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "programmingLanguage": "TypeScript",
-      "stars": 157025,
-      "forks": 10097,
+      "stars": 158082,
+      "forks": 10187,
       "starsInPeriod": 41734
+    },
+    {
+      "rank": 17,
+      "fullName": "QwenLM/qwen-code",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "description": "An open-source AI coding agent that lives in your terminal.",
+      "programmingLanguage": "TypeScript",
+      "stars": 31135,
+      "forks": 3612,
+      "starsInPeriod": 2261
+    },
+    {
+      "rank": 18,
+      "fullName": "garrytan/gbrain",
+      "url": "https://github.com/garrytan/gbrain",
+      "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
+      "programmingLanguage": "TypeScript",
+      "stars": 33947,
+      "forks": 5088,
+      "starsInPeriod": 2481
     },
     {
       "rank": 19,
@@ -194,8 +194,8 @@
       "url": "https://github.com/elie222/rakazo",
       "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
       "programmingLanguage": "TypeScript",
-      "stars": 11040,
-      "forks": 1950,
+      "stars": 11097,
+      "forks": 1964,
       "starsInPeriod": 4101
     },
     {
@@ -204,8 +204,8 @@
       "url": "https://github.com/getpaseo/paseo",
       "description": "Orchestrate multiple coding agents from desktop and mobile",
       "programmingLanguage": "TypeScript",
-      "stars": 27144,
-      "forks": 3337,
+      "stars": 27184,
+      "forks": 3343,
       "starsInPeriod": 4232
     }
   ]

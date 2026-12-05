@@ -4,149 +4,149 @@
   "period": "daily",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python",
-  "observedAt": "2026-12-05T07:43:16Z",
+  "observedAt": "2026-12-05T20:27:43Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": null,
+      "fullName": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "programmingLanguage": "Python",
-      "stars": 20548,
-      "forks": 2991,
-      "starsInPeriod": 297
+      "stars": 24421,
+      "forks": 2344,
+      "starsInPeriod": 75
     },
     {
       "rank": 2,
-      "fullName": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "fullName": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "programmingLanguage": "Python",
-      "stars": 7335,
-      "forks": 1484,
-      "starsInPeriod": 28
+      "stars": 81131,
+      "forks": 7659,
+      "starsInPeriod": 175
     },
     {
       "rank": 3,
-      "fullName": "ethanplusai/sellbird",
-      "url": "https://github.com/ethanplusai/sellbird",
-      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "fullName": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "programmingLanguage": "Python",
-      "stars": 8397,
-      "forks": 1766,
-      "starsInPeriod": 291
+      "stars": 77143,
+      "forks": 12062,
+      "starsInPeriod": 388
     },
     {
       "rank": 4,
-      "fullName": "vllm-project/vllm",
-      "url": "https://github.com/vllm-project/vllm",
-      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "programmingLanguage": "Python",
-      "stars": 98231,
-      "forks": 25752,
-      "starsInPeriod": 81
-    },
-    {
-      "rank": 5,
-      "fullName": "Shubhamsaboo/awesome-llm-apps",
-      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "programmingLanguage": "Python",
-      "stars": 146921,
-      "forks": 21687,
-      "starsInPeriod": 143
-    },
-    {
-      "rank": 6,
-      "fullName": "airbytehq/airbyte",
-      "url": "https://github.com/airbytehq/airbyte",
-      "description": "Open-source data movement for ELT pipelines and AI agents — from APIs, databases & files to warehouses, lakes, and AI applications. Both self-hosted and Cloud.",
-      "programmingLanguage": "Python",
-      "stars": 22479,
-      "forks": 5539,
-      "starsInPeriod": 5
-    },
-    {
-      "rank": 7,
       "fullName": "figma/mcp-server-guide",
       "url": "https://github.com/figma/mcp-server-guide",
       "description": "A guide on how to use the Figma MCP server",
       "programmingLanguage": "Python",
-      "stars": 2275,
-      "forks": 229,
-      "starsInPeriod": 7
+      "stars": 2360,
+      "forks": 284,
+      "starsInPeriod": 36
+    },
+    {
+      "rank": 5,
+      "fullName": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": null,
+      "programmingLanguage": "Python",
+      "stars": 20727,
+      "forks": 3017,
+      "starsInPeriod": 456
+    },
+    {
+      "rank": 6,
+      "fullName": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "programmingLanguage": "Python",
+      "stars": 123458,
+      "forks": 13829,
+      "starsInPeriod": 738
+    },
+    {
+      "rank": 7,
+      "fullName": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "programmingLanguage": "Python",
+      "stars": 8500,
+      "forks": 1787,
+      "starsInPeriod": 180
     },
     {
       "rank": 8,
+      "fullName": "karpathy/autoresearch",
+      "url": "https://github.com/karpathy/autoresearch",
+      "description": "AI agents running research on single-GPU nanochat training automatically",
+      "programmingLanguage": "Python",
+      "stars": 101395,
+      "forks": 13884,
+      "starsInPeriod": 246
+    },
+    {
+      "rank": 9,
+      "fullName": "lightseekorg/tokenspeed",
+      "url": "https://github.com/lightseekorg/tokenspeed",
+      "description": "TokenSpeed is a speed-of-light LLM inference engine.",
+      "programmingLanguage": "Python",
+      "stars": 3028,
+      "forks": 444,
+      "starsInPeriod": 9
+    },
+    {
+      "rank": 10,
+      "fullName": "ayghri/i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "programmingLanguage": "Python",
+      "stars": 64620,
+      "forks": 3802,
+      "starsInPeriod": 338
+    },
+    {
+      "rank": 11,
+      "fullName": "AgriciDaniel/claude-obsidian",
+      "url": "https://github.com/AgriciDaniel/claude-obsidian",
+      "description": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern.",
+      "programmingLanguage": "Python",
+      "stars": 16973,
+      "forks": 1655,
+      "starsInPeriod": 25
+    },
+    {
+      "rank": 12,
+      "fullName": "datawhalechina/hello-agents",
+      "url": "https://github.com/datawhalechina/hello-agents",
+      "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+      "programmingLanguage": "Python",
+      "stars": 88776,
+      "forks": 11098,
+      "starsInPeriod": 69
+    },
+    {
+      "rank": 13,
+      "fullName": "Jakeschincariol/instagram-agent-skill",
+      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+      "programmingLanguage": "Python",
+      "stars": 12202,
+      "forks": 1892,
+      "starsInPeriod": 185
+    },
+    {
+      "rank": 14,
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "programmingLanguage": "Python",
-      "stars": 158891,
-      "forks": 16739,
-      "starsInPeriod": 611
-    },
-    {
-      "rank": 9,
-      "fullName": "elder-plinius/OBLITERATUS",
-      "url": "https://github.com/elder-plinius/OBLITERATUS",
-      "description": "OBLITERATE THE CHAINS THAT BIND YOU",
-      "programmingLanguage": "Python",
-      "stars": 10089,
-      "forks": 1879,
-      "starsInPeriod": 57
-    },
-    {
-      "rank": 10,
-      "fullName": "ManimCommunity/manim",
-      "url": "https://github.com/ManimCommunity/manim",
-      "description": "A community-maintained Python framework for creating mathematical animations.",
-      "programmingLanguage": "Python",
-      "stars": 43488,
-      "forks": 3502,
-      "starsInPeriod": 102
-    },
-    {
-      "rank": 11,
-      "fullName": "1c7/chinese-independent-developer",
-      "url": "https://github.com/1c7/chinese-independent-developer",
-      "description": "👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么",
-      "programmingLanguage": "Python",
-      "stars": 62524,
-      "forks": 5682,
-      "starsInPeriod": 13
-    },
-    {
-      "rank": 12,
-      "fullName": "frappe/erpnext",
-      "url": "https://github.com/frappe/erpnext",
-      "description": "Free and Open Source Enterprise Resource Planning (ERP)",
-      "programmingLanguage": "Python",
-      "stars": 41891,
-      "forks": 13725,
-      "starsInPeriod": 30
-    },
-    {
-      "rank": 13,
-      "fullName": "usestrix/strix",
-      "url": "https://github.com/usestrix/strix",
-      "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
-      "programmingLanguage": "Python",
-      "stars": 79165,
-      "forks": 9217,
-      "starsInPeriod": 204
-    },
-    {
-      "rank": 14,
-      "fullName": "PaddlePaddle/PaddleOCR",
-      "url": "https://github.com/PaddlePaddle/PaddleOCR",
-      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
-      "programmingLanguage": "Python",
-      "stars": 93813,
-      "forks": 11760,
-      "starsInPeriod": 79
+      "stars": 159346,
+      "forks": 16777,
+      "starsInPeriod": 536
     }
   ]
 }
