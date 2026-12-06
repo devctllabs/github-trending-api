@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go",
-  "observedAt": "2026-12-05T20:28:02Z",
+  "observedAt": "2026-12-06T07:29:02Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "programmingLanguage": "Go",
-      "stars": 58362,
-      "forks": 4642,
-      "starsInPeriod": 159
+      "stars": 58397,
+      "forks": 4645,
+      "starsInPeriod": 156
     },
     {
       "rank": 2,
@@ -24,9 +24,9 @@
       "url": "https://github.com/goreleaser/goreleaser",
       "description": "Release engineering, simplified",
       "programmingLanguage": "Go",
-      "stars": 16189,
+      "stars": 16193,
       "forks": 1224,
-      "starsInPeriod": 8
+      "starsInPeriod": 11
     },
     {
       "rank": 3,
@@ -34,9 +34,9 @@
       "url": "https://github.com/gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
       "programmingLanguage": "Go",
-      "stars": 40416,
-      "forks": 2279,
-      "starsInPeriod": 23
+      "stars": 40425,
+      "forks": 2277,
+      "starsInPeriod": 24
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
       "url": "https://github.com/wailsapp/wails",
       "description": "Create beautiful applications using Go",
       "programmingLanguage": "Go",
-      "stars": 37277,
+      "stars": 37287,
       "forks": 1959,
-      "starsInPeriod": 14
+      "starsInPeriod": 13
     },
     {
       "rank": 5,
@@ -54,9 +54,9 @@
       "url": "https://github.com/grafana/agento11y",
       "description": "Actually Useful Agent Observability",
       "programmingLanguage": "Go",
-      "stars": 252,
-      "forks": 43,
-      "starsInPeriod": 19
+      "stars": 259,
+      "forks": 44,
+      "starsInPeriod": 18
     },
     {
       "rank": 6,
@@ -64,7 +64,7 @@
       "url": "https://github.com/FiloSottile/age",
       "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
       "programmingLanguage": "Go",
-      "stars": 24748,
+      "stars": 24765,
       "forks": 707,
       "starsInPeriod": 49
     },
@@ -74,9 +74,9 @@
       "url": "https://github.com/ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "programmingLanguage": "Go",
-      "stars": 189247,
-      "forks": 19416,
-      "starsInPeriod": 162
+      "stars": 189297,
+      "forks": 19429,
+      "starsInPeriod": 157
     },
     {
       "rank": 8,
@@ -84,8 +84,8 @@
       "url": "https://github.com/helm/helm",
       "description": "The Kubernetes Package Manager",
       "programmingLanguage": "Go",
-      "stars": 30596,
-      "forks": 7952,
+      "stars": 30602,
+      "forks": 7953,
       "starsInPeriod": 17
     },
     {
@@ -94,9 +94,9 @@
       "url": "https://github.com/istio/istio",
       "description": "Connect, secure, control, and observe services.",
       "programmingLanguage": "Go",
-      "stars": 38563,
-      "forks": 8469,
-      "starsInPeriod": 3
+      "stars": 38564,
+      "forks": 8466,
+      "starsInPeriod": 4
     },
     {
       "rank": 10,
@@ -104,7 +104,7 @@
       "url": "https://github.com/traefik/traefik",
       "description": "The Cloud Native Application Proxy",
       "programmingLanguage": "Go",
-      "stars": 65986,
+      "stars": 65999,
       "forks": 6345,
       "starsInPeriod": 38
     },
@@ -114,9 +114,9 @@
       "url": "https://github.com/Velocidex/velociraptor",
       "description": "Digging Deeper....",
       "programmingLanguage": "Go",
-      "stars": 4561,
-      "forks": 768,
-      "starsInPeriod": 11
+      "stars": 4566,
+      "forks": 770,
+      "starsInPeriod": 10
     },
     {
       "rank": 12,
@@ -124,7 +124,7 @@
       "url": "https://github.com/misakano7545/workbuddy2api-panel",
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "programmingLanguage": "Go",
-      "stars": 1727,
+      "stars": 1731,
       "forks": 430,
       "starsInPeriod": 26
     },
@@ -134,8 +134,8 @@
       "url": "https://github.com/juanfont/headscale",
       "description": "An open source, self-hosted implementation of the Tailscale control server",
       "programmingLanguage": "Go",
-      "stars": 46485,
-      "forks": 2707,
+      "stars": 46503,
+      "forks": 2706,
       "starsInPeriod": 59
     },
     {
@@ -144,9 +144,9 @@
       "url": "https://github.com/k3s-io/k3s",
       "description": "Lightweight Kubernetes",
       "programmingLanguage": "Go",
-      "stars": 34663,
-      "forks": 2803,
-      "starsInPeriod": 19
+      "stars": 34669,
+      "forks": 2804,
+      "starsInPeriod": 20
     },
     {
       "rank": 15,
@@ -154,8 +154,8 @@
       "url": "https://github.com/argoproj/argo-cd",
       "description": "Declarative Continuous Deployment for Kubernetes",
       "programmingLanguage": "Go",
-      "stars": 24760,
-      "forks": 8170,
+      "stars": 24765,
+      "forks": 8172,
       "starsInPeriod": 16
     },
     {
@@ -164,9 +164,9 @@
       "url": "https://github.com/multica-ai/multica",
       "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
       "programmingLanguage": "Go",
-      "stars": 59238,
-      "forks": 7799,
-      "starsInPeriod": 65
+      "stars": 59266,
+      "forks": 7801,
+      "starsInPeriod": 77
     },
     {
       "rank": 17,
@@ -174,9 +174,9 @@
       "url": "https://github.com/linguo2625469/workbuddy2api-panel",
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "programmingLanguage": "Go",
-      "stars": 5077,
-      "forks": 1816,
-      "starsInPeriod": 15
+      "stars": 5078,
+      "forks": 1817,
+      "starsInPeriod": 16
     }
   ]
 }
