@@ -5,7 +5,7 @@
   "period": "daily",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go",
-  "updatedAt": "2026-12-06T07:29:02Z",
+  "updatedAt": "2026-12-06T20:29:17Z",
   "latestStatus": "complete",
   "latestIssues": [],
   "items": [
@@ -24,6 +24,20 @@
       "appearances": 1
     },
     {
+      "fullName": "GopeedLab/gopeed",
+      "url": "https://github.com/GopeedLab/gopeed",
+      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "programmingLanguage": "Go",
+      "stars": 29017,
+      "forks": 1902,
+      "starsInPeriod": 133,
+      "bestRank": 1,
+      "latestRank": 1,
+      "firstSeenAt": "2026-12-06T20:29:17Z",
+      "lastSeenAt": "2026-12-06T20:29:17Z",
+      "appearances": 1
+    },
+    {
       "fullName": "goreleaser/goreleaser",
       "url": "https://github.com/goreleaser/goreleaser",
       "description": "Release engineering, simplified",
@@ -38,18 +52,46 @@
       "appearances": 1
     },
     {
+      "fullName": "CarterPerez-dev/Cybersecurity-Projects",
+      "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
+      "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
+      "programmingLanguage": "Go",
+      "stars": 9826,
+      "forks": 1450,
+      "starsInPeriod": 31,
+      "bestRank": 2,
+      "latestRank": 2,
+      "firstSeenAt": "2026-12-06T20:29:17Z",
+      "lastSeenAt": "2026-12-06T20:29:17Z",
+      "appearances": 1
+    },
+    {
       "fullName": "gofiber/fiber",
       "url": "https://github.com/gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
       "programmingLanguage": "Go",
-      "stars": 40425,
-      "forks": 2277,
-      "starsInPeriod": 24,
+      "stars": 40435,
+      "forks": 2276,
+      "starsInPeriod": 16,
+      "bestRank": 3,
+      "latestRank": 8,
+      "firstSeenAt": "2026-12-06T07:29:02Z",
+      "lastSeenAt": "2026-12-06T20:29:17Z",
+      "appearances": 2
+    },
+    {
+      "fullName": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "programmingLanguage": "Go",
+      "stars": 189374,
+      "forks": 19439,
+      "starsInPeriod": 159,
       "bestRank": 3,
       "latestRank": 3,
       "firstSeenAt": "2026-12-06T07:29:02Z",
-      "lastSeenAt": "2026-12-06T07:29:02Z",
-      "appearances": 1
+      "lastSeenAt": "2026-12-06T20:29:17Z",
+      "appearances": 2
     },
     {
       "fullName": "wailsapp/wails",
@@ -63,6 +105,20 @@
       "latestRank": 4,
       "firstSeenAt": "2026-12-06T07:29:02Z",
       "lastSeenAt": "2026-12-06T07:29:02Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "henrygd/beszel",
+      "url": "https://github.com/henrygd/beszel",
+      "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
+      "programmingLanguage": "Go",
+      "stars": 27914,
+      "forks": 1241,
+      "starsInPeriod": 21,
+      "bestRank": 4,
+      "latestRank": 4,
+      "firstSeenAt": "2026-12-06T20:29:17Z",
+      "lastSeenAt": "2026-12-06T20:29:17Z",
       "appearances": 1
     },
     {
@@ -80,6 +136,20 @@
       "appearances": 1
     },
     {
+      "fullName": "Armur-Ai/Pentest-Swarm-AI",
+      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
+      "programmingLanguage": "Go",
+      "stars": 3437,
+      "forks": 653,
+      "starsInPeriod": 34,
+      "bestRank": 5,
+      "latestRank": 5,
+      "firstSeenAt": "2026-12-06T20:29:17Z",
+      "lastSeenAt": "2026-12-06T20:29:17Z",
+      "appearances": 1
+    },
+    {
       "fullName": "FiloSottile/age",
       "url": "https://github.com/FiloSottile/age",
       "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
@@ -94,17 +164,31 @@
       "appearances": 1
     },
     {
-      "fullName": "ollama/ollama",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "fullName": "jaegertracing/jaeger",
+      "url": "https://github.com/jaegertracing/jaeger",
+      "description": "CNCF Jaeger, a Distributed Tracing Platform",
       "programmingLanguage": "Go",
-      "stars": 189297,
-      "forks": 19429,
-      "starsInPeriod": 157,
+      "stars": 23489,
+      "forks": 3316,
+      "starsInPeriod": 4,
+      "bestRank": 6,
+      "latestRank": 6,
+      "firstSeenAt": "2026-12-06T20:29:17Z",
+      "lastSeenAt": "2026-12-06T20:29:17Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "guohuiyuan/go-music-dl",
+      "url": "https://github.com/guohuiyuan/go-music-dl",
+      "description": "一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443",
+      "programmingLanguage": "Go",
+      "stars": 7161,
+      "forks": 682,
+      "starsInPeriod": 54,
       "bestRank": 7,
       "latestRank": 7,
-      "firstSeenAt": "2026-12-06T07:29:02Z",
-      "lastSeenAt": "2026-12-06T07:29:02Z",
+      "firstSeenAt": "2026-12-06T20:29:17Z",
+      "lastSeenAt": "2026-12-06T20:29:17Z",
       "appearances": 1
     },
     {
@@ -136,17 +220,45 @@
       "appearances": 1
     },
     {
+      "fullName": "restic/restic",
+      "url": "https://github.com/restic/restic",
+      "description": "Fast, secure, efficient backup program",
+      "programmingLanguage": "Go",
+      "stars": 37749,
+      "forks": 2025,
+      "starsInPeriod": 40,
+      "bestRank": 9,
+      "latestRank": 9,
+      "firstSeenAt": "2026-12-06T20:29:17Z",
+      "lastSeenAt": "2026-12-06T20:29:17Z",
+      "appearances": 1
+    },
+    {
       "fullName": "traefik/traefik",
       "url": "https://github.com/traefik/traefik",
       "description": "The Cloud Native Application Proxy",
       "programmingLanguage": "Go",
-      "stars": 65999,
-      "forks": 6345,
-      "starsInPeriod": 38,
+      "stars": 66008,
+      "forks": 6348,
+      "starsInPeriod": 30,
+      "bestRank": 10,
+      "latestRank": 14,
+      "firstSeenAt": "2026-12-06T07:29:02Z",
+      "lastSeenAt": "2026-12-06T20:29:17Z",
+      "appearances": 2
+    },
+    {
+      "fullName": "WireGuard/wireguard-go",
+      "url": "https://github.com/WireGuard/wireguard-go",
+      "description": "Mirror only. Official repository is at https://git.zx2c4.com/wireguard-go",
+      "programmingLanguage": "Go",
+      "stars": 4685,
+      "forks": 1774,
+      "starsInPeriod": 16,
       "bestRank": 10,
       "latestRank": 10,
-      "firstSeenAt": "2026-12-06T07:29:02Z",
-      "lastSeenAt": "2026-12-06T07:29:02Z",
+      "firstSeenAt": "2026-12-06T20:29:17Z",
+      "lastSeenAt": "2026-12-06T20:29:17Z",
       "appearances": 1
     },
     {
@@ -164,6 +276,20 @@
       "appearances": 1
     },
     {
+      "fullName": "kubeflow/trainer",
+      "url": "https://github.com/kubeflow/trainer",
+      "description": "Distributed AI Model Training and LLM Fine-Tuning on Kubernetes",
+      "programmingLanguage": "Go",
+      "stars": 2301,
+      "forks": 1148,
+      "starsInPeriod": 0,
+      "bestRank": 11,
+      "latestRank": 11,
+      "firstSeenAt": "2026-12-06T20:29:17Z",
+      "lastSeenAt": "2026-12-06T20:29:17Z",
+      "appearances": 1
+    },
+    {
       "fullName": "misakano7545/workbuddy2api-panel",
       "url": "https://github.com/misakano7545/workbuddy2api-panel",
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
@@ -178,6 +304,20 @@
       "appearances": 1
     },
     {
+      "fullName": "micro-editor/micro",
+      "url": "https://github.com/micro-editor/micro",
+      "description": "A modern and intuitive terminal-based text editor",
+      "programmingLanguage": "Go",
+      "stars": 30111,
+      "forks": 1421,
+      "starsInPeriod": 19,
+      "bestRank": 12,
+      "latestRank": 12,
+      "firstSeenAt": "2026-12-06T20:29:17Z",
+      "lastSeenAt": "2026-12-06T20:29:17Z",
+      "appearances": 1
+    },
+    {
       "fullName": "juanfont/headscale",
       "url": "https://github.com/juanfont/headscale",
       "description": "An open source, self-hosted implementation of the Tailscale control server",
@@ -189,6 +329,20 @@
       "latestRank": 13,
       "firstSeenAt": "2026-12-06T07:29:02Z",
       "lastSeenAt": "2026-12-06T07:29:02Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "coder/coder",
+      "url": "https://github.com/coder/coder",
+      "description": "Secure environments for developers and their agents",
+      "programmingLanguage": "Go",
+      "stars": 17575,
+      "forks": 1707,
+      "starsInPeriod": 12,
+      "bestRank": 13,
+      "latestRank": 13,
+      "firstSeenAt": "2026-12-06T20:29:17Z",
+      "lastSeenAt": "2026-12-06T20:29:17Z",
       "appearances": 1
     },
     {
@@ -220,6 +374,20 @@
       "appearances": 1
     },
     {
+      "fullName": "google/osv.dev",
+      "url": "https://github.com/google/osv.dev",
+      "description": "Open source vulnerability DB and triage service.",
+      "programmingLanguage": "Go",
+      "stars": 3117,
+      "forks": 404,
+      "starsInPeriod": 3,
+      "bestRank": 15,
+      "latestRank": 15,
+      "firstSeenAt": "2026-12-06T20:29:17Z",
+      "lastSeenAt": "2026-12-06T20:29:17Z",
+      "appearances": 1
+    },
+    {
       "fullName": "multica-ai/multica",
       "url": "https://github.com/multica-ai/multica",
       "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
@@ -234,6 +402,20 @@
       "appearances": 1
     },
     {
+      "fullName": "gotify/server",
+      "url": "https://github.com/gotify/server",
+      "description": "A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)",
+      "programmingLanguage": "Go",
+      "stars": 16263,
+      "forks": 908,
+      "starsInPeriod": 4,
+      "bestRank": 16,
+      "latestRank": 16,
+      "firstSeenAt": "2026-12-06T20:29:17Z",
+      "lastSeenAt": "2026-12-06T20:29:17Z",
+      "appearances": 1
+    },
+    {
       "fullName": "linguo2625469/workbuddy2api-panel",
       "url": "https://github.com/linguo2625469/workbuddy2api-panel",
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
@@ -245,6 +427,34 @@
       "latestRank": 17,
       "firstSeenAt": "2026-12-06T07:29:02Z",
       "lastSeenAt": "2026-12-06T07:29:02Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "open-telemetry/opentelemetry-collector",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector",
+      "description": "OpenTelemetry Collector",
+      "programmingLanguage": "Go",
+      "stars": 7837,
+      "forks": 2392,
+      "starsInPeriod": 3,
+      "bestRank": 17,
+      "latestRank": 17,
+      "firstSeenAt": "2026-12-06T20:29:17Z",
+      "lastSeenAt": "2026-12-06T20:29:17Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "Asymptote-Labs/agent-beacon",
+      "url": "https://github.com/Asymptote-Labs/agent-beacon",
+      "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+      "programmingLanguage": "Go",
+      "stars": 4093,
+      "forks": 362,
+      "starsInPeriod": 47,
+      "bestRank": 18,
+      "latestRank": 18,
+      "firstSeenAt": "2026-12-06T20:29:17Z",
+      "lastSeenAt": "2026-12-06T20:29:17Z",
       "appearances": 1
     }
   ]

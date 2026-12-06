@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust?since=weekly",
-  "observedAt": "2026-12-06T07:28:56Z",
+  "observedAt": "2026-12-06T20:29:10Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 9876,
-      "forks": 736,
+      "stars": 10468,
+      "forks": 779,
       "starsInPeriod": 639
     },
     {
@@ -24,49 +24,29 @@
       "url": "https://github.com/lbjlaq/Antigravity-Manager",
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "programmingLanguage": "Rust",
-      "stars": 34989,
-      "forks": 3659,
+      "stars": 35023,
+      "forks": 3664,
       "starsInPeriod": 580
     },
     {
       "rank": 3,
+      "fullName": "LootJunkieAzza/NVForever",
+      "url": "https://github.com/LootJunkieAzza/NVForever",
+      "description": "NVForever Rebuilt New Vegas Game Engine in Rust",
+      "programmingLanguage": "Rust",
+      "stars": 368,
+      "forks": 58,
+      "starsInPeriod": 136
+    },
+    {
+      "rank": 4,
       "fullName": "rustdesk/rustdesk",
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "programmingLanguage": "Rust",
-      "stars": 133447,
-      "forks": 21765,
+      "stars": 133561,
+      "forks": 21803,
       "starsInPeriod": 1519
-    },
-    {
-      "rank": 4,
-      "fullName": "ajeetdsouza/zoxide",
-      "url": "https://github.com/ajeetdsouza/zoxide",
-      "description": "A smarter cd command. Supports all major shells.",
-      "programmingLanguage": "Rust",
-      "stars": 41048,
-      "forks": 1046,
-      "starsInPeriod": 268
-    },
-    {
-      "rank": 5,
-      "fullName": "pydantic/monty",
-      "url": "https://github.com/pydantic/monty",
-      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "programmingLanguage": "Rust",
-      "stars": 9259,
-      "forks": 534,
-      "starsInPeriod": 112
-    },
-    {
-      "rank": 6,
-      "fullName": "hyperium/hyper",
-      "url": "https://github.com/hyperium/hyper",
-      "description": "An HTTP library for Rust",
-      "programmingLanguage": "Rust",
-      "stars": 16570,
-      "forks": 1859,
-      "starsInPeriod": 72
     }
   ]
 }
