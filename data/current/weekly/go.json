@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go?since=weekly",
-  "observedAt": "2026-12-06T20:29:20Z",
+  "observedAt": "2026-12-07T08:05:14Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/zzet/gortex",
       "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
       "programmingLanguage": "Go",
-      "stars": 2847,
-      "forks": 294,
-      "starsInPeriod": 724
+      "stars": 2850,
+      "forks": 295,
+      "starsInPeriod": 373
     },
     {
       "rank": 2,
@@ -24,9 +24,9 @@
       "url": "https://github.com/tailscale/tailcat",
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "programmingLanguage": "Go",
-      "stars": 12183,
-      "forks": 582,
-      "starsInPeriod": 1880
+      "stars": 12214,
+      "forks": 583,
+      "starsInPeriod": 1837
     },
     {
       "rank": 3,
@@ -34,9 +34,9 @@
       "url": "https://github.com/FiloSottile/age",
       "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
       "programmingLanguage": "Go",
-      "stars": 24788,
+      "stars": 24802,
       "forks": 708,
-      "starsInPeriod": 239
+      "starsInPeriod": 258
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
       "url": "https://github.com/tinygo-org/tinygo",
       "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
       "programmingLanguage": "Go",
-      "stars": 18193,
+      "stars": 18194,
       "forks": 1144,
-      "starsInPeriod": 244
+      "starsInPeriod": 249
     },
     {
       "rank": 5,
@@ -54,9 +54,9 @@
       "url": "https://github.com/googleapis/mcp-toolbox",
       "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
       "programmingLanguage": "Go",
-      "stars": 17114,
-      "forks": 1838,
-      "starsInPeriod": 104
+      "stars": 17144,
+      "forks": 1839,
+      "starsInPeriod": 102
     },
     {
       "rank": 6,
@@ -64,9 +64,9 @@
       "url": "https://github.com/netdata/netdata",
       "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
       "programmingLanguage": "Go",
-      "stars": 81800,
+      "stars": 81811,
       "forks": 6756,
-      "starsInPeriod": 137
+      "starsInPeriod": 138
     },
     {
       "rank": 7,
@@ -74,9 +74,9 @@
       "url": "https://github.com/avelino/awesome-go",
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "programmingLanguage": "Go",
-      "stars": 197892,
-      "forks": 13828,
-      "starsInPeriod": 1329
+      "stars": 197977,
+      "forks": 13831,
+      "starsInPeriod": 1306
     },
     {
       "rank": 8,
@@ -85,8 +85,8 @@
       "description": "Meshery, the cloud native manager",
       "programmingLanguage": "Go",
       "stars": 12435,
-      "forks": 4402,
-      "starsInPeriod": 85
+      "forks": 4403,
+      "starsInPeriod": 77
     },
     {
       "rank": 9,
@@ -94,9 +94,9 @@
       "url": "https://github.com/NdoleStudio/httpsms",
       "description": "Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.",
       "programmingLanguage": "Go",
-      "stars": 7190,
-      "forks": 1258,
-      "starsInPeriod": 733
+      "stars": 7200,
+      "forks": 1260,
+      "starsInPeriod": 479
     },
     {
       "rank": 10,
@@ -104,9 +104,9 @@
       "url": "https://github.com/skyhook-io/radar",
       "description": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.",
       "programmingLanguage": "Go",
-      "stars": 4362,
+      "stars": 4372,
       "forks": 289,
-      "starsInPeriod": 113
+      "starsInPeriod": 103
     },
     {
       "rank": 11,
@@ -114,9 +114,9 @@
       "url": "https://github.com/GopeedLab/gopeed",
       "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "programmingLanguage": "Go",
-      "stars": 29017,
-      "forks": 1902,
-      "starsInPeriod": 768
+      "stars": 29095,
+      "forks": 1912,
+      "starsInPeriod": 865
     },
     {
       "rank": 12,
@@ -124,9 +124,9 @@
       "url": "https://github.com/JuliusBrussee/caveman",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "programmingLanguage": "Go",
-      "stars": 125237,
-      "forks": 7352,
-      "starsInPeriod": 1694
+      "stars": 125307,
+      "forks": 7356,
+      "starsInPeriod": 1698
     },
     {
       "rank": 13,
@@ -134,9 +134,9 @@
       "url": "https://github.com/multica-ai/multica",
       "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
       "programmingLanguage": "Go",
-      "stars": 59303,
-      "forks": 7807,
-      "starsInPeriod": 1016
+      "stars": 59370,
+      "forks": 7817,
+      "starsInPeriod": 1005
     },
     {
       "rank": 14,
@@ -144,9 +144,9 @@
       "url": "https://github.com/grafana/grafana",
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "programmingLanguage": "Go",
-      "stars": 78482,
+      "stars": 78509,
       "forks": 15087,
-      "starsInPeriod": 315
+      "starsInPeriod": 233
     },
     {
       "rank": 15,
@@ -154,9 +154,9 @@
       "url": "https://github.com/slavakurilyak/awesome-ai-agents",
       "description": "Awesome list of 300+ agentic AI resources",
       "programmingLanguage": "Go",
-      "stars": 3080,
-      "forks": 810,
-      "starsInPeriod": 106
+      "stars": 3082,
+      "forks": 811,
+      "starsInPeriod": 104
     },
     {
       "rank": 16,
@@ -164,9 +164,9 @@
       "url": "https://github.com/gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
       "programmingLanguage": "Go",
-      "stars": 40435,
-      "forks": 2276,
-      "starsInPeriod": 89
+      "stars": 40445,
+      "forks": 2271,
+      "starsInPeriod": 96
     },
     {
       "rank": 17,
@@ -175,7 +175,7 @@
       "description": "Distributed AI Model Training and LLM Fine-Tuning on Kubernetes",
       "programmingLanguage": "Go",
       "stars": 2301,
-      "forks": 1148,
+      "forks": 1146,
       "starsInPeriod": 7
     }
   ]

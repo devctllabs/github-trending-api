@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "all",
   "sourceUrl": "https://github.com/trending",
-  "observedAt": "2026-12-06T20:28:48Z",
+  "observedAt": "2026-12-07T08:04:40Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "programmingLanguage": "C++",
-      "stars": 53529,
-      "forks": 6175,
-      "starsInPeriod": 1171
+      "stars": 54964,
+      "forks": 6341,
+      "starsInPeriod": 1170
     },
     {
       "rank": 2,
@@ -24,8 +24,8 @@
       "url": "https://github.com/bitcoin/bitcoin",
       "description": "Bitcoin Core integration/staging tree",
       "programmingLanguage": "C++",
-      "stars": 91616,
-      "forks": 39706,
+      "stars": 91878,
+      "forks": 39767,
       "starsInPeriod": 276
     },
     {
@@ -34,9 +34,9 @@
       "url": "https://github.com/andrewyng/openworker",
       "description": null,
       "programmingLanguage": "Python",
-      "stars": 21286,
-      "forks": 3112,
-      "starsInPeriod": 498
+      "stars": 21645,
+      "forks": 3184,
+      "starsInPeriod": 427
     },
     {
       "rank": 4,
@@ -44,39 +44,39 @@
       "url": "https://github.com/jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "programmingLanguage": "Python",
-      "stars": 24707,
-      "forks": 2416,
-      "starsInPeriod": 307
+      "stars": 24850,
+      "forks": 2468,
+      "starsInPeriod": 306
     },
     {
       "rank": 5,
+      "fullName": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "programmingLanguage": "C++",
+      "stars": 3630,
+      "forks": 683,
+      "starsInPeriod": 304
+    },
+    {
+      "rank": 6,
       "fullName": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "programmingLanguage": "TypeScript",
-      "stars": 32489,
-      "forks": 2775,
+      "stars": 32751,
+      "forks": 2840,
       "starsInPeriod": 702
     },
     {
-      "rank": 6,
+      "rank": 7,
       "fullName": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "programmingLanguage": "TypeScript",
-      "stars": 61296,
-      "forks": 5084,
+      "stars": 61495,
+      "forks": 5140,
       "starsInPeriod": 405
-    },
-    {
-      "rank": 7,
-      "fullName": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "programmingLanguage": "Python",
-      "stars": 124346,
-      "forks": 13958,
-      "starsInPeriod": 736
     },
     {
       "rank": 8,
@@ -84,9 +84,9 @@
       "url": "https://github.com/RinDig/icm-architect",
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "programmingLanguage": "Python",
-      "stars": 7114,
-      "forks": 622,
-      "starsInPeriod": 2810
+      "stars": 7696,
+      "forks": 692,
+      "starsInPeriod": 2723
     },
     {
       "rank": 9,
@@ -94,8 +94,8 @@
       "url": "https://github.com/unslothai/unsloth",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "programmingLanguage": "Python",
-      "stars": 81607,
-      "forks": 7713,
+      "stars": 81817,
+      "forks": 7786,
       "starsInPeriod": 476
     },
     {
@@ -104,9 +104,9 @@
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "programmingLanguage": "TypeScript",
-      "stars": 19121,
-      "forks": 1405,
-      "starsInPeriod": 1055
+      "stars": 19744,
+      "forks": 1490,
+      "starsInPeriod": 1056
     },
     {
       "rank": 11,
@@ -114,8 +114,8 @@
       "url": "https://github.com/ArnasDon/wacrm",
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "programmingLanguage": "TypeScript",
-      "stars": 3536,
-      "forks": 7435,
+      "stars": 3717,
+      "forks": 7535,
       "starsInPeriod": 357
     },
     {
@@ -124,8 +124,8 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "programmingLanguage": "Python",
-      "stars": 7693,
-      "forks": 1549,
+      "stars": 8062,
+      "forks": 1624,
       "starsInPeriod": 73
     }
   ]
