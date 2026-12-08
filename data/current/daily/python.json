@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python",
-  "observedAt": "2026-12-08T01:58:04Z",
+  "observedAt": "2026-12-08T18:20:58Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,169 +14,199 @@
       "url": "https://github.com/RinDig/icm-architect",
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "programmingLanguage": "Python",
-      "stars": 8907,
-      "forks": 825,
-      "starsInPeriod": 1293
+      "stars": 9851,
+      "forks": 959,
+      "starsInPeriod": 1704
     },
     {
       "rank": 2,
-      "fullName": "unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "fullName": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
       "programmingLanguage": "Python",
-      "stars": 82141,
-      "forks": 7860,
-      "starsInPeriod": 483
+      "stars": 82299,
+      "forks": 14882,
+      "starsInPeriod": 219
     },
     {
       "rank": 3,
-      "fullName": "jundot/omlx",
-      "url": "https://github.com/jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "programmingLanguage": "Python",
-      "stars": 25025,
-      "forks": 2547,
-      "starsInPeriod": 305
-    },
-    {
-      "rank": 4,
       "fullName": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "programmingLanguage": "Python",
-      "stars": 8574,
-      "forks": 1723,
-      "starsInPeriod": 684
+      "stars": 9074,
+      "forks": 1822,
+      "starsInPeriod": 713
+    },
+    {
+      "rank": 4,
+      "fullName": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "programmingLanguage": "Python",
+      "stars": 82455,
+      "forks": 7943,
+      "starsInPeriod": 464
     },
     {
       "rank": 5,
-      "fullName": "ayghri/i-have-adhd",
-      "url": "https://github.com/ayghri/i-have-adhd",
-      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-      "programmingLanguage": "Python",
-      "stars": 65299,
-      "forks": 3846,
-      "starsInPeriod": 337
-    },
-    {
-      "rank": 6,
       "fullName": "andrewyng/openworker",
       "url": "https://github.com/andrewyng/openworker",
       "description": null,
       "programmingLanguage": "Python",
-      "stars": 21935,
-      "forks": 3247,
-      "starsInPeriod": 720
+      "stars": 22093,
+      "forks": 3285,
+      "starsInPeriod": 241
+    },
+    {
+      "rank": 6,
+      "fullName": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "programmingLanguage": "Python",
+      "stars": 98494,
+      "forks": 25904,
+      "starsInPeriod": 98
     },
     {
       "rank": 7,
-      "fullName": "ethanplusai/sellbird",
-      "url": "https://github.com/ethanplusai/sellbird",
-      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "fullName": "zulip/zulip",
+      "url": "https://github.com/zulip/zulip",
+      "description": "Zulip server and web application. Open-source team chat that helps teams stay productive and focused.",
       "programmingLanguage": "Python",
-      "stars": 8978,
-      "forks": 1890,
-      "starsInPeriod": 190
+      "stars": 26397,
+      "forks": 10798,
+      "starsInPeriod": 13
     },
     {
       "rank": 8,
-      "fullName": "microsoft/graphrag",
-      "url": "https://github.com/microsoft/graphrag",
-      "description": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
+      "fullName": "ayghri/i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "programmingLanguage": "Python",
-      "stars": 36955,
-      "forks": 3919,
-      "starsInPeriod": 84
+      "stars": 65494,
+      "forks": 3857,
+      "starsInPeriod": 308
     },
     {
       "rank": 9,
-      "fullName": "jaredpalmer/kev",
-      "url": "https://github.com/jaredpalmer/kev",
-      "description": "Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own",
-      "programmingLanguage": "Python",
-      "stars": 10478,
-      "forks": 730,
-      "starsInPeriod": 184
-    },
-    {
-      "rank": 10,
-      "fullName": "3b1b/manim",
-      "url": "https://github.com/3b1b/manim",
-      "description": "Animation engine for explanatory math videos",
-      "programmingLanguage": "Python",
-      "stars": 97458,
-      "forks": 7998,
-      "starsInPeriod": 66
-    },
-    {
-      "rank": 11,
-      "fullName": "ffroliva/gflow-cli",
-      "url": "https://github.com/ffroliva/gflow-cli",
-      "description": "MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Free, MIT, on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.",
-      "programmingLanguage": "Python",
-      "stars": 1688,
-      "forks": 236,
-      "starsInPeriod": 111
-    },
-    {
-      "rank": 12,
-      "fullName": "turboderp-org/exllamav3",
-      "url": "https://github.com/turboderp-org/exllamav3",
-      "description": "An optimized quantization and inference library for running LLMs locally on modern consumer-class GPUs",
-      "programmingLanguage": "Python",
-      "stars": 1943,
-      "forks": 347,
-      "starsInPeriod": 6
-    },
-    {
-      "rank": 13,
-      "fullName": "ManimCommunity/manim",
-      "url": "https://github.com/ManimCommunity/manim",
-      "description": "A community-maintained Python framework for creating mathematical animations.",
-      "programmingLanguage": "Python",
-      "stars": 43693,
-      "forks": 3551,
-      "starsInPeriod": 85
-    },
-    {
-      "rank": 14,
-      "fullName": "datawhalechina/hello-agents",
-      "url": "https://github.com/datawhalechina/hello-agents",
-      "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
-      "programmingLanguage": "Python",
-      "stars": 89223,
-      "forks": 11149,
-      "starsInPeriod": 309
-    },
-    {
-      "rank": 15,
-      "fullName": "homeassistant-ai/ha-mcp",
-      "url": "https://github.com/homeassistant-ai/ha-mcp",
-      "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
-      "programmingLanguage": "Python",
-      "stars": 8344,
-      "forks": 489,
-      "starsInPeriod": 35
-    },
-    {
-      "rank": 16,
-      "fullName": "yt-dlp/yt-dlp",
-      "url": "https://github.com/yt-dlp/yt-dlp",
-      "description": "A feature-rich command-line audio/video downloader",
-      "programmingLanguage": "Python",
-      "stars": 213709,
-      "forks": 19010,
-      "starsInPeriod": 259
-    },
-    {
-      "rank": 17,
       "fullName": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
       "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
       "programmingLanguage": "Python",
-      "stars": 19843,
-      "forks": 1853,
-      "starsInPeriod": 338
+      "stars": 20054,
+      "forks": 1881,
+      "starsInPeriod": 301
+    },
+    {
+      "rank": 10,
+      "fullName": "cactus-compute/cactus",
+      "url": "https://github.com/cactus-compute/cactus",
+      "description": "Sub-50mb agentic, voice and vision intelligence for consumer devices.",
+      "programmingLanguage": "Python",
+      "stars": 15251,
+      "forks": 1108,
+      "starsInPeriod": 65
+    },
+    {
+      "rank": 11,
+      "fullName": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "programmingLanguage": "Python",
+      "stars": 76859,
+      "forks": 59762,
+      "starsInPeriod": 245
+    },
+    {
+      "rank": 12,
+      "fullName": "expo/skills",
+      "url": "https://github.com/expo/skills",
+      "description": "A collection of AI agent skills for working with Expo projects and Expo Application Services",
+      "programmingLanguage": "Python",
+      "stars": 4353,
+      "forks": 293,
+      "starsInPeriod": 12
+    },
+    {
+      "rank": 13,
+      "fullName": "jamiepine/voicebox",
+      "url": "https://github.com/jamiepine/voicebox",
+      "description": "The open-source AI voice studio. Clone, dictate, create.",
+      "programmingLanguage": "Python",
+      "stars": 62059,
+      "forks": 7868,
+      "starsInPeriod": 88
+    },
+    {
+      "rank": 14,
+      "fullName": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "programmingLanguage": "Python",
+      "stars": 118681,
+      "forks": 10741,
+      "starsInPeriod": 809
+    },
+    {
+      "rank": 15,
+      "fullName": "apache/superset",
+      "url": "https://github.com/apache/superset",
+      "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
+      "programmingLanguage": "Python",
+      "stars": 75841,
+      "forks": 18696,
+      "starsInPeriod": 22
+    },
+    {
+      "rank": 16,
+      "fullName": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "programmingLanguage": "Python",
+      "stars": 338812,
+      "forks": 29203,
+      "starsInPeriod": 295
+    },
+    {
+      "rank": 17,
+      "fullName": "DefectDojo/django-DefectDojo",
+      "url": "https://github.com/DefectDojo/django-DefectDojo",
+      "description": "Open-Source Unified Vulnerability Management, DevSecOps & ASPM",
+      "programmingLanguage": "Python",
+      "stars": 5370,
+      "forks": 2085,
+      "starsInPeriod": 6
+    },
+    {
+      "rank": 18,
+      "fullName": "jaredpalmer/kev",
+      "url": "https://github.com/jaredpalmer/kev",
+      "description": "Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own",
+      "programmingLanguage": "Python",
+      "stars": 10531,
+      "forks": 734,
+      "starsInPeriod": 95
+    },
+    {
+      "rank": 19,
+      "fullName": "virattt/ai-hedge-fund",
+      "url": "https://github.com/virattt/ai-hedge-fund",
+      "description": "An AI Hedge Fund Team",
+      "programmingLanguage": "Python",
+      "stars": 65051,
+      "forks": 11415,
+      "starsInPeriod": 21
+    },
+    {
+      "rank": 20,
+      "fullName": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "programmingLanguage": "Python",
+      "stars": 51132,
+      "forks": 7424,
+      "starsInPeriod": 114
     }
   ]
 }

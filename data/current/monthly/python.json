@@ -4,7 +4,7 @@
   "period": "monthly",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python?since=monthly",
-  "observedAt": "2026-12-08T01:58:11Z",
+  "observedAt": "2026-12-08T18:21:05Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,29 +14,29 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "programmingLanguage": "Python",
-      "stars": 36373,
-      "forks": 3489,
+      "stars": 36666,
+      "forks": 3451,
       "starsInPeriod": 31033
     },
     {
       "rank": 2,
-      "fullName": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "programmingLanguage": "Python",
-      "stars": 205553,
-      "forks": 24089,
-      "starsInPeriod": 17676
-    },
-    {
-      "rank": 3,
       "fullName": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "programmingLanguage": "Python",
-      "stars": 81967,
-      "forks": 7540,
+      "stars": 82303,
+      "forks": 7495,
       "starsInPeriod": 15187
+    },
+    {
+      "rank": 3,
+      "fullName": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "programmingLanguage": "Python",
+      "stars": 205831,
+      "forks": 24116,
+      "starsInPeriod": 17676
     },
     {
       "rank": 4,
@@ -44,8 +44,8 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "programmingLanguage": "Python",
-      "stars": 71781,
-      "forks": 6686,
+      "stars": 71942,
+      "forks": 6642,
       "starsInPeriod": 13558
     },
     {
@@ -54,8 +54,8 @@
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "programmingLanguage": "Python",
-      "stars": 46289,
-      "forks": 9139,
+      "stars": 46403,
+      "forks": 9223,
       "starsInPeriod": 6560
     },
     {
@@ -64,8 +64,8 @@
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "programmingLanguage": "Python",
-      "stars": 15007,
-      "forks": 1158,
+      "stars": 15171,
+      "forks": 1157,
       "starsInPeriod": 10248
     },
     {
@@ -74,8 +74,8 @@
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "programmingLanguage": "Python",
-      "stars": 10187,
-      "forks": 1553,
+      "stars": 10264,
+      "forks": 1537,
       "starsInPeriod": 6495
     },
     {
@@ -84,8 +84,8 @@
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "programmingLanguage": "Python",
-      "stars": 76663,
-      "forks": 59710,
+      "stars": 76859,
+      "forks": 59762,
       "starsInPeriod": 9253
     },
     {
@@ -94,8 +94,8 @@
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "programmingLanguage": "Python",
-      "stars": 75968,
-      "forks": 10018,
+      "stars": 76086,
+      "forks": 9966,
       "starsInPeriod": 11195
     },
     {
@@ -104,39 +104,39 @@
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "programmingLanguage": "Python",
-      "stars": 160590,
-      "forks": 16885,
+      "stars": 161088,
+      "forks": 16922,
       "starsInPeriod": 14411
     },
     {
       "rank": 11,
-      "fullName": "NVIDIA/auto-ontology",
-      "url": "https://github.com/NVIDIA/auto-ontology",
-      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
-      "programmingLanguage": "Python",
-      "stars": 19587,
-      "forks": 1799,
-      "starsInPeriod": 10038
-    },
-    {
-      "rank": 12,
-      "fullName": "sherlock-project/sherlock",
-      "url": "https://github.com/sherlock-project/sherlock",
-      "description": "Hunt down social media accounts by username across social networks",
-      "programmingLanguage": "Python",
-      "stars": 121881,
-      "forks": 13800,
-      "starsInPeriod": 22614
-    },
-    {
-      "rank": 13,
       "fullName": "blader/humanizer",
       "url": "https://github.com/blader/humanizer",
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "programmingLanguage": "Python",
-      "stars": 78068,
-      "forks": 6164,
+      "stars": 78344,
+      "forks": 6182,
       "starsInPeriod": 12354
+    },
+    {
+      "rank": 12,
+      "fullName": "NVIDIA/auto-ontology",
+      "url": "https://github.com/NVIDIA/auto-ontology",
+      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+      "programmingLanguage": "Python",
+      "stars": 19643,
+      "forks": 1806,
+      "starsInPeriod": 10038
+    },
+    {
+      "rank": 13,
+      "fullName": "Jakeschincariol/founder-skill",
+      "url": "https://github.com/Jakeschincariol/founder-skill",
+      "description": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents. Free, MIT.",
+      "programmingLanguage": "Python",
+      "stars": 6251,
+      "forks": 805,
+      "starsInPeriod": 3554
     },
     {
       "rank": 14,
@@ -144,79 +144,79 @@
       "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
       "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
       "programmingLanguage": "Python",
-      "stars": 12577,
-      "forks": 1963,
+      "stars": 12678,
+      "forks": 1974,
       "starsInPeriod": 7307
     },
     {
       "rank": 15,
-      "fullName": "Jakeschincariol/founder-skill",
-      "url": "https://github.com/Jakeschincariol/founder-skill",
-      "description": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents. Free, MIT.",
-      "programmingLanguage": "Python",
-      "stars": 6204,
-      "forks": 797,
-      "starsInPeriod": 3554
-    },
-    {
-      "rank": 16,
-      "fullName": "anthropics/claude-quickstarts",
-      "url": "https://github.com/anthropics/claude-quickstarts",
-      "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
-      "programmingLanguage": "Python",
-      "stars": 22187,
-      "forks": 3639,
-      "starsInPeriod": 3094
-    },
-    {
-      "rank": 17,
       "fullName": "ethanplusai/sellbird",
       "url": "https://github.com/ethanplusai/sellbird",
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "programmingLanguage": "Python",
-      "stars": 8978,
-      "forks": 1890,
+      "stars": 9163,
+      "forks": 1934,
       "starsInPeriod": 4212
     },
     {
-      "rank": 18,
+      "rank": 16,
       "fullName": "ahujasid/mcp-for-blender",
       "url": "https://github.com/ahujasid/mcp-for-blender",
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
       "programmingLanguage": "Python",
-      "stars": 37773,
-      "forks": 3489,
+      "stars": 37903,
+      "forks": 3499,
       "starsInPeriod": 4321
     },
     {
-      "rank": 19,
+      "rank": 17,
       "fullName": "bradautomates/claude-video",
       "url": "https://github.com/bradautomates/claude-video",
       "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
       "programmingLanguage": "Python",
-      "stars": 23037,
-      "forks": 2521,
+      "stars": 23100,
+      "forks": 2528,
       "starsInPeriod": 2969
     },
     {
-      "rank": 20,
+      "rank": 18,
       "fullName": "PostHog/posthog",
       "url": "https://github.com/PostHog/posthog",
       "description": "🦔 PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
       "programmingLanguage": "Python",
-      "stars": 41426,
-      "forks": 3787,
+      "stars": 41441,
+      "forks": 3788,
       "starsInPeriod": 823
     },
     {
-      "rank": 21,
-      "fullName": "homeassistant-ai/ha-mcp",
-      "url": "https://github.com/homeassistant-ai/ha-mcp",
-      "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
+      "rank": 19,
+      "fullName": "anthropics/claude-quickstarts",
+      "url": "https://github.com/anthropics/claude-quickstarts",
+      "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
       "programmingLanguage": "Python",
-      "stars": 8344,
-      "forks": 489,
-      "starsInPeriod": 2894
+      "stars": 22211,
+      "forks": 3640,
+      "starsInPeriod": 3094
+    },
+    {
+      "rank": 20,
+      "fullName": "AgriciDaniel/claude-seo",
+      "url": "https://github.com/AgriciDaniel/claude-seo",
+      "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
+      "programmingLanguage": "Python",
+      "stars": 35160,
+      "forks": 4491,
+      "starsInPeriod": 7940
+    },
+    {
+      "rank": 21,
+      "fullName": "yt-dlp/yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "description": "A feature-rich command-line audio/video downloader",
+      "programmingLanguage": "Python",
+      "stars": 213931,
+      "forks": 19028,
+      "starsInPeriod": 8259
     }
   ]
 }

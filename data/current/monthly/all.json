@@ -4,7 +4,7 @@
   "period": "monthly",
   "language": "all",
   "sourceUrl": "https://github.com/trending?since=monthly",
-  "observedAt": "2026-12-08T01:58:00Z",
+  "observedAt": "2026-12-08T18:20:54Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "programmingLanguage": "Python",
-      "stars": 36373,
-      "forks": 3489,
+      "stars": 36666,
+      "forks": 3451,
       "starsInPeriod": 31033
     },
     {
@@ -24,8 +24,8 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "programmingLanguage": "TypeScript",
-      "stars": 17208,
-      "forks": 1870,
+      "stars": 17360,
+      "forks": 1805,
       "starsInPeriod": 8521
     },
     {
@@ -34,29 +34,29 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "programmingLanguage": "TypeScript",
-      "stars": 16870,
-      "forks": 1427,
+      "stars": 16948,
+      "forks": 1392,
       "starsInPeriod": 7015
     },
     {
       "rank": 4,
-      "fullName": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "programmingLanguage": "Python",
-      "stars": 205553,
-      "forks": 24089,
-      "starsInPeriod": 17676
-    },
-    {
-      "rank": 5,
       "fullName": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "programmingLanguage": "Python",
-      "stars": 81967,
-      "forks": 7540,
+      "stars": 82303,
+      "forks": 7495,
       "starsInPeriod": 15187
+    },
+    {
+      "rank": 5,
+      "fullName": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "programmingLanguage": "Python",
+      "stars": 205831,
+      "forks": 24116,
+      "starsInPeriod": 17676
     },
     {
       "rank": 6,
@@ -64,8 +64,8 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "programmingLanguage": "Python",
-      "stars": 71781,
-      "forks": 6686,
+      "stars": 71942,
+      "forks": 6642,
       "starsInPeriod": 13558
     },
     {
@@ -74,79 +74,79 @@
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "programmingLanguage": "Python",
-      "stars": 46289,
-      "forks": 9139,
+      "stars": 46403,
+      "forks": 9223,
       "starsInPeriod": 6560
     },
     {
       "rank": 8,
+      "fullName": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "programmingLanguage": "TypeScript",
+      "stars": 35527,
+      "forks": 2778,
+      "starsInPeriod": 20751
+    },
+    {
+      "rank": 9,
       "fullName": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "programmingLanguage": "Python",
-      "stars": 15007,
-      "forks": 1158,
+      "stars": 15171,
+      "forks": 1157,
       "starsInPeriod": 10248
     },
     {
-      "rank": 9,
+      "rank": 10,
       "fullName": "pingdotgg/t3code",
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "programmingLanguage": "TypeScript",
-      "stars": 92466,
-      "forks": 15846,
+      "stars": 93328,
+      "forks": 15959,
       "starsInPeriod": 42034
     },
     {
-      "rank": 10,
+      "rank": 11,
       "fullName": "tradermonty/claude-trading-skills",
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "programmingLanguage": "Python",
-      "stars": 10187,
-      "forks": 1553,
+      "stars": 10264,
+      "forks": 1537,
       "starsInPeriod": 6495
     },
     {
-      "rank": 11,
-      "fullName": "obsidianmd/obsidian-skills",
-      "url": "https://github.com/obsidianmd/obsidian-skills",
-      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "programmingLanguage": "Shell",
-      "stars": 57150,
-      "forks": 4019,
-      "starsInPeriod": 6218
-    },
-    {
       "rank": 12,
-      "fullName": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "programmingLanguage": "Shell",
-      "stars": 334488,
-      "forks": 29940,
-      "starsInPeriod": 24541
-    },
-    {
-      "rank": 13,
-      "fullName": "milind-soni/OpenMausBot",
-      "url": "https://github.com/milind-soni/OpenMausBot",
-      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-      "programmingLanguage": "TypeScript",
-      "stars": 31246,
-      "forks": 4446,
-      "starsInPeriod": 15264
-    },
-    {
-      "rank": 14,
       "fullName": "ZhuLinsen/daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "programmingLanguage": "Python",
-      "stars": 76663,
-      "forks": 59710,
+      "stars": 76859,
+      "forks": 59762,
       "starsInPeriod": 9253
+    },
+    {
+      "rank": 13,
+      "fullName": "obsidianmd/obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+      "programmingLanguage": "Shell",
+      "stars": 57352,
+      "forks": 4023,
+      "starsInPeriod": 6218
+    },
+    {
+      "rank": 14,
+      "fullName": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "programmingLanguage": "Shell",
+      "stars": 334918,
+      "forks": 29907,
+      "starsInPeriod": 24541
     },
     {
       "rank": 15,
@@ -154,8 +154,8 @@
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "programmingLanguage": "Rust",
-      "stars": 70944,
-      "forks": 3429,
+      "stars": 71045,
+      "forks": 3435,
       "starsInPeriod": 4251
     },
     {
@@ -164,29 +164,19 @@
       "url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "programmingLanguage": "Python",
-      "stars": 75968,
-      "forks": 10018,
+      "stars": 76086,
+      "forks": 9966,
       "starsInPeriod": 11195
     },
     {
       "rank": 17,
-      "fullName": "Nutlope/hallmark",
-      "url": "https://github.com/Nutlope/hallmark",
-      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-      "programmingLanguage": "CSS",
-      "stars": 68312,
-      "forks": 3828,
-      "starsInPeriod": 18533
-    },
-    {
-      "rank": 18,
-      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "programmingLanguage": "Python",
-      "stars": 160590,
-      "forks": 16885,
-      "starsInPeriod": 14411
+      "fullName": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "programmingLanguage": "C++",
+      "stars": 138231,
+      "forks": 26841,
+      "starsInPeriod": 5764
     }
   ]
 }

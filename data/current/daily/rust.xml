@@ -4,12 +4,12 @@
     <title>GitHub Trending — daily — rust</title>
     <link>https://github.com/trending/rust</link>
     <description>GitHub Trending — daily — rust</description>
-    <lastBuildDate>Tue, 08 Dec 2026 01:58:13 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:21:08 GMT</lastBuildDate>
     <ght:schemaVersion>1</ght:schemaVersion>
     <ght:kind>snapshot</ght:kind>
     <ght:period>daily</ght:period>
     <ght:language>rust</ght:language>
-    <ght:observedAt>2026-12-08T01:58:13Z</ght:observedAt>
+    <ght:observedAt>2026-12-08T18:21:08Z</ght:observedAt>
     <ght:status>complete</ght:status>
     <ght:issues />
     <item>
@@ -17,96 +17,120 @@
       <link>https://github.com/magnitudedev/magnitude</link>
       <description>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</description>
       <guid isPermaLink="true">https://github.com/magnitudedev/magnitude</guid>
-      <pubDate>Tue, 08 Dec 2026 01:58:13 GMT</pubDate>
+      <pubDate>Tue, 08 Dec 2026 18:21:08 GMT</pubDate>
       <ght:rank>1</ght:rank>
       <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>11851</ght:stars>
-      <ght:forks>949</ght:forks>
-      <ght:starsInPeriod>1026</ght:starsInPeriod>
+      <ght:stars>12830</ght:stars>
+      <ght:forks>1086</ght:forks>
+      <ght:starsInPeriod>1416</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>rust-lang/cargo</title>
+      <link>https://github.com/rust-lang/cargo</link>
+      <description>The Rust package manager</description>
+      <guid isPermaLink="true">https://github.com/rust-lang/cargo</guid>
+      <pubDate>Tue, 08 Dec 2026 18:21:08 GMT</pubDate>
+      <ght:rank>2</ght:rank>
+      <ght:programmingLanguage>Rust</ght:programmingLanguage>
+      <ght:stars>15898</ght:stars>
+      <ght:forks>3283</ght:forks>
+      <ght:starsInPeriod>12</ght:starsInPeriod>
     </item>
     <item>
       <title>flectar/mail</title>
       <link>https://github.com/flectar/mail</link>
       <description>Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.</description>
       <guid isPermaLink="true">https://github.com/flectar/mail</guid>
-      <pubDate>Tue, 08 Dec 2026 01:58:13 GMT</pubDate>
-      <ght:rank>2</ght:rank>
-      <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>3055</ght:stars>
-      <ght:forks>249</ght:forks>
-      <ght:starsInPeriod>270</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>GeorgeXie2333/usque-app</title>
-      <link>https://github.com/GeorgeXie2333/usque-app</link>
-      <description>Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.</description>
-      <guid isPermaLink="true">https://github.com/GeorgeXie2333/usque-app</guid>
-      <pubDate>Tue, 08 Dec 2026 01:58:13 GMT</pubDate>
+      <pubDate>Tue, 08 Dec 2026 18:21:08 GMT</pubDate>
       <ght:rank>3</ght:rank>
       <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>645</ght:stars>
-      <ght:forks>96</ght:forks>
-      <ght:starsInPeriod>40</ght:starsInPeriod>
+      <ght:stars>3512</ght:stars>
+      <ght:forks>319</ght:forks>
+      <ght:starsInPeriod>932</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>rust-lang/rust</title>
+      <link>https://github.com/rust-lang/rust</link>
+      <description>Empowering everyone to build reliable and efficient software.</description>
+      <guid isPermaLink="true">https://github.com/rust-lang/rust</guid>
+      <pubDate>Tue, 08 Dec 2026 18:21:08 GMT</pubDate>
+      <ght:rank>4</ght:rank>
+      <ght:programmingLanguage>Rust</ght:programmingLanguage>
+      <ght:stars>122562</ght:stars>
+      <ght:forks>16658</ght:forks>
+      <ght:starsInPeriod>70</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>rustdesk/rustdesk</title>
+      <link>https://github.com/rustdesk/rustdesk</link>
+      <description>An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.</description>
+      <guid isPermaLink="true">https://github.com/rustdesk/rustdesk</guid>
+      <pubDate>Tue, 08 Dec 2026 18:21:08 GMT</pubDate>
+      <ght:rank>5</ght:rank>
+      <ght:programmingLanguage>Rust</ght:programmingLanguage>
+      <ght:stars>134043</ght:stars>
+      <ght:forks>21946</ght:forks>
+      <ght:starsInPeriod>278</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>BurntSushi/ripgrep</title>
+      <link>https://github.com/BurntSushi/ripgrep</link>
+      <description>ripgrep recursively searches directories for a regex pattern while respecting your gitignore</description>
+      <guid isPermaLink="true">https://github.com/BurntSushi/ripgrep</guid>
+      <pubDate>Tue, 08 Dec 2026 18:21:08 GMT</pubDate>
+      <ght:rank>6</ght:rank>
+      <ght:programmingLanguage>Rust</ght:programmingLanguage>
+      <ght:stars>70957</ght:stars>
+      <ght:forks>3429</ght:forks>
+      <ght:starsInPeriod>54</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>hyperium/hyper</title>
+      <link>https://github.com/hyperium/hyper</link>
+      <description>An HTTP library for Rust</description>
+      <guid isPermaLink="true">https://github.com/hyperium/hyper</guid>
+      <pubDate>Tue, 08 Dec 2026 18:21:08 GMT</pubDate>
+      <ght:rank>7</ght:rank>
+      <ght:programmingLanguage>Rust</ght:programmingLanguage>
+      <ght:stars>16612</ght:stars>
+      <ght:forks>1870</ght:forks>
+      <ght:starsInPeriod>21</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>matthart1983/netwatch</title>
+      <link>https://github.com/matthart1983/netwatch</link>
+      <description>Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.</description>
+      <guid isPermaLink="true">https://github.com/matthart1983/netwatch</guid>
+      <pubDate>Tue, 08 Dec 2026 18:21:08 GMT</pubDate>
+      <ght:rank>8</ght:rank>
+      <ght:programmingLanguage>Rust</ght:programmingLanguage>
+      <ght:stars>4122</ght:stars>
+      <ght:forks>205</ght:forks>
+      <ght:starsInPeriod>19</ght:starsInPeriod>
     </item>
     <item>
       <title>trycua/cua</title>
       <link>https://github.com/trycua/cua</link>
       <description>Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.</description>
       <guid isPermaLink="true">https://github.com/trycua/cua</guid>
-      <pubDate>Tue, 08 Dec 2026 01:58:13 GMT</pubDate>
-      <ght:rank>4</ght:rank>
+      <pubDate>Tue, 08 Dec 2026 18:21:08 GMT</pubDate>
+      <ght:rank>9</ght:rank>
       <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>34941</ght:stars>
-      <ght:forks>2627</ght:forks>
-      <ght:starsInPeriod>342</ght:starsInPeriod>
+      <ght:stars>35106</ght:stars>
+      <ght:forks>2629</ght:forks>
+      <ght:starsInPeriod>234</ght:starsInPeriod>
     </item>
     <item>
-      <title>trymirai/uzu</title>
-      <link>https://github.com/trymirai/uzu</link>
-      <description>A high-performance inference engine for AI models</description>
-      <guid isPermaLink="true">https://github.com/trymirai/uzu</guid>
-      <pubDate>Tue, 08 Dec 2026 01:58:13 GMT</pubDate>
-      <ght:rank>5</ght:rank>
+      <title>vercel/turborepo</title>
+      <link>https://github.com/vercel/turborepo</link>
+      <description>The build system for coding agents.</description>
+      <guid isPermaLink="true">https://github.com/vercel/turborepo</guid>
+      <pubDate>Tue, 08 Dec 2026 18:21:08 GMT</pubDate>
+      <ght:rank>10</ght:rank>
       <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>3573</ght:stars>
-      <ght:forks>258</ght:forks>
-      <ght:starsInPeriod>24</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>donutbrowser/donutbrowser</title>
-      <link>https://github.com/donutbrowser/donutbrowser</link>
-      <description>The Most Private Anti-Detect Browser 🍩</description>
-      <guid isPermaLink="true">https://github.com/donutbrowser/donutbrowser</guid>
-      <pubDate>Tue, 08 Dec 2026 01:58:13 GMT</pubDate>
-      <ght:rank>6</ght:rank>
-      <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>4878</ght:stars>
-      <ght:forks>529</ght:forks>
-      <ght:starsInPeriod>95</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>storytold/photocraft</title>
-      <link>https://github.com/storytold/photocraft</link>
-      <description>PhotoCraft: An open-source photo editor written from scratch in pure Rust</description>
-      <guid isPermaLink="true">https://github.com/storytold/photocraft</guid>
-      <pubDate>Tue, 08 Dec 2026 01:58:13 GMT</pubDate>
-      <ght:rank>7</ght:rank>
-      <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>83563</ght:stars>
-      <ght:forks>14610</ght:forks>
-      <ght:starsInPeriod>221</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>dmtrKovalenko/fframes</title>
-      <link>https://github.com/dmtrKovalenko/fframes</link>
-      <description>programmatic video rendering framework that is actually fast</description>
-      <guid isPermaLink="true">https://github.com/dmtrKovalenko/fframes</guid>
-      <pubDate>Tue, 08 Dec 2026 01:58:13 GMT</pubDate>
-      <ght:rank>8</ght:rank>
-      <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>6330</ght:stars>
-      <ght:forks>198</ght:forks>
-      <ght:starsInPeriod>252</ght:starsInPeriod>
+      <ght:stars>31451</ght:stars>
+      <ght:forks>2520</ght:forks>
+      <ght:starsInPeriod>14</ght:starsInPeriod>
     </item>
   </channel>
 </rss>

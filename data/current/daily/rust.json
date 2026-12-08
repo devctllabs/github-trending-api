@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "observedAt": "2026-12-08T01:58:13Z",
+  "observedAt": "2026-12-08T18:21:08Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,79 +14,99 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 11851,
-      "forks": 949,
-      "starsInPeriod": 1026
+      "stars": 12830,
+      "forks": 1086,
+      "starsInPeriod": 1416
     },
     {
       "rank": 2,
+      "fullName": "rust-lang/cargo",
+      "url": "https://github.com/rust-lang/cargo",
+      "description": "The Rust package manager",
+      "programmingLanguage": "Rust",
+      "stars": 15898,
+      "forks": 3283,
+      "starsInPeriod": 12
+    },
+    {
+      "rank": 3,
       "fullName": "flectar/mail",
       "url": "https://github.com/flectar/mail",
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "programmingLanguage": "Rust",
-      "stars": 3055,
-      "forks": 249,
-      "starsInPeriod": 270
-    },
-    {
-      "rank": 3,
-      "fullName": "GeorgeXie2333/usque-app",
-      "url": "https://github.com/GeorgeXie2333/usque-app",
-      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
-      "programmingLanguage": "Rust",
-      "stars": 645,
-      "forks": 96,
-      "starsInPeriod": 40
+      "stars": 3512,
+      "forks": 319,
+      "starsInPeriod": 932
     },
     {
       "rank": 4,
+      "fullName": "rust-lang/rust",
+      "url": "https://github.com/rust-lang/rust",
+      "description": "Empowering everyone to build reliable and efficient software.",
+      "programmingLanguage": "Rust",
+      "stars": 122562,
+      "forks": 16658,
+      "starsInPeriod": 70
+    },
+    {
+      "rank": 5,
+      "fullName": "rustdesk/rustdesk",
+      "url": "https://github.com/rustdesk/rustdesk",
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "programmingLanguage": "Rust",
+      "stars": 134043,
+      "forks": 21946,
+      "starsInPeriod": 278
+    },
+    {
+      "rank": 6,
+      "fullName": "BurntSushi/ripgrep",
+      "url": "https://github.com/BurntSushi/ripgrep",
+      "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+      "programmingLanguage": "Rust",
+      "stars": 70957,
+      "forks": 3429,
+      "starsInPeriod": 54
+    },
+    {
+      "rank": 7,
+      "fullName": "hyperium/hyper",
+      "url": "https://github.com/hyperium/hyper",
+      "description": "An HTTP library for Rust",
+      "programmingLanguage": "Rust",
+      "stars": 16612,
+      "forks": 1870,
+      "starsInPeriod": 21
+    },
+    {
+      "rank": 8,
+      "fullName": "matthart1983/netwatch",
+      "url": "https://github.com/matthart1983/netwatch",
+      "description": "Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.",
+      "programmingLanguage": "Rust",
+      "stars": 4122,
+      "forks": 205,
+      "starsInPeriod": 19
+    },
+    {
+      "rank": 9,
       "fullName": "trycua/cua",
       "url": "https://github.com/trycua/cua",
       "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "programmingLanguage": "Rust",
-      "stars": 34941,
-      "forks": 2627,
-      "starsInPeriod": 342
+      "stars": 35106,
+      "forks": 2629,
+      "starsInPeriod": 234
     },
     {
-      "rank": 5,
-      "fullName": "trymirai/uzu",
-      "url": "https://github.com/trymirai/uzu",
-      "description": "A high-performance inference engine for AI models",
+      "rank": 10,
+      "fullName": "vercel/turborepo",
+      "url": "https://github.com/vercel/turborepo",
+      "description": "The build system for coding agents.",
       "programmingLanguage": "Rust",
-      "stars": 3573,
-      "forks": 258,
-      "starsInPeriod": 24
-    },
-    {
-      "rank": 6,
-      "fullName": "donutbrowser/donutbrowser",
-      "url": "https://github.com/donutbrowser/donutbrowser",
-      "description": "The Most Private Anti-Detect Browser 🍩",
-      "programmingLanguage": "Rust",
-      "stars": 4878,
-      "forks": 529,
-      "starsInPeriod": 95
-    },
-    {
-      "rank": 7,
-      "fullName": "storytold/photocraft",
-      "url": "https://github.com/storytold/photocraft",
-      "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-      "programmingLanguage": "Rust",
-      "stars": 83563,
-      "forks": 14610,
-      "starsInPeriod": 221
-    },
-    {
-      "rank": 8,
-      "fullName": "dmtrKovalenko/fframes",
-      "url": "https://github.com/dmtrKovalenko/fframes",
-      "description": "programmatic video rendering framework that is actually fast",
-      "programmingLanguage": "Rust",
-      "stars": 6330,
-      "forks": 198,
-      "starsInPeriod": 252
+      "stars": 31451,
+      "forks": 2520,
+      "starsInPeriod": 14
     }
   ]
 }
