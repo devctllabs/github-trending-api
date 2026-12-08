@@ -4,7 +4,7 @@
   "period": "monthly",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go?since=monthly",
-  "observedAt": "2026-12-07T08:05:18Z",
+  "observedAt": "2026-12-08T01:58:31Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/jiwoochris/artex-global",
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "programmingLanguage": "Go",
-      "stars": 6060,
-      "forks": 4429,
-      "starsInPeriod": 3277
+      "stars": 6097,
+      "forks": 4441,
+      "starsInPeriod": 3264
     },
     {
       "rank": 2,
@@ -24,9 +24,9 @@
       "url": "https://github.com/cli/cli",
       "description": "GitHub’s official command line tool",
       "programmingLanguage": "Go",
-      "stars": 47561,
-      "forks": 9520,
-      "starsInPeriod": 813
+      "stars": 47592,
+      "forks": 9502,
+      "starsInPeriod": 837
     },
     {
       "rank": 3,
@@ -34,29 +34,29 @@
       "url": "https://github.com/opensandbox-group/OpenSandbox",
       "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
       "programmingLanguage": "Go",
-      "stars": 18210,
-      "forks": 1786,
-      "starsInPeriod": 1760
+      "stars": 18230,
+      "forks": 1790,
+      "starsInPeriod": 1777
     },
     {
       "rank": 4,
-      "fullName": "grafana/grafana",
-      "url": "https://github.com/grafana/grafana",
-      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
-      "programmingLanguage": "Go",
-      "stars": 78509,
-      "forks": 15087,
-      "starsInPeriod": 1033
-    },
-    {
-      "rank": 5,
       "fullName": "JuliusBrussee/caveman",
       "url": "https://github.com/JuliusBrussee/caveman",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "programmingLanguage": "Go",
-      "stars": 125307,
-      "forks": 7356,
-      "starsInPeriod": 7837
+      "stars": 125454,
+      "forks": 7363,
+      "starsInPeriod": 7840
+    },
+    {
+      "rank": 5,
+      "fullName": "grafana/grafana",
+      "url": "https://github.com/grafana/grafana",
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "programmingLanguage": "Go",
+      "stars": 78524,
+      "forks": 15098,
+      "starsInPeriod": 1043
     },
     {
       "rank": 6,
@@ -64,89 +64,89 @@
       "url": "https://github.com/tailscale/tailscale",
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "programmingLanguage": "Go",
-      "stars": 40453,
-      "forks": 3657,
-      "starsInPeriod": 1799
+      "stars": 40496,
+      "forks": 3666,
+      "starsInPeriod": 1845
     },
     {
       "rank": 7,
-      "fullName": "yetone/magpie",
-      "url": "https://github.com/yetone/magpie",
-      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "programmingLanguage": "Go",
-      "stars": 46408,
-      "forks": 4301,
-      "starsInPeriod": 15528
-    },
-    {
-      "rank": 8,
-      "fullName": "agent-substrate/substrate",
-      "url": "https://github.com/agent-substrate/substrate",
-      "description": "Agent Substrate: the core system",
-      "programmingLanguage": "Go",
-      "stars": 8839,
-      "forks": 993,
-      "starsInPeriod": 2724
-    },
-    {
-      "rank": 9,
-      "fullName": "multica-ai/multica",
-      "url": "https://github.com/multica-ai/multica",
-      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
-      "programmingLanguage": "Go",
-      "stars": 59370,
-      "forks": 7817,
-      "starsInPeriod": 4383
-    },
-    {
-      "rank": 10,
       "fullName": "traefik/traefik",
       "url": "https://github.com/traefik/traefik",
       "description": "The Cloud Native Application Proxy",
       "programmingLanguage": "Go",
-      "stars": 66025,
-      "forks": 6348,
-      "starsInPeriod": 656
+      "stars": 66041,
+      "forks": 6349,
+      "starsInPeriod": 678
     },
     {
-      "rank": 11,
+      "rank": 8,
+      "fullName": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "programmingLanguage": "Go",
+      "stars": 46611,
+      "forks": 4326,
+      "starsInPeriod": 15292
+    },
+    {
+      "rank": 9,
+      "fullName": "agent-substrate/substrate",
+      "url": "https://github.com/agent-substrate/substrate",
+      "description": "Agent Substrate: the core system",
+      "programmingLanguage": "Go",
+      "stars": 8856,
+      "forks": 998,
+      "starsInPeriod": 2698
+    },
+    {
+      "rank": 10,
       "fullName": "google-gemini/gemini-api-cli",
       "url": "https://github.com/google-gemini/gemini-api-cli",
       "description": "An (experimental) CLI for the Gemini API",
       "programmingLanguage": "Go",
-      "stars": 4957,
-      "forks": 348,
-      "starsInPeriod": 4519
+      "stars": 4977,
+      "forks": 349,
+      "starsInPeriod": 4535
     },
     {
-      "rank": 12,
+      "rank": 11,
       "fullName": "docker/compose",
       "url": "https://github.com/docker/compose",
       "description": "Define and run multi-container applications with Docker",
       "programmingLanguage": "Go",
-      "stars": 39332,
-      "forks": 6070,
-      "starsInPeriod": 1802
+      "stars": 39315,
+      "forks": 6044,
+      "starsInPeriod": 1855
     },
     {
-      "rank": 13,
+      "rank": 12,
       "fullName": "getarcaneapp/arcane",
       "url": "https://github.com/getarcaneapp/arcane",
       "description": "Modern Docker Management, Designed for Everyone",
       "programmingLanguage": "Go",
-      "stars": 10899,
-      "forks": 566,
-      "starsInPeriod": 2729
+      "stars": 10910,
+      "forks": 548,
+      "starsInPeriod": 2748
     },
     {
-      "rank": 14,
+      "rank": 13,
       "fullName": "tailscale/tailcat",
       "url": "https://github.com/tailscale/tailcat",
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "programmingLanguage": "Go",
-      "stars": 12214,
-      "forks": 583,
-      "starsInPeriod": 3466
+      "stars": 12275,
+      "forks": 588,
+      "starsInPeriod": 3539
+    },
+    {
+      "rank": 14,
+      "fullName": "gitleaks/gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "description": "Find secrets with Gitleaks 🔑",
+      "programmingLanguage": "Go",
+      "stars": 31639,
+      "forks": 2465,
+      "starsInPeriod": 923
     },
     {
       "rank": 15,
@@ -154,29 +154,29 @@
       "url": "https://github.com/ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "programmingLanguage": "Go",
-      "stars": 189425,
-      "forks": 19445,
-      "starsInPeriod": 4216
+      "stars": 189526,
+      "forks": 19461,
+      "starsInPeriod": 4205
     },
     {
       "rank": 16,
-      "fullName": "gitleaks/gitleaks",
-      "url": "https://github.com/gitleaks/gitleaks",
-      "description": "Find secrets with Gitleaks 🔑",
+      "fullName": "multica-ai/multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "programmingLanguage": "Go",
-      "stars": 31614,
-      "forks": 2459,
-      "starsInPeriod": 922
+      "stars": 59467,
+      "forks": 7831,
+      "starsInPeriod": 4437
     },
     {
       "rank": 17,
-      "fullName": "gvisor/gvisor",
-      "url": "https://github.com/gvisor/gvisor",
-      "description": "Application Kernel for Containers",
+      "fullName": "google/agentmesh",
+      "url": "https://github.com/google/agentmesh",
+      "description": "Agent Mesh",
       "programmingLanguage": "Go",
-      "stars": 20243,
-      "forks": 2159,
-      "starsInPeriod": 363
+      "stars": 1902,
+      "forks": 261,
+      "starsInPeriod": 726
     },
     {
       "rank": 18,
@@ -184,29 +184,29 @@
       "url": "https://github.com/netdata/netdata",
       "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
       "programmingLanguage": "Go",
-      "stars": 81811,
-      "forks": 6756,
-      "starsInPeriod": 613
+      "stars": 81816,
+      "forks": 6760,
+      "starsInPeriod": 620
     },
     {
       "rank": 19,
-      "fullName": "juanfont/headscale",
-      "url": "https://github.com/juanfont/headscale",
-      "description": "An open source, self-hosted implementation of the Tailscale control server",
-      "programmingLanguage": "Go",
-      "stars": 46558,
-      "forks": 2709,
-      "starsInPeriod": 1177
-    },
-    {
-      "rank": 20,
       "fullName": "aquasecurity/trivy",
       "url": "https://github.com/aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "programmingLanguage": "Go",
-      "stars": 40069,
-      "forks": 1006,
-      "starsInPeriod": 1049
+      "stars": 40081,
+      "forks": 1010,
+      "starsInPeriod": 1043
+    },
+    {
+      "rank": 20,
+      "fullName": "moby/moby",
+      "url": "https://github.com/moby/moby",
+      "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+      "programmingLanguage": "Go",
+      "stars": 72376,
+      "forks": 19349,
+      "starsInPeriod": 216
     }
   ]
 }

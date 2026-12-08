@@ -4,39 +4,89 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "observedAt": "2026-12-07T08:05:00Z",
+  "observedAt": "2026-12-08T01:58:13Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "dmtrKovalenko/fframes",
-      "url": "https://github.com/dmtrKovalenko/fframes",
-      "description": "programmatic video rendering framework that is actually fast",
+      "fullName": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 6163,
-      "forks": 191,
-      "starsInPeriod": 480
+      "stars": 11851,
+      "forks": 949,
+      "starsInPeriod": 1026
     },
     {
       "rank": 2,
+      "fullName": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "programmingLanguage": "Rust",
+      "stars": 3055,
+      "forks": 249,
+      "starsInPeriod": 270
+    },
+    {
+      "rank": 3,
+      "fullName": "GeorgeXie2333/usque-app",
+      "url": "https://github.com/GeorgeXie2333/usque-app",
+      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+      "programmingLanguage": "Rust",
+      "stars": 645,
+      "forks": 96,
+      "starsInPeriod": 40
+    },
+    {
+      "rank": 4,
+      "fullName": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "programmingLanguage": "Rust",
+      "stars": 34941,
+      "forks": 2627,
+      "starsInPeriod": 342
+    },
+    {
+      "rank": 5,
+      "fullName": "trymirai/uzu",
+      "url": "https://github.com/trymirai/uzu",
+      "description": "A high-performance inference engine for AI models",
+      "programmingLanguage": "Rust",
+      "stars": 3573,
+      "forks": 258,
+      "starsInPeriod": 24
+    },
+    {
+      "rank": 6,
       "fullName": "donutbrowser/donutbrowser",
       "url": "https://github.com/donutbrowser/donutbrowser",
       "description": "The Most Private Anti-Detect Browser 🍩",
       "programmingLanguage": "Rust",
-      "stars": 4842,
-      "forks": 527,
-      "starsInPeriod": 213
+      "stars": 4878,
+      "forks": 529,
+      "starsInPeriod": 95
     },
     {
-      "rank": 3,
-      "fullName": "LadybirdBrowser/ladybird",
-      "url": "https://github.com/LadybirdBrowser/ladybird",
-      "description": "Truly independent web browser",
+      "rank": 7,
+      "fullName": "storytold/photocraft",
+      "url": "https://github.com/storytold/photocraft",
+      "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
       "programmingLanguage": "Rust",
-      "stars": 70829,
-      "forks": 3425,
-      "starsInPeriod": 159
+      "stars": 83563,
+      "forks": 14610,
+      "starsInPeriod": 221
+    },
+    {
+      "rank": 8,
+      "fullName": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
+      "programmingLanguage": "Rust",
+      "stars": 6330,
+      "forks": 198,
+      "starsInPeriod": 252
     }
   ]
 }
