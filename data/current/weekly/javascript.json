@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "javascript",
   "sourceUrl": "https://github.com/trending/javascript?since=weekly",
-  "observedAt": "2026-12-08T18:21:33Z",
+  "observedAt": "2026-12-09T11:18:13Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "programmingLanguage": "JavaScript",
-      "stars": 106233,
-      "forks": 7361,
-      "starsInPeriod": 3666
+      "stars": 106560,
+      "forks": 7385,
+      "starsInPeriod": 4283
     },
     {
       "rank": 2,
@@ -24,69 +24,79 @@
       "url": "https://github.com/coreyhaines31/marketingskills",
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "programmingLanguage": "JavaScript",
-      "stars": 65187,
-      "forks": 9682,
-      "starsInPeriod": 1449
+      "stars": 65326,
+      "forks": 9708,
+      "starsInPeriod": 1484
     },
     {
       "rank": 3,
-      "fullName": "affaan-m/ECC",
-      "url": "https://github.com/affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "programmingLanguage": "JavaScript",
-      "stars": 319323,
-      "forks": 46763,
-      "starsInPeriod": 5241
-    },
-    {
-      "rank": 4,
-      "fullName": "eslint/eslint",
-      "url": "https://github.com/eslint/eslint",
-      "description": "Find and fix problems in your JavaScript code.",
-      "programmingLanguage": "JavaScript",
-      "stars": 27709,
-      "forks": 5229,
-      "starsInPeriod": 71
-    },
-    {
-      "rank": 5,
-      "fullName": "greensock/GSAP",
-      "url": "https://github.com/greensock/GSAP",
-      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
-      "programmingLanguage": "JavaScript",
-      "stars": 32031,
-      "forks": 2548,
-      "starsInPeriod": 426
-    },
-    {
-      "rank": 6,
       "fullName": "jackwener/OpenCLI",
       "url": "https://github.com/jackwener/OpenCLI",
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "programmingLanguage": "JavaScript",
-      "stars": 32672,
-      "forks": 3292,
-      "starsInPeriod": 1018
+      "stars": 32983,
+      "forks": 3308,
+      "starsInPeriod": 1143
+    },
+    {
+      "rank": 4,
+      "fullName": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "programmingLanguage": "JavaScript",
+      "stars": 319844,
+      "forks": 46845,
+      "starsInPeriod": 5277
+    },
+    {
+      "rank": 5,
+      "fullName": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "programmingLanguage": "JavaScript",
+      "stars": 35207,
+      "forks": 2429,
+      "starsInPeriod": 550
+    },
+    {
+      "rank": 6,
+      "fullName": "prettier/prettier",
+      "url": "https://github.com/prettier/prettier",
+      "description": "Prettier is an opinionated code formatter.",
+      "programmingLanguage": "JavaScript",
+      "stars": 52804,
+      "forks": 5122,
+      "starsInPeriod": 345
     },
     {
       "rank": 7,
-      "fullName": "yuaotian/antigravity-proxy",
-      "url": "https://github.com/yuaotian/antigravity-proxy",
-      "description": "🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。",
+      "fullName": "chartjs/Chart.js",
+      "url": "https://github.com/chartjs/Chart.js",
+      "description": "Simple HTML5 Charts using the <canvas> tag",
       "programmingLanguage": "JavaScript",
-      "stars": 6799,
-      "forks": 419,
-      "starsInPeriod": 498
+      "stars": 67872,
+      "forks": 11987,
+      "starsInPeriod": 40
     },
     {
       "rank": 8,
-      "fullName": "michael-denyer/pstack-claude",
-      "url": "https://github.com/michael-denyer/pstack-claude",
-      "description": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.",
+      "fullName": "eslint/eslint",
+      "url": "https://github.com/eslint/eslint",
+      "description": "Find and fix problems in your JavaScript code.",
       "programmingLanguage": "JavaScript",
-      "stars": 5380,
-      "forks": 523,
-      "starsInPeriod": 296
+      "stars": 27713,
+      "forks": 5232,
+      "starsInPeriod": 71
+    },
+    {
+      "rank": 9,
+      "fullName": "remoteintech/remote-jobs",
+      "url": "https://github.com/remoteintech/remote-jobs",
+      "description": "Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies",
+      "programmingLanguage": "JavaScript",
+      "stars": 41395,
+      "forks": 3989,
+      "starsInPeriod": 163
     }
   ]
 }

@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "observedAt": "2026-12-08T18:21:08Z",
+  "observedAt": "2026-12-09T11:17:48Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,99 +14,109 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 12830,
-      "forks": 1086,
-      "starsInPeriod": 1416
+      "stars": 13939,
+      "forks": 1172,
+      "starsInPeriod": 1585
     },
     {
       "rank": 2,
-      "fullName": "rust-lang/cargo",
-      "url": "https://github.com/rust-lang/cargo",
-      "description": "The Rust package manager",
+      "fullName": "juspay/hyperswitch",
+      "url": "https://github.com/juspay/hyperswitch",
+      "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
       "programmingLanguage": "Rust",
-      "stars": 15898,
-      "forks": 3283,
-      "starsInPeriod": 12
+      "stars": 46194,
+      "forks": 6887,
+      "starsInPeriod": 216
     },
     {
       "rank": 3,
+      "fullName": "slint-ui/slint",
+      "url": "https://github.com/slint-ui/slint",
+      "description": "Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.",
+      "programmingLanguage": "Rust",
+      "stars": 24883,
+      "forks": 1094,
+      "starsInPeriod": 22
+    },
+    {
+      "rank": 4,
       "fullName": "flectar/mail",
       "url": "https://github.com/flectar/mail",
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "programmingLanguage": "Rust",
-      "stars": 3512,
-      "forks": 319,
-      "starsInPeriod": 932
-    },
-    {
-      "rank": 4,
-      "fullName": "rust-lang/rust",
-      "url": "https://github.com/rust-lang/rust",
-      "description": "Empowering everyone to build reliable and efficient software.",
-      "programmingLanguage": "Rust",
-      "stars": 122562,
-      "forks": 16658,
-      "starsInPeriod": 70
+      "stars": 3656,
+      "forks": 332,
+      "starsInPeriod": 825
     },
     {
       "rank": 5,
+      "fullName": "GeorgeXie2333/usque-app",
+      "url": "https://github.com/GeorgeXie2333/usque-app",
+      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+      "programmingLanguage": "Rust",
+      "stars": 745,
+      "forks": 123,
+      "starsInPeriod": 85
+    },
+    {
+      "rank": 6,
       "fullName": "rustdesk/rustdesk",
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "programmingLanguage": "Rust",
-      "stars": 134043,
-      "forks": 21946,
-      "starsInPeriod": 278
-    },
-    {
-      "rank": 6,
-      "fullName": "BurntSushi/ripgrep",
-      "url": "https://github.com/BurntSushi/ripgrep",
-      "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
-      "programmingLanguage": "Rust",
-      "stars": 70957,
-      "forks": 3429,
-      "starsInPeriod": 54
+      "stars": 134205,
+      "forks": 21996,
+      "starsInPeriod": 256
     },
     {
       "rank": 7,
-      "fullName": "hyperium/hyper",
-      "url": "https://github.com/hyperium/hyper",
-      "description": "An HTTP library for Rust",
+      "fullName": "rust-lang/rust-analyzer",
+      "url": "https://github.com/rust-lang/rust-analyzer",
+      "description": "A Rust compiler front-end for IDEs",
       "programmingLanguage": "Rust",
-      "stars": 16612,
-      "forks": 1870,
-      "starsInPeriod": 21
+      "stars": 17048,
+      "forks": 2326,
+      "starsInPeriod": 4
     },
     {
       "rank": 8,
-      "fullName": "matthart1983/netwatch",
-      "url": "https://github.com/matthart1983/netwatch",
-      "description": "Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.",
+      "fullName": "block/buzz",
+      "url": "https://github.com/block/buzz",
+      "description": "A hive mind communication platform",
       "programmingLanguage": "Rust",
-      "stars": 4122,
-      "forks": 205,
-      "starsInPeriod": 19
+      "stars": 38019,
+      "forks": 4966,
+      "starsInPeriod": 38
     },
     {
       "rank": 9,
-      "fullName": "trycua/cua",
-      "url": "https://github.com/trycua/cua",
-      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "fullName": "rtk-ai/rtk",
+      "url": "https://github.com/rtk-ai/rtk",
+      "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
       "programmingLanguage": "Rust",
-      "stars": 35106,
-      "forks": 2629,
-      "starsInPeriod": 234
+      "stars": 89249,
+      "forks": 5782,
+      "starsInPeriod": 142
     },
     {
       "rank": 10,
-      "fullName": "vercel/turborepo",
-      "url": "https://github.com/vercel/turborepo",
-      "description": "The build system for coding agents.",
+      "fullName": "warpdotdev/warp",
+      "url": "https://github.com/warpdotdev/warp",
+      "description": "Warp is an agentic development environment, born out of the terminal.",
       "programmingLanguage": "Rust",
-      "stars": 31451,
-      "forks": 2520,
-      "starsInPeriod": 14
+      "stars": 66251,
+      "forks": 5828,
+      "starsInPeriod": 17
+    },
+    {
+      "rank": 11,
+      "fullName": "DioxusLabs/dioxus",
+      "url": "https://github.com/DioxusLabs/dioxus",
+      "description": "Fullstack app framework for web, desktop, and mobile.",
+      "programmingLanguage": "Rust",
+      "stars": 40077,
+      "forks": 2012,
+      "starsInPeriod": 19
     }
   ]
 }

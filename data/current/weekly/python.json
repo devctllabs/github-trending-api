@@ -4,49 +4,49 @@
   "period": "weekly",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python?since=weekly",
-  "observedAt": "2026-12-08T18:21:01Z",
+  "observedAt": "2026-12-09T11:17:40Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "p-e-w/heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "programmingLanguage": "Python",
-      "stars": 46403,
-      "forks": 9223,
-      "starsInPeriod": 2245
-    },
-    {
-      "rank": 2,
       "fullName": "andrewyng/openworker",
       "url": "https://github.com/andrewyng/openworker",
       "description": null,
       "programmingLanguage": "Python",
-      "stars": 22093,
-      "forks": 3285,
-      "starsInPeriod": 2146
+      "stars": 22388,
+      "forks": 3304,
+      "starsInPeriod": 2300
     },
     {
-      "rank": 3,
+      "rank": 2,
       "fullName": "jundot/omlx",
       "url": "https://github.com/jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "programmingLanguage": "Python",
-      "stars": 25134,
-      "forks": 2594,
-      "starsInPeriod": 867
+      "stars": 25219,
+      "forks": 2606,
+      "starsInPeriod": 1007
     },
     {
-      "rank": 4,
+      "rank": 3,
       "fullName": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "programmingLanguage": "Python",
-      "stars": 82303,
-      "forks": 7495,
-      "starsInPeriod": 3959
+      "stars": 82612,
+      "forks": 7499,
+      "starsInPeriod": 3692
+    },
+    {
+      "rank": 4,
+      "fullName": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "programmingLanguage": "Python",
+      "stars": 2507,
+      "forks": 296,
+      "starsInPeriod": 256
     },
     {
       "rank": 5,
@@ -54,29 +54,29 @@
       "url": "https://github.com/zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "programmingLanguage": "Python",
-      "stars": 23315,
-      "forks": 3028,
-      "starsInPeriod": 3834
+      "stars": 23539,
+      "forks": 3024,
+      "starsInPeriod": 3360
     },
     {
       "rank": 6,
-      "fullName": "figma/mcp-server-guide",
-      "url": "https://github.com/figma/mcp-server-guide",
-      "description": "A guide on how to use the Figma MCP server",
+      "fullName": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "programmingLanguage": "Python",
-      "stars": 2497,
-      "forks": 299,
-      "starsInPeriod": 253
+      "stars": 46507,
+      "forks": 9302,
+      "starsInPeriod": 1942
     },
     {
       "rank": 7,
-      "fullName": "udaysharmadev/Gravitas",
-      "url": "https://github.com/udaysharmadev/Gravitas",
-      "description": "Make Gemini code like Claude Models. Forces it to inspect files before editing, plan changes, test its work, and back up every “done” with actual evidence.",
+      "fullName": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "programmingLanguage": "Python",
-      "stars": 1193,
-      "forks": 99,
-      "starsInPeriod": 249
+      "stars": 82669,
+      "forks": 7956,
+      "starsInPeriod": 1907
     },
     {
       "rank": 8,
@@ -84,69 +84,89 @@
       "url": "https://github.com/ayghri/i-have-adhd",
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "programmingLanguage": "Python",
-      "stars": 65494,
-      "forks": 3857,
-      "starsInPeriod": 2113
+      "stars": 65665,
+      "forks": 3870,
+      "starsInPeriod": 2245
     },
     {
       "rank": 9,
-      "fullName": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "programmingLanguage": "Python",
-      "stars": 36666,
-      "forks": 3451,
-      "starsInPeriod": 6959
-    },
-    {
-      "rank": 10,
-      "fullName": "ManimCommunity/manim",
-      "url": "https://github.com/ManimCommunity/manim",
-      "description": "A community-maintained Python framework for creating mathematical animations.",
-      "programmingLanguage": "Python",
-      "stars": 43729,
-      "forks": 3554,
-      "starsInPeriod": 550
-    },
-    {
-      "rank": 11,
-      "fullName": "RinDig/icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "programmingLanguage": "Python",
-      "stars": 9851,
-      "forks": 959,
-      "starsInPeriod": 5720
-    },
-    {
-      "rank": 12,
       "fullName": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "programmingLanguage": "Python",
-      "stars": 9074,
-      "forks": 1822,
-      "starsInPeriod": 1309
+      "stars": 9477,
+      "forks": 1858,
+      "starsInPeriod": 2043
+    },
+    {
+      "rank": 10,
+      "fullName": "udaysharmadev/Gravitas",
+      "url": "https://github.com/udaysharmadev/Gravitas",
+      "description": "Make Gemini code like Claude Models. Forces it to inspect files before editing, plan changes, test its work, and back up every “done” with actual evidence.",
+      "programmingLanguage": "Python",
+      "stars": 1205,
+      "forks": 99,
+      "starsInPeriod": 226
+    },
+    {
+      "rank": 11,
+      "fullName": "ManimCommunity/manim",
+      "url": "https://github.com/ManimCommunity/manim",
+      "description": "A community-maintained Python framework for creating mathematical animations.",
+      "programmingLanguage": "Python",
+      "stars": 43765,
+      "forks": 3561,
+      "starsInPeriod": 554
+    },
+    {
+      "rank": 12,
+      "fullName": "astral-sh/ty",
+      "url": "https://github.com/astral-sh/ty",
+      "description": "An extremely fast Python type checker and language server, written in Rust.",
+      "programmingLanguage": "Python",
+      "stars": 20620,
+      "forks": 367,
+      "starsInPeriod": 287
     },
     {
       "rank": 13,
-      "fullName": "unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "fullName": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "programmingLanguage": "Python",
-      "stars": 82455,
-      "forks": 7943,
-      "starsInPeriod": 1815
+      "stars": 10368,
+      "forks": 986,
+      "starsInPeriod": 7394
     },
     {
       "rank": 14,
-      "fullName": "Alishahryar1/free-claude-code",
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "fullName": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "programmingLanguage": "Python",
-      "stars": 78191,
-      "forks": 12191,
-      "starsInPeriod": 3528
+      "stars": 9323,
+      "forks": 1964,
+      "starsInPeriod": 1522
+    },
+    {
+      "rank": 15,
+      "fullName": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "programmingLanguage": "Python",
+      "stars": 20251,
+      "forks": 1921,
+      "starsInPeriod": 733
+    },
+    {
+      "rank": 16,
+      "fullName": "whitecircle/halo",
+      "url": "https://github.com/whitecircle/halo",
+      "description": "Halo is an open-source framework built by White Circle for training large language and multimodal models",
+      "programmingLanguage": "Python",
+      "stars": 2542,
+      "forks": 1272,
+      "starsInPeriod": 388
     }
   ]
 }
