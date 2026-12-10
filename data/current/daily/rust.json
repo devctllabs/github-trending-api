@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "observedAt": "2026-12-10T02:58:57Z",
+  "observedAt": "2026-12-10T22:38:20Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,109 +14,79 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 14994,
-      "forks": 1260,
-      "starsInPeriod": 1598
+      "stars": 16344,
+      "forks": 1377,
+      "starsInPeriod": 1750
     },
     {
       "rank": 2,
+      "fullName": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "programmingLanguage": "Rust",
+      "stars": 4461,
+      "forks": 144,
+      "starsInPeriod": 918
+    },
+    {
+      "rank": 3,
       "fullName": "juspay/hyperswitch",
       "url": "https://github.com/juspay/hyperswitch",
       "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
       "programmingLanguage": "Rust",
-      "stars": 46372,
-      "forks": 7019,
-      "starsInPeriod": 223
-    },
-    {
-      "rank": 3,
-      "fullName": "slint-ui/slint",
-      "url": "https://github.com/slint-ui/slint",
-      "description": "Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.",
-      "programmingLanguage": "Rust",
-      "stars": 24906,
-      "forks": 1098,
-      "starsInPeriod": 19
+      "stars": 46472,
+      "forks": 7089,
+      "starsInPeriod": 233
     },
     {
       "rank": 4,
-      "fullName": "flectar/mail",
-      "url": "https://github.com/flectar/mail",
-      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-      "programmingLanguage": "Rust",
-      "stars": 3780,
-      "forks": 333,
-      "starsInPeriod": 206
-    },
-    {
-      "rank": 5,
       "fullName": "GeorgeXie2333/usque-app",
       "url": "https://github.com/GeorgeXie2333/usque-app",
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "programmingLanguage": "Rust",
-      "stars": 816,
-      "forks": 136,
-      "starsInPeriod": 83
+      "stars": 906,
+      "forks": 153,
+      "starsInPeriod": 137
+    },
+    {
+      "rank": 5,
+      "fullName": "longbridge/gpui-kit",
+      "url": "https://github.com/longbridge/gpui-kit",
+      "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
+      "programmingLanguage": "Rust",
+      "stars": 22245,
+      "forks": 1417,
+      "starsInPeriod": 62
     },
     {
       "rank": 6,
-      "fullName": "rustdesk/rustdesk",
-      "url": "https://github.com/rustdesk/rustdesk",
-      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "fullName": "xai-org/x-algorithm",
+      "url": "https://github.com/xai-org/x-algorithm",
+      "description": "Algorithm powering the For You feed on X",
       "programmingLanguage": "Rust",
-      "stars": 134309,
-      "forks": 22027,
-      "starsInPeriod": 236
+      "stars": 34725,
+      "forks": 5571,
+      "starsInPeriod": 27
     },
     {
       "rank": 7,
-      "fullName": "rust-lang/rust-analyzer",
-      "url": "https://github.com/rust-lang/rust-analyzer",
-      "description": "A Rust compiler front-end for IDEs",
+      "fullName": "martin-olivier/airgorah",
+      "url": "https://github.com/martin-olivier/airgorah",
+      "description": "A WiFi security auditing software",
       "programmingLanguage": "Rust",
-      "stars": 17057,
-      "forks": 2328,
-      "starsInPeriod": 7
+      "stars": 7617,
+      "forks": 1150,
+      "starsInPeriod": 98
     },
     {
       "rank": 8,
-      "fullName": "block/buzz",
-      "url": "https://github.com/block/buzz",
-      "description": "A hive mind communication platform",
+      "fullName": "slint-ui/slint",
+      "url": "https://github.com/slint-ui/slint",
+      "description": "Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.",
       "programmingLanguage": "Rust",
-      "stars": 38029,
-      "forks": 4967,
-      "starsInPeriod": 32
-    },
-    {
-      "rank": 9,
-      "fullName": "rtk-ai/rtk",
-      "url": "https://github.com/rtk-ai/rtk",
-      "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "programmingLanguage": "Rust",
-      "stars": 89326,
-      "forks": 5788,
-      "starsInPeriod": 134
-    },
-    {
-      "rank": 10,
-      "fullName": "warpdotdev/warp",
-      "url": "https://github.com/warpdotdev/warp",
-      "description": "Warp is an agentic development environment, born out of the terminal.",
-      "programmingLanguage": "Rust",
-      "stars": 66262,
-      "forks": 5828,
-      "starsInPeriod": 22
-    },
-    {
-      "rank": 11,
-      "fullName": "DioxusLabs/dioxus",
-      "url": "https://github.com/DioxusLabs/dioxus",
-      "description": "Fullstack app framework for web, desktop, and mobile.",
-      "programmingLanguage": "Rust",
-      "stars": 40093,
-      "forks": 2014,
-      "starsInPeriod": 21
+      "stars": 24937,
+      "forks": 1099,
+      "starsInPeriod": 39
     }
   ]
 }

@@ -4,209 +4,159 @@
   "period": "daily",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python",
-  "observedAt": "2026-12-10T02:58:48Z",
+  "observedAt": "2026-12-10T22:38:11Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "fullName": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "programmingLanguage": "Python",
-      "stars": 10043,
-      "forks": 1897,
-      "starsInPeriod": 601
+      "stars": 21668,
+      "forks": 2033,
+      "starsInPeriod": 845
     },
     {
       "rank": 2,
-      "fullName": "unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "fullName": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "programmingLanguage": "Python",
-      "stars": 82921,
-      "forks": 7977,
-      "starsInPeriod": 344
+      "stars": 1328,
+      "forks": 454,
+      "starsInPeriod": 4
     },
     {
       "rank": 3,
+      "fullName": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "programmingLanguage": "Python",
+      "stars": 270182,
+      "forks": 61702,
+      "starsInPeriod": 376
+    },
+    {
+      "rank": 4,
       "fullName": "hindsightai/hindsight",
       "url": "https://github.com/hindsightai/hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "programmingLanguage": "Python",
-      "stars": 68473,
-      "forks": 8229,
-      "starsInPeriod": 1573
-    },
-    {
-      "rank": 4,
-      "fullName": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-      "programmingLanguage": "Python",
-      "stars": 20714,
-      "forks": 1946,
-      "starsInPeriod": 265
+      "stars": 69615,
+      "forks": 8437,
+      "starsInPeriod": 2236
     },
     {
       "rank": 5,
-      "fullName": "ethanplusai/sellbird",
-      "url": "https://github.com/ethanplusai/sellbird",
-      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "programmingLanguage": "Python",
-      "stars": 9869,
-      "forks": 2014,
-      "starsInPeriod": 264
-    },
-    {
-      "rank": 6,
-      "fullName": "volcengine/OpenViking",
-      "url": "https://github.com/volcengine/OpenViking",
-      "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
-      "programmingLanguage": "Python",
-      "stars": 43443,
-      "forks": 3662,
-      "starsInPeriod": 51
-    },
-    {
-      "rank": 7,
-      "fullName": "cactus-compute/cactus",
-      "url": "https://github.com/cactus-compute/cactus",
-      "description": "Sub-50mb agentic, voice and vision intelligence for consumer devices.",
-      "programmingLanguage": "Python",
-      "stars": 15337,
-      "forks": 1120,
-      "starsInPeriod": 74
-    },
-    {
-      "rank": 8,
-      "fullName": "RinDig/icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "programmingLanguage": "Python",
-      "stars": 10616,
-      "forks": 1007,
-      "starsInPeriod": 716
-    },
-    {
-      "rank": 9,
-      "fullName": "github/copilot-cli",
-      "url": "https://github.com/github/copilot-cli",
-      "description": "GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal.",
-      "programmingLanguage": "Python",
-      "stars": 11548,
-      "forks": 1976,
-      "starsInPeriod": 10
-    },
-    {
-      "rank": 10,
-      "fullName": "microsoft/markitdown",
-      "url": "https://github.com/microsoft/markitdown",
-      "description": "Python tool for converting files and office documents to Markdown.",
-      "programmingLanguage": "Python",
-      "stars": 200629,
-      "forks": 15344,
-      "starsInPeriod": 204
-    },
-    {
-      "rank": 11,
-      "fullName": "Imbad0202/academic-research-skills",
-      "url": "https://github.com/Imbad0202/academic-research-skills",
-      "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
-      "programmingLanguage": "Python",
-      "stars": 60258,
-      "forks": 4575,
-      "starsInPeriod": 171
-    },
-    {
-      "rank": 12,
-      "fullName": "CursorTouch/Windows-MCP",
-      "url": "https://github.com/CursorTouch/Windows-MCP",
-      "description": "MCP Server for Computer Use in Windows",
-      "programmingLanguage": "Python",
-      "stars": 12699,
-      "forks": 1360,
-      "starsInPeriod": 47
-    },
-    {
-      "rank": 13,
       "fullName": "jamiepine/voicebox",
       "url": "https://github.com/jamiepine/voicebox",
       "description": "The open-source AI voice studio. Clone, dictate, create.",
       "programmingLanguage": "Python",
-      "stars": 62421,
-      "forks": 7936,
-      "starsInPeriod": 276
+      "stars": 62523,
+      "forks": 7957,
+      "starsInPeriod": 192
+    },
+    {
+      "rank": 6,
+      "fullName": "google/artemis",
+      "url": "https://github.com/google/artemis",
+      "description": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code. It also achieves 99%+ success rate on AndroidWorld Benchmark.",
+      "programmingLanguage": "Python",
+      "stars": 18896,
+      "forks": 2145,
+      "starsInPeriod": 119
+    },
+    {
+      "rank": 7,
+      "fullName": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "programmingLanguage": "Python",
+      "stars": 147564,
+      "forks": 21797,
+      "starsInPeriod": 131
+    },
+    {
+      "rank": 8,
+      "fullName": "Imbad0202/academic-research-skills",
+      "url": "https://github.com/Imbad0202/academic-research-skills",
+      "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
+      "programmingLanguage": "Python",
+      "stars": 60377,
+      "forks": 4578,
+      "starsInPeriod": 141
+    },
+    {
+      "rank": 9,
+      "fullName": "majidmanzarpour/threejs-game-skills",
+      "url": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "description": "Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.",
+      "programmingLanguage": "Python",
+      "stars": 3633,
+      "forks": 373,
+      "starsInPeriod": 77
+    },
+    {
+      "rank": 10,
+      "fullName": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "programmingLanguage": "Python",
+      "stars": 82950,
+      "forks": 14948,
+      "starsInPeriod": 155
+    },
+    {
+      "rank": 11,
+      "fullName": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "programmingLanguage": "Python",
+      "stars": 159514,
+      "forks": 15375,
+      "starsInPeriod": 464
+    },
+    {
+      "rank": 12,
+      "fullName": "langchain-ai/deepagents",
+      "url": "https://github.com/langchain-ai/deepagents",
+      "description": "The batteries-included agent harness.",
+      "programmingLanguage": "Python",
+      "stars": 31936,
+      "forks": 4534,
+      "starsInPeriod": 39
+    },
+    {
+      "rank": 13,
+      "fullName": "Ar9av/obsidian-wiki",
+      "url": "https://github.com/Ar9av/obsidian-wiki",
+      "description": "Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents",
+      "programmingLanguage": "Python",
+      "stars": 3920,
+      "forks": 387,
+      "starsInPeriod": 20
     },
     {
       "rank": 14,
-      "fullName": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "fullName": "anthropics/claude-quickstarts",
+      "url": "https://github.com/anthropics/claude-quickstarts",
+      "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
       "programmingLanguage": "Python",
-      "stars": 51250,
-      "forks": 7446,
-      "starsInPeriod": 113
+      "stars": 22326,
+      "forks": 3664,
+      "starsInPeriod": 80
     },
     {
       "rank": 15,
-      "fullName": "Usagi-org/ai-goofish-monitor",
-      "url": "https://github.com/Usagi-org/ai-goofish-monitor",
-      "description": "基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。",
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
       "programmingLanguage": "Python",
-      "stars": 21947,
-      "forks": 3485,
-      "starsInPeriod": 105
-    },
-    {
-      "rank": 16,
-      "fullName": "vllm-project/vllm",
-      "url": "https://github.com/vllm-project/vllm",
-      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "programmingLanguage": "Python",
-      "stars": 98570,
-      "forks": 25968,
-      "starsInPeriod": 88
-    },
-    {
-      "rank": 17,
-      "fullName": "datawhalechina/hello-agents",
-      "url": "https://github.com/datawhalechina/hello-agents",
-      "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
-      "programmingLanguage": "Python",
-      "stars": 89572,
-      "forks": 11185,
-      "starsInPeriod": 159
-    },
-    {
-      "rank": 18,
-      "fullName": "github/spec-kit",
-      "url": "https://github.com/github/spec-kit",
-      "description": "💫 Toolkit to help you get started with SDD or any other process!",
-      "programmingLanguage": "Python",
-      "stars": 154852,
-      "forks": 13896,
-      "starsInPeriod": 232
-    },
-    {
-      "rank": 19,
-      "fullName": "hummingbot/hummingbot",
-      "url": "https://github.com/hummingbot/hummingbot",
-      "description": "Open source software that helps you create and deploy high-frequency crypto trading bots",
-      "programmingLanguage": "Python",
-      "stars": 21643,
-      "forks": 5207,
-      "starsInPeriod": 33
-    },
-    {
-      "rank": 20,
-      "fullName": "shiyu-coder/Kronos",
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "programmingLanguage": "Python",
-      "stars": 48661,
-      "forks": 8052,
-      "starsInPeriod": 38
+      "stars": 10608,
+      "forks": 1952,
+      "starsInPeriod": 910
     }
   ]
 }

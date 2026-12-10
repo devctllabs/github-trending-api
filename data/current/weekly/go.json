@@ -4,69 +4,69 @@
   "period": "weekly",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go?since=weekly",
-  "observedAt": "2026-12-10T02:59:10Z",
+  "observedAt": "2026-12-10T22:38:33Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "Asymptote-Labs/agent-beacon",
-      "url": "https://github.com/Asymptote-Labs/agent-beacon",
-      "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
-      "programmingLanguage": "Go",
-      "stars": 4360,
-      "forks": 396,
-      "starsInPeriod": 654
-    },
-    {
-      "rank": 2,
-      "fullName": "FiloSottile/age",
-      "url": "https://github.com/FiloSottile/age",
-      "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
-      "programmingLanguage": "Go",
-      "stars": 24892,
-      "forks": 710,
-      "starsInPeriod": 283
-    },
-    {
-      "rank": 3,
       "fullName": "GopeedLab/gopeed",
       "url": "https://github.com/GopeedLab/gopeed",
       "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "programmingLanguage": "Go",
-      "stars": 29509,
-      "forks": 1942,
+      "stars": 29587,
+      "forks": 1947,
       "starsInPeriod": 1004
     },
     {
-      "rank": 4,
+      "rank": 2,
       "fullName": "fluxcd/flux2",
       "url": "https://github.com/fluxcd/flux2",
       "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
       "programmingLanguage": "Go",
-      "stars": 8777,
-      "forks": 868,
+      "stars": 8785,
+      "forks": 866,
       "starsInPeriod": 228
     },
     {
-      "rank": 5,
+      "rank": 3,
       "fullName": "avelino/awesome-go",
       "url": "https://github.com/avelino/awesome-go",
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "programmingLanguage": "Go",
-      "stars": 198704,
-      "forks": 13917,
+      "stars": 198833,
+      "forks": 13914,
       "starsInPeriod": 1584
     },
     {
-      "rank": 6,
-      "fullName": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "rank": 4,
+      "fullName": "Asymptote-Labs/agent-beacon",
+      "url": "https://github.com/Asymptote-Labs/agent-beacon",
+      "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
       "programmingLanguage": "Go",
-      "stars": 35786,
-      "forks": 12932,
-      "starsInPeriod": 6044
+      "stars": 4425,
+      "forks": 400,
+      "starsInPeriod": 654
+    },
+    {
+      "rank": 5,
+      "fullName": "istio/istio",
+      "url": "https://github.com/istio/istio",
+      "description": "Connect, secure, control, and observe services.",
+      "programmingLanguage": "Go",
+      "stars": 38575,
+      "forks": 8479,
+      "starsInPeriod": 33
+    },
+    {
+      "rank": 6,
+      "fullName": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "programmingLanguage": "Go",
+      "stars": 30825,
+      "forks": 7999,
+      "starsInPeriod": 289
     },
     {
       "rank": 7,
@@ -74,169 +74,149 @@
       "url": "https://github.com/traefik/traefik",
       "description": "The Cloud Native Application Proxy",
       "programmingLanguage": "Go",
-      "stars": 66077,
-      "forks": 6349,
+      "stars": 66082,
+      "forks": 6348,
       "starsInPeriod": 230
     },
     {
       "rank": 8,
-      "fullName": "istio/istio",
-      "url": "https://github.com/istio/istio",
-      "description": "Connect, secure, control, and observe services.",
+      "fullName": "FiloSottile/age",
+      "url": "https://github.com/FiloSottile/age",
+      "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
       "programmingLanguage": "Go",
-      "stars": 38571,
-      "forks": 8478,
-      "starsInPeriod": 33
+      "stars": 24909,
+      "forks": 710,
+      "starsInPeriod": 283
     },
     {
       "rank": 9,
-      "fullName": "tailscale/tailcat",
-      "url": "https://github.com/tailscale/tailcat",
-      "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
-      "programmingLanguage": "Go",
-      "stars": 12390,
-      "forks": 597,
-      "starsInPeriod": 727
-    },
-    {
-      "rank": 10,
       "fullName": "Armur-Ai/Pentest-Swarm-AI",
       "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
       "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
       "programmingLanguage": "Go",
-      "stars": 3484,
-      "forks": 668,
+      "stars": 3497,
+      "forks": 673,
       "starsInPeriod": 114
     },
     {
-      "rank": 11,
-      "fullName": "microsoft/TypeScript",
-      "url": "https://github.com/microsoft/TypeScript",
-      "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
-      "programmingLanguage": "Go",
-      "stars": 112047,
-      "forks": 14527,
-      "starsInPeriod": 122
-    },
-    {
-      "rank": 12,
-      "fullName": "k3s-io/k3s",
-      "url": "https://github.com/k3s-io/k3s",
-      "description": "Lightweight Kubernetes",
-      "programmingLanguage": "Go",
-      "stars": 34741,
-      "forks": 2806,
-      "starsInPeriod": 141
-    },
-    {
-      "rank": 13,
-      "fullName": "derailed/k9s",
-      "url": "https://github.com/derailed/k9s",
-      "description": "🐶 Kubernetes CLI To Manage Your Clusters In Style!",
-      "programmingLanguage": "Go",
-      "stars": 35280,
-      "forks": 2406,
-      "starsInPeriod": 137
-    },
-    {
-      "rank": 14,
-      "fullName": "cockroachdb/cockroach",
-      "url": "https://github.com/cockroachdb/cockroach",
-      "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
-      "programmingLanguage": "Go",
-      "stars": 32666,
-      "forks": 4187,
-      "starsInPeriod": 30
-    },
-    {
-      "rank": 15,
-      "fullName": "netdata/netdata",
-      "url": "https://github.com/netdata/netdata",
-      "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-      "programmingLanguage": "Go",
-      "stars": 81848,
-      "forks": 6767,
-      "starsInPeriod": 128
-    },
-    {
-      "rank": 16,
-      "fullName": "ollama/ollama",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "programmingLanguage": "Go",
-      "stars": 189770,
-      "forks": 19497,
-      "starsInPeriod": 1040
-    },
-    {
-      "rank": 17,
-      "fullName": "helm/helm",
-      "url": "https://github.com/helm/helm",
-      "description": "The Kubernetes Package Manager",
-      "programmingLanguage": "Go",
-      "stars": 30822,
-      "forks": 7997,
-      "starsInPeriod": 289
-    },
-    {
-      "rank": 18,
-      "fullName": "rancher/rancher",
-      "url": "https://github.com/rancher/rancher",
-      "description": "Complete container management platform",
-      "programmingLanguage": "Go",
-      "stars": 26387,
-      "forks": 3279,
-      "starsInPeriod": 246
-    },
-    {
-      "rank": 19,
+      "rank": 10,
       "fullName": "goharbor/harbor",
       "url": "https://github.com/goharbor/harbor",
       "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
       "programmingLanguage": "Go",
-      "stars": 30148,
-      "forks": 5509,
+      "stars": 30151,
+      "forks": 5511,
       "starsInPeriod": 331
     },
     {
-      "rank": 20,
-      "fullName": "ltaoo/wx_channels_download",
-      "url": "https://github.com/ltaoo/wx_channels_download",
-      "description": "微信视频号下载器",
+      "rank": 11,
+      "fullName": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "programmingLanguage": "Go",
-      "stars": 11127,
-      "forks": 1840,
-      "starsInPeriod": 153
+      "stars": 189862,
+      "forks": 19517,
+      "starsInPeriod": 1040
+    },
+    {
+      "rank": 12,
+      "fullName": "d2lang/d2",
+      "url": "https://github.com/d2lang/d2",
+      "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
+      "programmingLanguage": "Go",
+      "stars": 26095,
+      "forks": 806,
+      "starsInPeriod": 91
+    },
+    {
+      "rank": 13,
+      "fullName": "k3s-io/k3s",
+      "url": "https://github.com/k3s-io/k3s",
+      "description": "Lightweight Kubernetes",
+      "programmingLanguage": "Go",
+      "stars": 34745,
+      "forks": 2807,
+      "starsInPeriod": 141
+    },
+    {
+      "rank": 14,
+      "fullName": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "description": "Complete container management platform",
+      "programmingLanguage": "Go",
+      "stars": 26432,
+      "forks": 3278,
+      "starsInPeriod": 246
+    },
+    {
+      "rank": 15,
+      "fullName": "googleapis/mcp-toolbox",
+      "url": "https://github.com/googleapis/mcp-toolbox",
+      "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
+      "programmingLanguage": "Go",
+      "stars": 17195,
+      "forks": 1850,
+      "starsInPeriod": 160
+    },
+    {
+      "rank": 16,
+      "fullName": "derailed/k9s",
+      "url": "https://github.com/derailed/k9s",
+      "description": "🐶 Kubernetes CLI To Manage Your Clusters In Style!",
+      "programmingLanguage": "Go",
+      "stars": 35291,
+      "forks": 2407,
+      "starsInPeriod": 137
+    },
+    {
+      "rank": 17,
+      "fullName": "microsoft/TypeScript",
+      "url": "https://github.com/microsoft/TypeScript",
+      "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
+      "programmingLanguage": "Go",
+      "stars": 112044,
+      "forks": 14527,
+      "starsInPeriod": 122
+    },
+    {
+      "rank": 18,
+      "fullName": "syncthing/syncthing",
+      "url": "https://github.com/syncthing/syncthing",
+      "description": "Open Source Continuous File Synchronization",
+      "programmingLanguage": "Go",
+      "stars": 91617,
+      "forks": 5665,
+      "starsInPeriod": 464
+    },
+    {
+      "rank": 19,
+      "fullName": "mostlygeek/llama-swap",
+      "url": "https://github.com/mostlygeek/llama-swap",
+      "description": "Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don't have it, you probably don't need it.",
+      "programmingLanguage": "Go",
+      "stars": 6446,
+      "forks": 579,
+      "starsInPeriod": 71
+    },
+    {
+      "rank": 20,
+      "fullName": "meshery/meshery",
+      "url": "https://github.com/meshery/meshery",
+      "description": "Meshery, the cloud native manager",
+      "programmingLanguage": "Go",
+      "stars": 12468,
+      "forks": 4426,
+      "starsInPeriod": 75
     },
     {
       "rank": 21,
-      "fullName": "tinygo-org/tinygo",
-      "url": "https://github.com/tinygo-org/tinygo",
-      "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
-      "programmingLanguage": "Go",
-      "stars": 18210,
-      "forks": 1151,
-      "starsInPeriod": 88
-    },
-    {
-      "rank": 22,
       "fullName": "grafana/loki",
       "url": "https://github.com/grafana/loki",
       "description": "Like Prometheus, but for logs.",
       "programmingLanguage": "Go",
-      "stars": 29632,
-      "forks": 4270,
+      "stars": 29638,
+      "forks": 4268,
       "starsInPeriod": 334
-    },
-    {
-      "rank": 23,
-      "fullName": "RuoJi6/ARTEX",
-      "url": "https://github.com/RuoJi6/ARTEX",
-      "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
-      "programmingLanguage": "Go",
-      "stars": 3504,
-      "forks": 2039,
-      "starsInPeriod": 583
     }
   ]
 }

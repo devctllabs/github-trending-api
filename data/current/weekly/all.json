@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "all",
   "sourceUrl": "https://github.com/trending?since=weekly",
-  "observedAt": "2026-12-10T02:58:42Z",
+  "observedAt": "2026-12-10T22:38:04Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,49 +14,49 @@
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "programmingLanguage": "TypeScript",
-      "stars": 22119,
-      "forks": 1729,
+      "stars": 22419,
+      "forks": 1745,
       "starsInPeriod": 6157
     },
     {
       "rank": 2,
-      "fullName": "VoltAgent/awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "programmingLanguage": null,
-      "stars": 138216,
-      "forks": 15080,
-      "starsInPeriod": 7360
-    },
-    {
-      "rank": 3,
       "fullName": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 14994,
-      "forks": 1260,
+      "stars": 16343,
+      "forks": 1377,
       "starsInPeriod": 4609
     },
     {
-      "rank": 4,
+      "rank": 3,
       "fullName": "jesdga95/basalt",
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "programmingLanguage": "C++",
-      "stars": 5170,
-      "forks": 989,
+      "stars": 5639,
+      "forks": 1046,
       "starsInPeriod": 2308
     },
     {
-      "rank": 5,
+      "rank": 4,
       "fullName": "andrewyng/openworker",
       "url": "https://github.com/andrewyng/openworker",
       "description": null,
       "programmingLanguage": "Python",
-      "stars": 22599,
-      "forks": 3327,
+      "stars": 22881,
+      "forks": 3364,
       "starsInPeriod": 2660
+    },
+    {
+      "rank": 5,
+      "fullName": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "programmingLanguage": null,
+      "stars": 138666,
+      "forks": 15118,
+      "starsInPeriod": 7360
     },
     {
       "rank": 6,
@@ -64,39 +64,39 @@
       "url": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "programmingLanguage": "C++",
-      "stars": 58968,
-      "forks": 6820,
+      "stars": 59744,
+      "forks": 6902,
       "starsInPeriod": 8593
     },
     {
       "rank": 7,
-      "fullName": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "programmingLanguage": "TypeScript",
-      "stars": 169829,
-      "forks": 10907,
-      "starsInPeriod": 17969
-    },
-    {
-      "rank": 8,
-      "fullName": "jundot/omlx",
-      "url": "https://github.com/jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "programmingLanguage": "Python",
-      "stars": 25292,
-      "forks": 2619,
-      "starsInPeriod": 1097
-    },
-    {
-      "rank": 9,
       "fullName": "bitcoin/bitcoin",
       "url": "https://github.com/bitcoin/bitcoin",
       "description": "Bitcoin Core integration/staging tree",
       "programmingLanguage": "C++",
-      "stars": 92278,
-      "forks": 39869,
+      "stars": 92320,
+      "forks": 39879,
       "starsInPeriod": 1541
+    },
+    {
+      "rank": 8,
+      "fullName": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "programmingLanguage": "TypeScript",
+      "stars": 172570,
+      "forks": 11082,
+      "starsInPeriod": 17969
+    },
+    {
+      "rank": 9,
+      "fullName": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "programmingLanguage": "Python",
+      "stars": 25374,
+      "forks": 2627,
+      "starsInPeriod": 1097
     },
     {
       "rank": 10,
@@ -104,29 +104,29 @@
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "programmingLanguage": "TypeScript",
-      "stars": 33535,
-      "forks": 2923,
+      "stars": 33643,
+      "forks": 2929,
       "starsInPeriod": 2562
     },
     {
       "rank": 11,
-      "fullName": "anthropics/formal-math",
-      "url": "https://github.com/anthropics/formal-math",
-      "description": null,
-      "programmingLanguage": "Lean",
-      "stars": 2387,
-      "forks": 292,
-      "starsInPeriod": 750
+      "fullName": "laravel/rust",
+      "url": "https://github.com/laravel/rust",
+      "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
+      "programmingLanguage": "TypeScript",
+      "stars": 3116,
+      "forks": 166,
+      "starsInPeriod": 987
     },
     {
       "rank": 12,
-      "fullName": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "programmingLanguage": "TypeScript",
-      "stars": 22798,
-      "forks": 2682,
-      "starsInPeriod": 1758
+      "fullName": "laravel/rust-framework",
+      "url": "https://github.com/laravel/rust-framework",
+      "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
+      "programmingLanguage": "Rust",
+      "stars": 1222,
+      "forks": 273,
+      "starsInPeriod": 366
     },
     {
       "rank": 13,
@@ -134,59 +134,69 @@
       "url": "https://github.com/ArnasDon/wacrm",
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "programmingLanguage": "TypeScript",
-      "stars": 4124,
-      "forks": 7759,
+      "stars": 4311,
+      "forks": 7839,
       "starsInPeriod": 1118
     },
     {
       "rank": 14,
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "programmingLanguage": "Python",
+      "stars": 10608,
+      "forks": 1952,
+      "starsInPeriod": 2642
+    },
+    {
+      "rank": 15,
+      "fullName": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "programmingLanguage": "TypeScript",
+      "stars": 23066,
+      "forks": 2719,
+      "starsInPeriod": 1758
+    },
+    {
+      "rank": 16,
+      "fullName": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "programmingLanguage": "Python",
+      "stars": 83173,
+      "forks": 7999,
+      "starsInPeriod": 2189
+    },
+    {
+      "rank": 17,
       "fullName": "tt-a1i/archify",
       "url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "programmingLanguage": "JavaScript",
-      "stars": 106967,
-      "forks": 7404,
+      "stars": 107428,
+      "forks": 7434,
       "starsInPeriod": 4378
     },
     {
-      "rank": 15,
-      "fullName": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "programmingLanguage": "Python",
-      "stars": 82875,
-      "forks": 7524,
-      "starsInPeriod": 3451
-    },
-    {
-      "rank": 16,
+      "rank": 18,
       "fullName": "figma/mcp-server-guide",
       "url": "https://github.com/figma/mcp-server-guide",
       "description": "A guide on how to use the Figma MCP server",
       "programmingLanguage": "Python",
-      "stars": 2530,
+      "stars": 2567,
       "forks": 299,
       "starsInPeriod": 268
     },
     {
-      "rank": 17,
-      "fullName": "Asymptote-Labs/agent-beacon",
-      "url": "https://github.com/Asymptote-Labs/agent-beacon",
-      "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
-      "programmingLanguage": "Go",
-      "stars": 4360,
-      "forks": 396,
-      "starsInPeriod": 654
-    },
-    {
-      "rank": 18,
-      "fullName": "kunkundi/crossdesk",
-      "url": "https://github.com/kunkundi/crossdesk",
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-      "programmingLanguage": "C++",
-      "stars": 13124,
-      "forks": 1438,
-      "starsInPeriod": 2241
+      "rank": 19,
+      "fullName": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "programmingLanguage": "Python",
+      "stars": 21668,
+      "forks": 2033,
+      "starsInPeriod": 1119
     }
   ]
 }

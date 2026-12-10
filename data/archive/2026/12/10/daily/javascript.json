@@ -5,7 +5,7 @@
   "period": "daily",
   "language": "javascript",
   "sourceUrl": "https://github.com/trending/javascript",
-  "updatedAt": "2026-12-10T02:59:17Z",
+  "updatedAt": "2026-12-10T22:38:40Z",
   "latestStatus": "complete",
   "latestIssues": [],
   "items": [
@@ -14,14 +14,14 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "programmingLanguage": "JavaScript",
-      "stars": 35446,
-      "forks": 2445,
-      "starsInPeriod": 114,
+      "stars": 35826,
+      "forks": 2451,
+      "starsInPeriod": 438,
       "bestRank": 1,
       "latestRank": 1,
       "firstSeenAt": "2026-12-10T02:59:17Z",
-      "lastSeenAt": "2026-12-10T02:59:17Z",
-      "appearances": 1
+      "lastSeenAt": "2026-12-10T22:38:40Z",
+      "appearances": 2
     },
     {
       "fullName": "prettier/prettier",
@@ -35,6 +35,20 @@
       "latestRank": 2,
       "firstSeenAt": "2026-12-10T02:59:17Z",
       "lastSeenAt": "2026-12-10T02:59:17Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "freestylefly/awesome-gpt-image-2",
+      "url": "https://github.com/freestylefly/awesome-gpt-image-2",
+      "description": "Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。",
+      "programmingLanguage": "JavaScript",
+      "stars": 36567,
+      "forks": 3453,
+      "starsInPeriod": 39,
+      "bestRank": 2,
+      "latestRank": 2,
+      "firstSeenAt": "2026-12-10T22:38:40Z",
+      "lastSeenAt": "2026-12-10T22:38:40Z",
       "appearances": 1
     },
     {
@@ -52,17 +66,45 @@
       "appearances": 1
     },
     {
+      "fullName": "Ylianst/MeshCentral",
+      "url": "https://github.com/Ylianst/MeshCentral",
+      "description": "A complete web-based remote monitoring and management web site. Once setup you can install agents and perform remote desktop session to devices on the local network or over the Internet.",
+      "programmingLanguage": "JavaScript",
+      "stars": 7868,
+      "forks": 1139,
+      "starsInPeriod": 8,
+      "bestRank": 3,
+      "latestRank": 3,
+      "firstSeenAt": "2026-12-10T22:38:40Z",
+      "lastSeenAt": "2026-12-10T22:38:40Z",
+      "appearances": 1
+    },
+    {
       "fullName": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "programmingLanguage": "JavaScript",
-      "stars": 320313,
-      "forks": 46922,
-      "starsInPeriod": 820,
+      "stars": 320858,
+      "forks": 46999,
+      "starsInPeriod": 719,
+      "bestRank": 4,
+      "latestRank": 5,
+      "firstSeenAt": "2026-12-10T02:59:17Z",
+      "lastSeenAt": "2026-12-10T22:38:40Z",
+      "appearances": 2
+    },
+    {
+      "fullName": "rorygallagher2024/glasshouse",
+      "url": "https://github.com/rorygallagher2024/glasshouse",
+      "description": "For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad & telemetry blocker, replacement home screen, and custom screensavers. Runs on the TV itself. Includes an optional Home Assistant MQTT bridge for smart home control.",
+      "programmingLanguage": "JavaScript",
+      "stars": 2611,
+      "forks": 190,
+      "starsInPeriod": 24,
       "bestRank": 4,
       "latestRank": 4,
-      "firstSeenAt": "2026-12-10T02:59:17Z",
-      "lastSeenAt": "2026-12-10T02:59:17Z",
+      "firstSeenAt": "2026-12-10T22:38:40Z",
+      "lastSeenAt": "2026-12-10T22:38:40Z",
       "appearances": 1
     },
     {
@@ -94,6 +136,34 @@
       "appearances": 1
     },
     {
+      "fullName": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "programmingLanguage": "JavaScript",
+      "stars": 123994,
+      "forks": 12900,
+      "starsInPeriod": 229,
+      "bestRank": 6,
+      "latestRank": 6,
+      "firstSeenAt": "2026-12-10T22:38:40Z",
+      "lastSeenAt": "2026-12-10T22:38:40Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "bilawalsidhu/gods-eye-view",
+      "url": "https://github.com/bilawalsidhu/gods-eye-view",
+      "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
+      "programmingLanguage": "JavaScript",
+      "stars": 68946,
+      "forks": 13735,
+      "starsInPeriod": 163,
+      "bestRank": 7,
+      "latestRank": 7,
+      "firstSeenAt": "2026-12-10T02:59:17Z",
+      "lastSeenAt": "2026-12-10T22:38:40Z",
+      "appearances": 2
+    },
+    {
       "fullName": "tt-a1i/archify",
       "url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
@@ -122,17 +192,17 @@
       "appearances": 1
     },
     {
-      "fullName": "bilawalsidhu/gods-eye-view",
-      "url": "https://github.com/bilawalsidhu/gods-eye-view",
-      "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
+      "fullName": "projectdiscovery/nuclei-templates",
+      "url": "https://github.com/projectdiscovery/nuclei-templates",
+      "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
       "programmingLanguage": "JavaScript",
-      "stars": 68828,
-      "forks": 13712,
-      "starsInPeriod": 218,
-      "bestRank": 9,
-      "latestRank": 9,
-      "firstSeenAt": "2026-12-10T02:59:17Z",
-      "lastSeenAt": "2026-12-10T02:59:17Z",
+      "stars": 13526,
+      "forks": 3827,
+      "starsInPeriod": 22,
+      "bestRank": 8,
+      "latestRank": 8,
+      "firstSeenAt": "2026-12-10T22:38:40Z",
+      "lastSeenAt": "2026-12-10T22:38:40Z",
       "appearances": 1
     },
     {
