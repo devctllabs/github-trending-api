@@ -4,7 +4,7 @@
   "period": "monthly",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go?since=monthly",
-  "observedAt": "2026-12-10T22:38:37Z",
+  "observedAt": "2026-12-11T15:02:35Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "programmingLanguage": "Go",
-      "stars": 36454,
-      "forks": 13225,
-      "starsInPeriod": 33995
+      "stars": 37648,
+      "forks": 13610,
+      "starsInPeriod": 34521
     },
     {
       "rank": 2,
@@ -24,9 +24,9 @@
       "url": "https://github.com/jiwoochris/artex-global",
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "programmingLanguage": "Go",
-      "stars": 6237,
-      "forks": 4516,
-      "starsInPeriod": 3257
+      "stars": 6275,
+      "forks": 4545,
+      "starsInPeriod": 3237
     },
     {
       "rank": 3,
@@ -34,39 +34,39 @@
       "url": "https://github.com/cli/cli",
       "description": "GitHub’s official command line tool",
       "programmingLanguage": "Go",
-      "stars": 47642,
-      "forks": 9489,
-      "starsInPeriod": 879
+      "stars": 47653,
+      "forks": 9492,
+      "starsInPeriod": 878
     },
     {
       "rank": 4,
+      "fullName": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "programmingLanguage": "Go",
+      "stars": 59241,
+      "forks": 4685,
+      "starsInPeriod": 9715
+    },
+    {
+      "rank": 5,
       "fullName": "grafana/grafana",
       "url": "https://github.com/grafana/grafana",
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "programmingLanguage": "Go",
-      "stars": 78587,
-      "forks": 15115,
-      "starsInPeriod": 1064
+      "stars": 78599,
+      "forks": 15117,
+      "starsInPeriod": 1056
     },
     {
-      "rank": 5,
+      "rank": 6,
       "fullName": "JuliusBrussee/caveman",
       "url": "https://github.com/JuliusBrussee/caveman",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "programmingLanguage": "Go",
-      "stars": 126041,
-      "forks": 7403,
-      "starsInPeriod": 7755
-    },
-    {
-      "rank": 6,
-      "fullName": "multica-ai/multica",
-      "url": "https://github.com/multica-ai/multica",
-      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
-      "programmingLanguage": "Go",
-      "stars": 60031,
-      "forks": 7881,
-      "starsInPeriod": 4653
+      "stars": 126162,
+      "forks": 7410,
+      "starsInPeriod": 7732
     },
     {
       "rank": 7,
@@ -74,19 +74,19 @@
       "url": "https://github.com/tailscale/tailscale",
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "programmingLanguage": "Go",
-      "stars": 40711,
-      "forks": 3680,
-      "starsInPeriod": 1923
+      "stars": 40759,
+      "forks": 3688,
+      "starsInPeriod": 1941
     },
     {
       "rank": 8,
-      "fullName": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "fullName": "multica-ai/multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "programmingLanguage": "Go",
-      "stars": 59180,
-      "forks": 4678,
-      "starsInPeriod": 9724
+      "stars": 60146,
+      "forks": 7901,
+      "starsInPeriod": 4699
     },
     {
       "rank": 9,
@@ -94,69 +94,69 @@
       "url": "https://github.com/google-gemini/gemini-api-cli",
       "description": "An (experimental) CLI for the Gemini API",
       "programmingLanguage": "Go",
-      "stars": 5092,
-      "forks": 359,
-      "starsInPeriod": 4585
+      "stars": 5105,
+      "forks": 361,
+      "starsInPeriod": 4629
     },
     {
       "rank": 10,
-      "fullName": "opensandbox-group/OpenSandbox",
-      "url": "https://github.com/opensandbox-group/OpenSandbox",
-      "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
-      "programmingLanguage": "Go",
-      "stars": 18332,
-      "forks": 1808,
-      "starsInPeriod": 1520
-    },
-    {
-      "rank": 11,
       "fullName": "getarcaneapp/arcane",
       "url": "https://github.com/getarcaneapp/arcane",
       "description": "Modern Docker Management, Designed for Everyone",
       "programmingLanguage": "Go",
-      "stars": 10974,
-      "forks": 529,
-      "starsInPeriod": 2748
+      "stars": 10987,
+      "forks": 530,
+      "starsInPeriod": 2751
     },
     {
-      "rank": 12,
-      "fullName": "docker/compose",
-      "url": "https://github.com/docker/compose",
-      "description": "Define and run multi-container applications with Docker",
-      "programmingLanguage": "Go",
-      "stars": 39252,
-      "forks": 6011,
-      "starsInPeriod": 1848
-    },
-    {
-      "rank": 13,
-      "fullName": "tailscale/tailcat",
-      "url": "https://github.com/tailscale/tailcat",
-      "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
-      "programmingLanguage": "Go",
-      "stars": 12414,
-      "forks": 598,
-      "starsInPeriod": 3658
-    },
-    {
-      "rank": 14,
+      "rank": 11,
       "fullName": "agent-substrate/substrate",
       "url": "https://github.com/agent-substrate/substrate",
       "description": "Agent Substrate: the core system",
       "programmingLanguage": "Go",
-      "stars": 8938,
-      "forks": 1009,
-      "starsInPeriod": 2646
+      "stars": 8965,
+      "forks": 1016,
+      "starsInPeriod": 2605
     },
     {
-      "rank": 15,
+      "rank": 12,
+      "fullName": "tailscale/tailcat",
+      "url": "https://github.com/tailscale/tailcat",
+      "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
+      "programmingLanguage": "Go",
+      "stars": 12427,
+      "forks": 600,
+      "starsInPeriod": 3680
+    },
+    {
+      "rank": 13,
+      "fullName": "docker/compose",
+      "url": "https://github.com/docker/compose",
+      "description": "Define and run multi-container applications with Docker",
+      "programmingLanguage": "Go",
+      "stars": 39253,
+      "forks": 6013,
+      "starsInPeriod": 1834
+    },
+    {
+      "rank": 14,
       "fullName": "GopeedLab/gopeed",
       "url": "https://github.com/GopeedLab/gopeed",
       "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "programmingLanguage": "Go",
-      "stars": 29587,
-      "forks": 1947,
-      "starsInPeriod": 2077
+      "stars": 29645,
+      "forks": 1952,
+      "starsInPeriod": 2139
+    },
+    {
+      "rank": 15,
+      "fullName": "opensandbox-group/OpenSandbox",
+      "url": "https://github.com/opensandbox-group/OpenSandbox",
+      "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
+      "programmingLanguage": "Go",
+      "stars": 18374,
+      "forks": 1813,
+      "starsInPeriod": 1266
     },
     {
       "rank": 16,
@@ -164,9 +164,9 @@
       "url": "https://github.com/netdata/netdata",
       "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
       "programmingLanguage": "Go",
-      "stars": 81855,
+      "stars": 81868,
       "forks": 6768,
-      "starsInPeriod": 625
+      "starsInPeriod": 620
     },
     {
       "rank": 17,
@@ -174,9 +174,9 @@
       "url": "https://github.com/goharbor/harbor",
       "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
       "programmingLanguage": "Go",
-      "stars": 30151,
-      "forks": 5511,
-      "starsInPeriod": 510
+      "stars": 30157,
+      "forks": 5513,
+      "starsInPeriod": 509
     },
     {
       "rank": 18,
@@ -184,49 +184,49 @@
       "url": "https://github.com/juanfont/headscale",
       "description": "An open source, self-hosted implementation of the Tailscale control server",
       "programmingLanguage": "Go",
-      "stars": 46754,
-      "forks": 2721,
-      "starsInPeriod": 1271
+      "stars": 46787,
+      "forks": 2724,
+      "starsInPeriod": 1277
     },
     {
       "rank": 19,
-      "fullName": "google/agentmesh",
-      "url": "https://github.com/google/agentmesh",
-      "description": "Agent Mesh",
+      "fullName": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "programmingLanguage": "Go",
-      "stars": 1917,
-      "forks": 263,
-      "starsInPeriod": 736
+      "stars": 189938,
+      "forks": 19536,
+      "starsInPeriod": 4222
     },
     {
       "rank": 20,
-      "fullName": "RuoJi6/ARTEX",
-      "url": "https://github.com/RuoJi6/ARTEX",
-      "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
-      "programmingLanguage": "Go",
-      "stars": 3609,
-      "forks": 2100,
-      "starsInPeriod": 2033
-    },
-    {
-      "rank": 21,
-      "fullName": "tinygo-org/tinygo",
-      "url": "https://github.com/tinygo-org/tinygo",
-      "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
-      "programmingLanguage": "Go",
-      "stars": 18215,
-      "forks": 1152,
-      "starsInPeriod": 328
-    },
-    {
-      "rank": 22,
       "fullName": "avelino/awesome-go",
       "url": "https://github.com/avelino/awesome-go",
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "programmingLanguage": "Go",
-      "stars": 198833,
+      "stars": 198956,
       "forks": 13914,
-      "starsInPeriod": 6181
+      "starsInPeriod": 6217
+    },
+    {
+      "rank": 21,
+      "fullName": "RuoJi6/ARTEX",
+      "url": "https://github.com/RuoJi6/ARTEX",
+      "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
+      "programmingLanguage": "Go",
+      "stars": 3701,
+      "forks": 2152,
+      "starsInPeriod": 2072
+    },
+    {
+      "rank": 22,
+      "fullName": "tinygo-org/tinygo",
+      "url": "https://github.com/tinygo-org/tinygo",
+      "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
+      "programmingLanguage": "Go",
+      "stars": 18220,
+      "forks": 1152,
+      "starsInPeriod": 330
     }
   ]
 }

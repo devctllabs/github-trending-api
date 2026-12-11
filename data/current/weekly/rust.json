@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust?since=weekly",
-  "observedAt": "2026-12-10T22:38:23Z",
+  "observedAt": "2026-12-11T15:02:22Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,99 +14,129 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 16344,
-      "forks": 1377,
-      "starsInPeriod": 4609
+      "stars": 17288,
+      "forks": 1478,
+      "starsInPeriod": 6347
     },
     {
       "rank": 2,
+      "fullName": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
+      "programmingLanguage": "Rust",
+      "stars": 6704,
+      "forks": 222,
+      "starsInPeriod": 1789
+    },
+    {
+      "rank": 3,
       "fullName": "laravel/rust-framework",
       "url": "https://github.com/laravel/rust-framework",
       "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
       "programmingLanguage": "Rust",
-      "stars": 1222,
-      "forks": 273,
-      "starsInPeriod": 366
+      "stars": 1273,
+      "forks": 277,
+      "starsInPeriod": 349
     },
     {
-      "rank": 3,
+      "rank": 4,
       "fullName": "grapedjuice/ytm-rs",
       "url": "https://github.com/grapedjuice/ytm-rs",
       "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "programmingLanguage": "Rust",
-      "stars": 4198,
-      "forks": 368,
-      "starsInPeriod": 1547
+      "stars": 4269,
+      "forks": 377,
+      "starsInPeriod": 1507
     },
     {
-      "rank": 4,
+      "rank": 5,
       "fullName": "rustdesk/rustdesk",
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "programmingLanguage": "Rust",
-      "stars": 134488,
-      "forks": 22095,
-      "starsInPeriod": 1608
+      "stars": 134637,
+      "forks": 22121,
+      "starsInPeriod": 1575
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "fullName": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "programmingLanguage": "Rust",
+      "stars": 3957,
+      "forks": 352,
+      "starsInPeriod": 1837
+    },
+    {
+      "rank": 7,
       "fullName": "GeorgeXie2333/usque-app",
       "url": "https://github.com/GeorgeXie2333/usque-app",
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "programmingLanguage": "Rust",
-      "stars": 906,
-      "forks": 153,
-      "starsInPeriod": 291
+      "stars": 961,
+      "forks": 159,
+      "starsInPeriod": 394
     },
     {
-      "rank": 6,
+      "rank": 8,
       "fullName": "google/comprehensive-rust",
       "url": "https://github.com/google/comprehensive-rust",
       "description": "This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.",
       "programmingLanguage": "Rust",
-      "stars": 33693,
-      "forks": 2121,
-      "starsInPeriod": 93
-    },
-    {
-      "rank": 7,
-      "fullName": "LootJunkieAzza/NVForever",
-      "url": "https://github.com/LootJunkieAzza/NVForever",
-      "description": "NVForever Rebuilt New Vegas Game Engine in Rust",
-      "programmingLanguage": "Rust",
-      "stars": 414,
-      "forks": 74,
-      "starsInPeriod": 135
-    },
-    {
-      "rank": 8,
-      "fullName": "trycua/cua",
-      "url": "https://github.com/trycua/cua",
-      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
-      "programmingLanguage": "Rust",
-      "stars": 35384,
-      "forks": 2654,
-      "starsInPeriod": 1495
+      "stars": 33704,
+      "forks": 2122,
+      "starsInPeriod": 100
     },
     {
       "rank": 9,
-      "fullName": "lbjlaq/Antigravity-Manager",
-      "url": "https://github.com/lbjlaq/Antigravity-Manager",
-      "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
+      "fullName": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "programmingLanguage": "Rust",
-      "stars": 35373,
-      "forks": 3687,
-      "starsInPeriod": 565
+      "stars": 5165,
+      "forks": 222,
+      "starsInPeriod": 2131
     },
     {
       "rank": 10,
+      "fullName": "vectordotdev/vector",
+      "url": "https://github.com/vectordotdev/vector",
+      "description": "A high-performance observability data pipeline.",
+      "programmingLanguage": "Rust",
+      "stars": 23158,
+      "forks": 2457,
+      "starsInPeriod": 115
+    },
+    {
+      "rank": 11,
       "fullName": "macro-inc/macro",
       "url": "https://github.com/macro-inc/macro",
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
       "programmingLanguage": "Rust",
-      "stars": 6941,
-      "forks": 684,
-      "starsInPeriod": 220
+      "stars": 6959,
+      "forks": 685,
+      "starsInPeriod": 204
+    },
+    {
+      "rank": 12,
+      "fullName": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "programmingLanguage": "Rust",
+      "stars": 35481,
+      "forks": 2663,
+      "starsInPeriod": 1437
+    },
+    {
+      "rank": 13,
+      "fullName": "steelbrain/reims-vgpu",
+      "url": "https://github.com/steelbrain/reims-vgpu",
+      "description": "reims-vgpu is an experimental virtual GPU for macOS guests",
+      "programmingLanguage": "Rust",
+      "stars": 1128,
+      "forks": 158,
+      "starsInPeriod": 198
     }
   ]
 }

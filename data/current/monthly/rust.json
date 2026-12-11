@@ -4,7 +4,7 @@
   "period": "monthly",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust?since=monthly",
-  "observedAt": "2026-12-10T22:38:26Z",
+  "observedAt": "2026-12-11T15:02:25Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,39 +14,39 @@
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "programmingLanguage": "Rust",
-      "stars": 71297,
-      "forks": 3451,
-      "starsInPeriod": 4509
+      "stars": 71361,
+      "forks": 3455,
+      "starsInPeriod": 4548
     },
     {
       "rank": 2,
-      "fullName": "vercel-labs/agent-browser",
-      "url": "https://github.com/vercel-labs/agent-browser",
-      "description": "Browser automation CLI for AI agents",
-      "programmingLanguage": "Rust",
-      "stars": 56051,
-      "forks": 3907,
-      "starsInPeriod": 7906
-    },
-    {
-      "rank": 3,
       "fullName": "rustdesk/rustdesk",
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "programmingLanguage": "Rust",
-      "stars": 134488,
-      "forks": 22095,
-      "starsInPeriod": 5827
+      "stars": 134637,
+      "forks": 22121,
+      "starsInPeriod": 5916
     },
     {
-      "rank": 4,
+      "rank": 3,
       "fullName": "anomalyco/hex",
       "url": "https://github.com/anomalyco/hex",
       "description": "Local voice dictation for mac, windows and linux",
       "programmingLanguage": "Rust",
-      "stars": 10253,
-      "forks": 766,
-      "starsInPeriod": 4226
+      "stars": 10347,
+      "forks": 773,
+      "starsInPeriod": 4198
+    },
+    {
+      "rank": 4,
+      "fullName": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "description": "Browser automation CLI for AI agents",
+      "programmingLanguage": "Rust",
+      "stars": 56101,
+      "forks": 3914,
+      "starsInPeriod": 7253
     },
     {
       "rank": 5,
@@ -54,59 +54,39 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 16344,
-      "forks": 1377,
-      "starsInPeriod": 6657
+      "stars": 17288,
+      "forks": 1478,
+      "starsInPeriod": 8209
     },
     {
       "rank": 6,
-      "fullName": "flectar/mail",
-      "url": "https://github.com/flectar/mail",
-      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-      "programmingLanguage": "Rust",
-      "stars": 3887,
-      "forks": 344,
-      "starsInPeriod": 2032
-    },
-    {
-      "rank": 7,
       "fullName": "lbjlaq/Antigravity-Manager",
       "url": "https://github.com/lbjlaq/Antigravity-Manager",
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "programmingLanguage": "Rust",
-      "stars": 35373,
-      "forks": 3687,
-      "starsInPeriod": 2553
+      "stars": 35424,
+      "forks": 3693,
+      "starsInPeriod": 2598
+    },
+    {
+      "rank": 7,
+      "fullName": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "programmingLanguage": "Rust",
+      "stars": 3957,
+      "forks": 352,
+      "starsInPeriod": 2050
     },
     {
       "rank": 8,
-      "fullName": "dariulone/cyberpunk-vr-port",
-      "url": "https://github.com/dariulone/cyberpunk-vr-port",
-      "description": null,
-      "programmingLanguage": "Rust",
-      "stars": 937,
-      "forks": 104,
-      "starsInPeriod": 396
-    },
-    {
-      "rank": 9,
       "fullName": "aimod-cc/Agent2API",
       "url": "https://github.com/aimod-cc/Agent2API",
       "description": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理",
       "programmingLanguage": "Rust",
-      "stars": 3578,
-      "forks": 978,
-      "starsInPeriod": 1543
-    },
-    {
-      "rank": 10,
-      "fullName": "astral-sh/ruff",
-      "url": "https://github.com/astral-sh/ruff",
-      "description": "An extremely fast Python linter and code formatter, written in Rust.",
-      "programmingLanguage": "Rust",
-      "stars": 51924,
-      "forks": 2836,
-      "starsInPeriod": 1848
+      "stars": 3613,
+      "forks": 986,
+      "starsInPeriod": 1545
     }
   ]
 }

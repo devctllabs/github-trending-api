@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "javascript",
   "sourceUrl": "https://github.com/trending/javascript",
-  "observedAt": "2026-12-10T22:38:40Z",
+  "observedAt": "2026-12-11T15:02:39Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,49 +14,49 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "programmingLanguage": "JavaScript",
-      "stars": 35826,
-      "forks": 2451,
-      "starsInPeriod": 438
+      "stars": 36302,
+      "forks": 2467,
+      "starsInPeriod": 469
     },
     {
       "rank": 2,
-      "fullName": "freestylefly/awesome-gpt-image-2",
-      "url": "https://github.com/freestylefly/awesome-gpt-image-2",
-      "description": "Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。",
+      "fullName": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "programmingLanguage": "JavaScript",
-      "stars": 36567,
-      "forks": 3453,
-      "starsInPeriod": 39
+      "stars": 84655,
+      "forks": 5825,
+      "starsInPeriod": 453
     },
     {
       "rank": 3,
-      "fullName": "Ylianst/MeshCentral",
-      "url": "https://github.com/Ylianst/MeshCentral",
-      "description": "A complete web-based remote monitoring and management web site. Once setup you can install agents and perform remote desktop session to devices on the local network or over the Internet.",
+      "fullName": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "programmingLanguage": "JavaScript",
-      "stars": 7868,
-      "forks": 1139,
-      "starsInPeriod": 8
+      "stars": 208998,
+      "forks": 12169,
+      "starsInPeriod": 645
     },
     {
       "rank": 4,
-      "fullName": "rorygallagher2024/glasshouse",
-      "url": "https://github.com/rorygallagher2024/glasshouse",
-      "description": "For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad & telemetry blocker, replacement home screen, and custom screensavers. Runs on the TV itself. Includes an optional Home Assistant MQTT bridge for smart home control.",
+      "fullName": "serhii-londar/open-source-mac-os-apps",
+      "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
+      "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
       "programmingLanguage": "JavaScript",
-      "stars": 2611,
-      "forks": 190,
-      "starsInPeriod": 24
+      "stars": 52244,
+      "forks": 3700,
+      "starsInPeriod": 498
     },
     {
       "rank": 5,
-      "fullName": "affaan-m/ECC",
-      "url": "https://github.com/affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "fullName": "OpenWhispr/openwhispr",
+      "url": "https://github.com/OpenWhispr/openwhispr",
+      "description": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
       "programmingLanguage": "JavaScript",
-      "stars": 320858,
-      "forks": 46999,
-      "starsInPeriod": 719
+      "stars": 13069,
+      "forks": 1745,
+      "starsInPeriod": 89
     },
     {
       "rank": 6,
@@ -64,28 +64,38 @@
       "url": "https://github.com/addyosmani/agent-skills",
       "description": "Production-grade engineering skills for AI coding agents.",
       "programmingLanguage": "JavaScript",
-      "stars": 123994,
-      "forks": 12900,
-      "starsInPeriod": 229
+      "stars": 124145,
+      "forks": 12920,
+      "starsInPeriod": 215
     },
     {
       "rank": 7,
-      "fullName": "bilawalsidhu/gods-eye-view",
-      "url": "https://github.com/bilawalsidhu/gods-eye-view",
-      "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
+      "fullName": "tiagozip/cap",
+      "url": "https://github.com/tiagozip/cap",
+      "description": "The open-source, privacy-friendly CAPTCHA you host yourself. Bots and AI agents out, people in.",
       "programmingLanguage": "JavaScript",
-      "stars": 68946,
-      "forks": 13735,
-      "starsInPeriod": 163
+      "stars": 8693,
+      "forks": 709,
+      "starsInPeriod": 10
     },
     {
       "rank": 8,
+      "fullName": "citrolabs/ego-lite",
+      "url": "https://github.com/citrolabs/ego-lite",
+      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "programmingLanguage": "JavaScript",
+      "stars": 27445,
+      "forks": 1542,
+      "starsInPeriod": 230
+    },
+    {
+      "rank": 9,
       "fullName": "projectdiscovery/nuclei-templates",
       "url": "https://github.com/projectdiscovery/nuclei-templates",
       "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
       "programmingLanguage": "JavaScript",
-      "stars": 13526,
-      "forks": 3827,
+      "stars": 13533,
+      "forks": 3830,
       "starsInPeriod": 22
     }
   ]

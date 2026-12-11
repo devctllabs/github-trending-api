@@ -1,0 +1,369 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:ght="urn:github-trending:v1" version="2.0">
+  <channel>
+    <title>GitHub Trending — monthly — go</title>
+    <link>https://github.com/trending/go?since=monthly</link>
+    <description>GitHub Trending — monthly — go</description>
+    <lastBuildDate>Fri, 11 Dec 2026 15:02:35 GMT</lastBuildDate>
+    <ght:schemaVersion>1</ght:schemaVersion>
+    <ght:kind>daily-rollup</ght:kind>
+    <ght:date>2026-12-11</ght:date>
+    <ght:period>monthly</ght:period>
+    <ght:language>go</ght:language>
+    <ght:updatedAt>2026-12-11T15:02:35Z</ght:updatedAt>
+    <ght:latestStatus>complete</ght:latestStatus>
+    <ght:latestIssues />
+    <item>
+      <title>BaaRai/ARTEX</title>
+      <link>https://github.com/BaaRai/ARTEX</link>
+      <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
+      <guid isPermaLink="true">https://github.com/BaaRai/ARTEX</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>37648</ght:stars>
+      <ght:forks>13610</ght:forks>
+      <ght:starsInPeriod>34521</ght:starsInPeriod>
+      <ght:bestRank>1</ght:bestRank>
+      <ght:latestRank>1</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>jiwoochris/artex-global</title>
+      <link>https://github.com/jiwoochris/artex-global</link>
+      <description>Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)</description>
+      <guid isPermaLink="true">https://github.com/jiwoochris/artex-global</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>6275</ght:stars>
+      <ght:forks>4545</ght:forks>
+      <ght:starsInPeriod>3237</ght:starsInPeriod>
+      <ght:bestRank>2</ght:bestRank>
+      <ght:latestRank>2</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>cli/cli</title>
+      <link>https://github.com/cli/cli</link>
+      <description>GitHub’s official command line tool</description>
+      <guid isPermaLink="true">https://github.com/cli/cli</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>47653</ght:stars>
+      <ght:forks>9492</ght:forks>
+      <ght:starsInPeriod>878</ght:starsInPeriod>
+      <ght:bestRank>3</ght:bestRank>
+      <ght:latestRank>3</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>alibaba/open-code-review</title>
+      <link>https://github.com/alibaba/open-code-review</link>
+      <description>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
+      <guid isPermaLink="true">https://github.com/alibaba/open-code-review</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>59241</ght:stars>
+      <ght:forks>4685</ght:forks>
+      <ght:starsInPeriod>9715</ght:starsInPeriod>
+      <ght:bestRank>4</ght:bestRank>
+      <ght:latestRank>4</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>grafana/grafana</title>
+      <link>https://github.com/grafana/grafana</link>
+      <description>The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.</description>
+      <guid isPermaLink="true">https://github.com/grafana/grafana</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>78599</ght:stars>
+      <ght:forks>15117</ght:forks>
+      <ght:starsInPeriod>1056</ght:starsInPeriod>
+      <ght:bestRank>5</ght:bestRank>
+      <ght:latestRank>5</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>JuliusBrussee/caveman</title>
+      <link>https://github.com/JuliusBrussee/caveman</link>
+      <description>why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.</description>
+      <guid isPermaLink="true">https://github.com/JuliusBrussee/caveman</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>126162</ght:stars>
+      <ght:forks>7410</ght:forks>
+      <ght:starsInPeriod>7732</ght:starsInPeriod>
+      <ght:bestRank>6</ght:bestRank>
+      <ght:latestRank>6</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>tailscale/tailscale</title>
+      <link>https://github.com/tailscale/tailscale</link>
+      <description>The easiest, most secure way to use WireGuard and 2FA.</description>
+      <guid isPermaLink="true">https://github.com/tailscale/tailscale</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>40759</ght:stars>
+      <ght:forks>3688</ght:forks>
+      <ght:starsInPeriod>1941</ght:starsInPeriod>
+      <ght:bestRank>7</ght:bestRank>
+      <ght:latestRank>7</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>multica-ai/multica</title>
+      <link>https://github.com/multica-ai/multica</link>
+      <description>The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.</description>
+      <guid isPermaLink="true">https://github.com/multica-ai/multica</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>60146</ght:stars>
+      <ght:forks>7901</ght:forks>
+      <ght:starsInPeriod>4699</ght:starsInPeriod>
+      <ght:bestRank>8</ght:bestRank>
+      <ght:latestRank>8</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>google-gemini/gemini-api-cli</title>
+      <link>https://github.com/google-gemini/gemini-api-cli</link>
+      <description>An (experimental) CLI for the Gemini API</description>
+      <guid isPermaLink="true">https://github.com/google-gemini/gemini-api-cli</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>5105</ght:stars>
+      <ght:forks>361</ght:forks>
+      <ght:starsInPeriod>4629</ght:starsInPeriod>
+      <ght:bestRank>9</ght:bestRank>
+      <ght:latestRank>9</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>getarcaneapp/arcane</title>
+      <link>https://github.com/getarcaneapp/arcane</link>
+      <description>Modern Docker Management, Designed for Everyone</description>
+      <guid isPermaLink="true">https://github.com/getarcaneapp/arcane</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>10987</ght:stars>
+      <ght:forks>530</ght:forks>
+      <ght:starsInPeriod>2751</ght:starsInPeriod>
+      <ght:bestRank>10</ght:bestRank>
+      <ght:latestRank>10</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>agent-substrate/substrate</title>
+      <link>https://github.com/agent-substrate/substrate</link>
+      <description>Agent Substrate: the core system</description>
+      <guid isPermaLink="true">https://github.com/agent-substrate/substrate</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>8965</ght:stars>
+      <ght:forks>1016</ght:forks>
+      <ght:starsInPeriod>2605</ght:starsInPeriod>
+      <ght:bestRank>11</ght:bestRank>
+      <ght:latestRank>11</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>tailscale/tailcat</title>
+      <link>https://github.com/tailscale/tailcat</link>
+      <description>like netcat, but over Tailscale's data plane, without Tailscale's control plane</description>
+      <guid isPermaLink="true">https://github.com/tailscale/tailcat</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>12427</ght:stars>
+      <ght:forks>600</ght:forks>
+      <ght:starsInPeriod>3680</ght:starsInPeriod>
+      <ght:bestRank>12</ght:bestRank>
+      <ght:latestRank>12</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>docker/compose</title>
+      <link>https://github.com/docker/compose</link>
+      <description>Define and run multi-container applications with Docker</description>
+      <guid isPermaLink="true">https://github.com/docker/compose</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>39253</ght:stars>
+      <ght:forks>6013</ght:forks>
+      <ght:starsInPeriod>1834</ght:starsInPeriod>
+      <ght:bestRank>13</ght:bestRank>
+      <ght:latestRank>13</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>GopeedLab/gopeed</title>
+      <link>https://github.com/GopeedLab/gopeed</link>
+      <description>A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.</description>
+      <guid isPermaLink="true">https://github.com/GopeedLab/gopeed</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>29645</ght:stars>
+      <ght:forks>1952</ght:forks>
+      <ght:starsInPeriod>2139</ght:starsInPeriod>
+      <ght:bestRank>14</ght:bestRank>
+      <ght:latestRank>14</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>opensandbox-group/OpenSandbox</title>
+      <link>https://github.com/opensandbox-group/OpenSandbox</link>
+      <description>Secure, Fast, and Extensible Sandbox runtime for AI agents.</description>
+      <guid isPermaLink="true">https://github.com/opensandbox-group/OpenSandbox</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>18374</ght:stars>
+      <ght:forks>1813</ght:forks>
+      <ght:starsInPeriod>1266</ght:starsInPeriod>
+      <ght:bestRank>15</ght:bestRank>
+      <ght:latestRank>15</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>netdata/netdata</title>
+      <link>https://github.com/netdata/netdata</link>
+      <description>Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations</description>
+      <guid isPermaLink="true">https://github.com/netdata/netdata</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>81868</ght:stars>
+      <ght:forks>6768</ght:forks>
+      <ght:starsInPeriod>620</ght:starsInPeriod>
+      <ght:bestRank>16</ght:bestRank>
+      <ght:latestRank>16</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>goharbor/harbor</title>
+      <link>https://github.com/goharbor/harbor</link>
+      <description>Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.</description>
+      <guid isPermaLink="true">https://github.com/goharbor/harbor</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>30157</ght:stars>
+      <ght:forks>5513</ght:forks>
+      <ght:starsInPeriod>509</ght:starsInPeriod>
+      <ght:bestRank>17</ght:bestRank>
+      <ght:latestRank>17</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>juanfont/headscale</title>
+      <link>https://github.com/juanfont/headscale</link>
+      <description>An open source, self-hosted implementation of the Tailscale control server</description>
+      <guid isPermaLink="true">https://github.com/juanfont/headscale</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>46787</ght:stars>
+      <ght:forks>2724</ght:forks>
+      <ght:starsInPeriod>1277</ght:starsInPeriod>
+      <ght:bestRank>18</ght:bestRank>
+      <ght:latestRank>18</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>ollama/ollama</title>
+      <link>https://github.com/ollama/ollama</link>
+      <description>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</description>
+      <guid isPermaLink="true">https://github.com/ollama/ollama</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>189938</ght:stars>
+      <ght:forks>19536</ght:forks>
+      <ght:starsInPeriod>4222</ght:starsInPeriod>
+      <ght:bestRank>19</ght:bestRank>
+      <ght:latestRank>19</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>avelino/awesome-go</title>
+      <link>https://github.com/avelino/awesome-go</link>
+      <description>A curated list of awesome Go frameworks, libraries and software</description>
+      <guid isPermaLink="true">https://github.com/avelino/awesome-go</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>198956</ght:stars>
+      <ght:forks>13914</ght:forks>
+      <ght:starsInPeriod>6217</ght:starsInPeriod>
+      <ght:bestRank>20</ght:bestRank>
+      <ght:latestRank>20</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>RuoJi6/ARTEX</title>
+      <link>https://github.com/RuoJi6/ARTEX</link>
+      <description>Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.</description>
+      <guid isPermaLink="true">https://github.com/RuoJi6/ARTEX</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>3701</ght:stars>
+      <ght:forks>2152</ght:forks>
+      <ght:starsInPeriod>2072</ght:starsInPeriod>
+      <ght:bestRank>21</ght:bestRank>
+      <ght:latestRank>21</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>tinygo-org/tinygo</title>
+      <link>https://github.com/tinygo-org/tinygo</link>
+      <description>Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.</description>
+      <guid isPermaLink="true">https://github.com/tinygo-org/tinygo</guid>
+      <pubDate>Fri, 11 Dec 2026 15:02:35 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>18220</ght:stars>
+      <ght:forks>1152</ght:forks>
+      <ght:starsInPeriod>330</ght:starsInPeriod>
+      <ght:bestRank>22</ght:bestRank>
+      <ght:latestRank>22</ght:latestRank>
+      <ght:firstSeenAt>2026-12-11T15:02:35Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-11T15:02:35Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+  </channel>
+</rss>

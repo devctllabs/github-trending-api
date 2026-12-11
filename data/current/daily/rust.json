@@ -4,89 +4,99 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "observedAt": "2026-12-10T22:38:20Z",
+  "observedAt": "2026-12-11T15:02:19Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "programmingLanguage": "Rust",
-      "stars": 16344,
-      "forks": 1377,
-      "starsInPeriod": 1750
-    },
-    {
-      "rank": 2,
       "fullName": "zed-industries/gpui",
       "url": "https://github.com/zed-industries/gpui",
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "programmingLanguage": "Rust",
-      "stars": 4461,
-      "forks": 144,
-      "starsInPeriod": 918
+      "stars": 5164,
+      "forks": 222,
+      "starsInPeriod": 1078
+    },
+    {
+      "rank": 2,
+      "fullName": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "programmingLanguage": "Rust",
+      "stars": 17288,
+      "forks": 1478,
+      "starsInPeriod": 1473
     },
     {
       "rank": 3,
-      "fullName": "juspay/hyperswitch",
-      "url": "https://github.com/juspay/hyperswitch",
-      "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
+      "fullName": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "programmingLanguage": "Rust",
-      "stars": 46472,
-      "forks": 7089,
-      "starsInPeriod": 233
+      "stars": 106995,
+      "forks": 13934,
+      "starsInPeriod": 251
     },
     {
       "rank": 4,
+      "fullName": "jub0t/Concat",
+      "url": "https://github.com/jub0t/Concat",
+      "description": "The open-source CapCut alternative (with MCP).",
+      "programmingLanguage": "Rust",
+      "stars": 26462,
+      "forks": 3288,
+      "starsInPeriod": 419
+    },
+    {
+      "rank": 5,
       "fullName": "GeorgeXie2333/usque-app",
       "url": "https://github.com/GeorgeXie2333/usque-app",
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "programmingLanguage": "Rust",
-      "stars": 906,
-      "forks": 153,
-      "starsInPeriod": 137
+      "stars": 961,
+      "forks": 159,
+      "starsInPeriod": 127
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "fullName": "ai-dynamo/dynamo",
+      "url": "https://github.com/ai-dynamo/dynamo",
+      "description": "A Datacenter Scale Distributed Inference Serving Framework",
+      "programmingLanguage": "Rust",
+      "stars": 8663,
+      "forks": 1987,
+      "starsInPeriod": 9
+    },
+    {
+      "rank": 7,
       "fullName": "longbridge/gpui-kit",
       "url": "https://github.com/longbridge/gpui-kit",
       "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
       "programmingLanguage": "Rust",
-      "stars": 22245,
-      "forks": 1417,
-      "starsInPeriod": 62
-    },
-    {
-      "rank": 6,
-      "fullName": "xai-org/x-algorithm",
-      "url": "https://github.com/xai-org/x-algorithm",
-      "description": "Algorithm powering the For You feed on X",
-      "programmingLanguage": "Rust",
-      "stars": 34725,
-      "forks": 5571,
-      "starsInPeriod": 27
-    },
-    {
-      "rank": 7,
-      "fullName": "martin-olivier/airgorah",
-      "url": "https://github.com/martin-olivier/airgorah",
-      "description": "A WiFi security auditing software",
-      "programmingLanguage": "Rust",
-      "stars": 7617,
-      "forks": 1150,
-      "starsInPeriod": 98
+      "stars": 22300,
+      "forks": 1420,
+      "starsInPeriod": 74
     },
     {
       "rank": 8,
-      "fullName": "slint-ui/slint",
-      "url": "https://github.com/slint-ui/slint",
-      "description": "Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.",
+      "fullName": "juspay/hyperswitch",
+      "url": "https://github.com/juspay/hyperswitch",
+      "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
       "programmingLanguage": "Rust",
-      "stars": 24937,
-      "forks": 1099,
-      "starsInPeriod": 39
+      "stars": 46535,
+      "forks": 7136,
+      "starsInPeriod": 164
+    },
+    {
+      "rank": 9,
+      "fullName": "ShayanAbbas1/dbdelve",
+      "url": "https://github.com/ShayanAbbas1/dbdelve",
+      "description": "Fast and lightweight DB Client made in Rust and GPUI.",
+      "programmingLanguage": "Rust",
+      "stars": 2439,
+      "forks": 134,
+      "starsInPeriod": 45
     }
   ]
 }
