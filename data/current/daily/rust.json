@@ -4,69 +4,99 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "observedAt": "2026-12-13T04:23:20Z",
+  "observedAt": "2026-12-13T21:30:39Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
+      "fullName": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "programmingLanguage": "Rust",
+      "stars": 40134,
+      "forks": 2720,
+      "starsInPeriod": 193
+    },
+    {
+      "rank": 2,
       "fullName": "zed-industries/gpui",
       "url": "https://github.com/zed-industries/gpui",
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "programmingLanguage": "Rust",
-      "stars": 6088,
-      "forks": 593,
-      "starsInPeriod": 649
-    },
-    {
-      "rank": 2,
-      "fullName": "horizon-rust/horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "programmingLanguage": "Rust",
-      "stars": 12133,
-      "forks": 2380,
-      "starsInPeriod": 62
+      "stars": 6379,
+      "forks": 555,
+      "starsInPeriod": 583
     },
     {
       "rank": 3,
-      "fullName": "harry0703/MangoDisk",
-      "url": "https://github.com/harry0703/MangoDisk",
-      "description": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.",
+      "fullName": "GeorgeXie2333/usque-app",
+      "url": "https://github.com/GeorgeXie2333/usque-app",
+      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "programmingLanguage": "Rust",
-      "stars": 6998,
-      "forks": 496,
-      "starsInPeriod": 45
+      "stars": 1430,
+      "forks": 230,
+      "starsInPeriod": 327
     },
     {
       "rank": 4,
-      "fullName": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "fullName": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "description": "Lightweight coding agent that runs in your terminal",
       "programmingLanguage": "Rust",
-      "stars": 16309,
-      "forks": 544,
-      "starsInPeriod": 1458
+      "stars": 138257,
+      "forks": 21883,
+      "starsInPeriod": 153
     },
     {
       "rank": 5,
-      "fullName": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "programmingLanguage": "Rust",
-      "stars": 18485,
-      "forks": 1576,
-      "starsInPeriod": 837
-    },
-    {
-      "rank": 6,
       "fullName": "jub0t/Concat",
       "url": "https://github.com/jub0t/Concat",
       "description": "The open-source CapCut alternative (with MCP).",
       "programmingLanguage": "Rust",
-      "stars": 26946,
-      "forks": 3336,
-      "starsInPeriod": 284
+      "stars": 27170,
+      "forks": 3355,
+      "starsInPeriod": 398
+    },
+    {
+      "rank": 6,
+      "fullName": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "programmingLanguage": "Rust",
+      "stars": 17920,
+      "forks": 593,
+      "starsInPeriod": 1912
+    },
+    {
+      "rank": 7,
+      "fullName": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "programmingLanguage": "Rust",
+      "stars": 12182,
+      "forks": 2395,
+      "starsInPeriod": 85
+    },
+    {
+      "rank": 8,
+      "fullName": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "programmingLanguage": "Rust",
+      "stars": 107289,
+      "forks": 13969,
+      "starsInPeriod": 116
+    },
+    {
+      "rank": 9,
+      "fullName": "verus-lang/verus",
+      "url": "https://github.com/verus-lang/verus",
+      "description": "Verified Rust for low-level systems code",
+      "programmingLanguage": "Rust",
+      "stars": 4182,
+      "forks": 280,
+      "starsInPeriod": 22
     }
   ]
 }

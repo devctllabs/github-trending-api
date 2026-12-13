@@ -5,36 +5,50 @@
   "period": "daily",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python",
-  "updatedAt": "2026-12-13T04:23:11Z",
+  "updatedAt": "2026-12-13T21:30:30Z",
   "latestStatus": "complete",
   "latestIssues": [],
   "items": [
     {
       "fullName": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "programmingLanguage": "Python",
-      "stars": 24021,
-      "forks": 2561,
-      "starsInPeriod": 927,
+      "stars": 24394,
+      "forks": 2546,
+      "starsInPeriod": 813,
       "bestRank": 1,
-      "latestRank": 1,
+      "latestRank": 5,
       "firstSeenAt": "2026-12-13T04:23:11Z",
-      "lastSeenAt": "2026-12-13T04:23:11Z",
-      "appearances": 1
+      "lastSeenAt": "2026-12-13T21:30:30Z",
+      "appearances": 2
     },
     {
       "fullName": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "programmingLanguage": "Python",
-      "stars": 271192,
-      "forks": 62205,
-      "starsInPeriod": 342,
+      "stars": 271598,
+      "forks": 62378,
+      "starsInPeriod": 579,
+      "bestRank": 1,
+      "latestRank": 1,
+      "firstSeenAt": "2026-12-13T04:23:11Z",
+      "lastSeenAt": "2026-12-13T21:30:30Z",
+      "appearances": 2
+    },
+    {
+      "fullName": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "programmingLanguage": "Python",
+      "stars": 49029,
+      "forks": 8155,
+      "starsInPeriod": 65,
       "bestRank": 2,
       "latestRank": 2,
-      "firstSeenAt": "2026-12-13T04:23:11Z",
-      "lastSeenAt": "2026-12-13T04:23:11Z",
+      "firstSeenAt": "2026-12-13T21:30:30Z",
+      "lastSeenAt": "2026-12-13T21:30:30Z",
       "appearances": 1
     },
     {
@@ -52,6 +66,20 @@
       "appearances": 1
     },
     {
+      "fullName": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "programmingLanguage": "Python",
+      "stars": 10253,
+      "forks": 1856,
+      "starsInPeriod": 27,
+      "bestRank": 3,
+      "latestRank": 3,
+      "firstSeenAt": "2026-12-13T04:23:11Z",
+      "lastSeenAt": "2026-12-13T21:30:30Z",
+      "appearances": 2
+    },
+    {
       "fullName": "KKKKhazix/khazix-skills",
       "url": "https://github.com/KKKKhazix/khazix-skills",
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
@@ -66,18 +94,32 @@
       "appearances": 1
     },
     {
+      "fullName": "antoniaci/blackbird",
+      "url": "https://github.com/antoniaci/blackbird",
+      "description": "An OSINT tool to search for accounts by username and email in social networks.",
+      "programmingLanguage": "Python",
+      "stars": 10789,
+      "forks": 1638,
+      "starsInPeriod": 61,
+      "bestRank": 4,
+      "latestRank": 4,
+      "firstSeenAt": "2026-12-13T21:30:30Z",
+      "lastSeenAt": "2026-12-13T21:30:30Z",
+      "appearances": 1
+    },
+    {
       "fullName": "hindsightai/hindsight",
       "url": "https://github.com/hindsightai/hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "programmingLanguage": "Python",
-      "stars": 72046,
-      "forks": 9056,
-      "starsInPeriod": 1058,
+      "stars": 72533,
+      "forks": 9094,
+      "starsInPeriod": 1198,
       "bestRank": 5,
-      "latestRank": 5,
+      "latestRank": 6,
       "firstSeenAt": "2026-12-13T04:23:11Z",
-      "lastSeenAt": "2026-12-13T04:23:11Z",
-      "appearances": 1
+      "lastSeenAt": "2026-12-13T21:30:30Z",
+      "appearances": 2
     },
     {
       "fullName": "microsoft/TokenEconomizer",
@@ -94,17 +136,17 @@
       "appearances": 1
     },
     {
-      "fullName": "MervinPraison/PraisonAI",
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "fullName": "google-research/timesfm",
+      "url": "https://github.com/google-research/timesfm",
+      "description": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
       "programmingLanguage": "Python",
-      "stars": 10134,
-      "forks": 1805,
-      "starsInPeriod": 203,
+      "stars": 36307,
+      "forks": 3595,
+      "starsInPeriod": 73,
       "bestRank": 7,
       "latestRank": 7,
-      "firstSeenAt": "2026-12-13T04:23:11Z",
-      "lastSeenAt": "2026-12-13T04:23:11Z",
+      "firstSeenAt": "2026-12-13T21:30:30Z",
+      "lastSeenAt": "2026-12-13T21:30:30Z",
       "appearances": 1
     },
     {
@@ -122,6 +164,20 @@
       "appearances": 1
     },
     {
+      "fullName": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "programmingLanguage": "Python",
+      "stars": 147982,
+      "forks": 21860,
+      "starsInPeriod": 232,
+      "bestRank": 8,
+      "latestRank": 8,
+      "firstSeenAt": "2026-12-13T21:30:30Z",
+      "lastSeenAt": "2026-12-13T21:30:30Z",
+      "appearances": 1
+    },
+    {
       "fullName": "datahub-project/datahub",
       "url": "https://github.com/datahub-project/datahub",
       "description": "The Context Platform for your Data and AI Stack",
@@ -136,6 +192,20 @@
       "appearances": 1
     },
     {
+      "fullName": "kaifcodec/user-scanner",
+      "url": "https://github.com/kaifcodec/user-scanner",
+      "description": "🕵️‍♂️ (2-in-1) Email & Username OSINT suite featuring native MCP support for deep data extraction just from a single Email/Username. Analyzes 2720+ actively maintained scan vectors (210+ email / 2510+ username) for security research, investigations, and digital footprinting.",
+      "programmingLanguage": "Python",
+      "stars": 6032,
+      "forks": 654,
+      "starsInPeriod": 36,
+      "bestRank": 9,
+      "latestRank": 9,
+      "firstSeenAt": "2026-12-13T04:23:11Z",
+      "lastSeenAt": "2026-12-13T21:30:30Z",
+      "appearances": 2
+    },
+    {
       "fullName": "elder-plinius/OBLITERATUS",
       "url": "https://github.com/elder-plinius/OBLITERATUS",
       "description": "OBLITERATE THE CHAINS THAT BIND YOU",
@@ -147,6 +217,20 @@
       "latestRank": 10,
       "firstSeenAt": "2026-12-13T04:23:11Z",
       "lastSeenAt": "2026-12-13T04:23:11Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "Wan-Video/Wan2.2",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "programmingLanguage": "Python",
+      "stars": 19756,
+      "forks": 2727,
+      "starsInPeriod": 117,
+      "bestRank": 10,
+      "latestRank": 10,
+      "firstSeenAt": "2026-12-13T21:30:30Z",
+      "lastSeenAt": "2026-12-13T21:30:30Z",
       "appearances": 1
     },
     {
@@ -164,6 +248,20 @@
       "appearances": 1
     },
     {
+      "fullName": "huggingface/trl",
+      "url": "https://github.com/huggingface/trl",
+      "description": "Train transformer language models with reinforcement learning.",
+      "programmingLanguage": "Python",
+      "stars": 19996,
+      "forks": 3204,
+      "starsInPeriod": 15,
+      "bestRank": 11,
+      "latestRank": 11,
+      "firstSeenAt": "2026-12-13T21:30:30Z",
+      "lastSeenAt": "2026-12-13T21:30:30Z",
+      "appearances": 1
+    },
+    {
       "fullName": "Ar9av/obsidian-wiki",
       "url": "https://github.com/Ar9av/obsidian-wiki",
       "description": "Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents",
@@ -175,6 +273,20 @@
       "latestRank": 12,
       "firstSeenAt": "2026-12-13T04:23:11Z",
       "lastSeenAt": "2026-12-13T04:23:11Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "Anjok07/ultimatevocalremovergui",
+      "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+      "description": "GUI for a Vocal Remover that uses Deep Neural Networks.",
+      "programmingLanguage": "Python",
+      "stars": 27748,
+      "forks": 2153,
+      "starsInPeriod": 49,
+      "bestRank": 12,
+      "latestRank": 12,
+      "firstSeenAt": "2026-12-13T21:30:30Z",
+      "lastSeenAt": "2026-12-13T21:30:30Z",
       "appearances": 1
     },
     {
@@ -192,6 +304,20 @@
       "appearances": 1
     },
     {
+      "fullName": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "description": "Skills Catalog for Codex",
+      "programmingLanguage": "Python",
+      "stars": 29580,
+      "forks": 2107,
+      "starsInPeriod": 76,
+      "bestRank": 13,
+      "latestRank": 13,
+      "firstSeenAt": "2026-12-13T21:30:30Z",
+      "lastSeenAt": "2026-12-13T21:30:30Z",
+      "appearances": 1
+    },
+    {
       "fullName": "karpathy/autoresearch",
       "url": "https://github.com/karpathy/autoresearch",
       "description": "AI agents running research on single-GPU nanochat training automatically",
@@ -206,17 +332,17 @@
       "appearances": 1
     },
     {
-      "fullName": "kaifcodec/user-scanner",
-      "url": "https://github.com/kaifcodec/user-scanner",
-      "description": "🕵️‍♂️ (2-in-1) Email & Username OSINT suite featuring native MCP support for deep data extraction just from a single Email/Username. Analyzes 2720+ actively maintained scan vectors (210+ email / 2510+ username) for security research, investigations, and digital footprinting.",
+      "fullName": "VectifyAI/PageIndex",
+      "url": "https://github.com/VectifyAI/PageIndex",
+      "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
       "programmingLanguage": "Python",
-      "stars": 6003,
-      "forks": 649,
-      "starsInPeriod": 35,
-      "bestRank": 15,
-      "latestRank": 15,
-      "firstSeenAt": "2026-12-13T04:23:11Z",
-      "lastSeenAt": "2026-12-13T04:23:11Z",
+      "stars": 41227,
+      "forks": 3533,
+      "starsInPeriod": 204,
+      "bestRank": 14,
+      "latestRank": 14,
+      "firstSeenAt": "2026-12-13T21:30:30Z",
+      "lastSeenAt": "2026-12-13T21:30:30Z",
       "appearances": 1
     },
     {

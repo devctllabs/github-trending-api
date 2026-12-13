@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust?since=weekly",
-  "observedAt": "2026-12-13T04:23:23Z",
+  "observedAt": "2026-12-13T21:30:42Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,59 +14,59 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 18485,
-      "forks": 1576,
+      "stars": 18956,
+      "forks": 1593,
       "starsInPeriod": 8325
     },
     {
       "rank": 2,
-      "fullName": "grapedjuice/ytm-rs",
-      "url": "https://github.com/grapedjuice/ytm-rs",
-      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
-      "programmingLanguage": "Rust",
-      "stars": 4398,
-      "forks": 394,
-      "starsInPeriod": 1406
-    },
-    {
-      "rank": 3,
       "fullName": "rustdesk/rustdesk",
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "programmingLanguage": "Rust",
-      "stars": 134966,
-      "forks": 22173,
+      "stars": 135139,
+      "forks": 22203,
       "starsInPeriod": 1607
     },
     {
-      "rank": 4,
-      "fullName": "dmtrKovalenko/fframes",
-      "url": "https://github.com/dmtrKovalenko/fframes",
-      "description": "programmatic video rendering framework that is actually fast",
+      "rank": 3,
+      "fullName": "juspay/hyperswitch",
+      "url": "https://github.com/juspay/hyperswitch",
+      "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
       "programmingLanguage": "Rust",
-      "stars": 6924,
-      "forks": 235,
-      "starsInPeriod": 1390
+      "stars": 46805,
+      "forks": 7355,
+      "starsInPeriod": 776
+    },
+    {
+      "rank": 4,
+      "fullName": "grapedjuice/ytm-rs",
+      "url": "https://github.com/grapedjuice/ytm-rs",
+      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+      "programmingLanguage": "Rust",
+      "stars": 4461,
+      "forks": 399,
+      "starsInPeriod": 1406
     },
     {
       "rank": 5,
-      "fullName": "laravel/rust-framework",
-      "url": "https://github.com/laravel/rust-framework",
-      "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
+      "fullName": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "programmingLanguage": "Rust",
-      "stars": 1314,
-      "forks": 290,
-      "starsInPeriod": 296
+      "stars": 6379,
+      "forks": 555,
+      "starsInPeriod": 2859
     },
     {
       "rank": 6,
-      "fullName": "trycua/cua",
-      "url": "https://github.com/trycua/cua",
-      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "fullName": "GeorgeXie2333/usque-app",
+      "url": "https://github.com/GeorgeXie2333/usque-app",
+      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "programmingLanguage": "Rust",
-      "stars": 35578,
-      "forks": 2665,
-      "starsInPeriod": 1280
+      "stars": 1430,
+      "forks": 230,
+      "starsInPeriod": 542
     },
     {
       "rank": 7,
@@ -74,59 +74,69 @@
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "programmingLanguage": "Rust",
-      "stars": 16309,
-      "forks": 544,
+      "stars": 17920,
+      "forks": 593,
       "starsInPeriod": 10857
     },
     {
       "rank": 8,
-      "fullName": "zed-industries/gpui",
-      "url": "https://github.com/zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "fullName": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
       "programmingLanguage": "Rust",
-      "stars": 6088,
-      "forks": 593,
-      "starsInPeriod": 2859
+      "stars": 7019,
+      "forks": 249,
+      "starsInPeriod": 1390
     },
     {
       "rank": 9,
-      "fullName": "GeorgeXie2333/usque-app",
-      "url": "https://github.com/GeorgeXie2333/usque-app",
-      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+      "fullName": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "programmingLanguage": "Rust",
-      "stars": 1257,
-      "forks": 201,
-      "starsInPeriod": 542
+      "stars": 4313,
+      "forks": 320,
+      "starsInPeriod": 2033
     },
     {
       "rank": 10,
+      "fullName": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "programmingLanguage": "Rust",
+      "stars": 35643,
+      "forks": 2669,
+      "starsInPeriod": 1280
+    },
+    {
+      "rank": 11,
       "fullName": "steelbrain/reims-vgpu",
       "url": "https://github.com/steelbrain/reims-vgpu",
       "description": "reims-vgpu is an experimental virtual GPU for macOS guests",
       "programmingLanguage": "Rust",
-      "stars": 1179,
-      "forks": 168,
+      "stars": 1193,
+      "forks": 170,
       "starsInPeriod": 211
     },
     {
-      "rank": 11,
-      "fullName": "juspay/hyperswitch",
-      "url": "https://github.com/juspay/hyperswitch",
-      "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
+      "rank": 12,
+      "fullName": "laravel/rust-framework",
+      "url": "https://github.com/laravel/rust-framework",
+      "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
       "programmingLanguage": "Rust",
-      "stars": 46747,
-      "forks": 7303,
-      "starsInPeriod": 776
+      "stars": 1329,
+      "forks": 297,
+      "starsInPeriod": 296
     },
     {
-      "rank": 12,
-      "fullName": "vectordotdev/vector",
-      "url": "https://github.com/vectordotdev/vector",
-      "description": "A high-performance observability data pipeline.",
+      "rank": 13,
+      "fullName": "xai-org/x-algorithm",
+      "url": "https://github.com/xai-org/x-algorithm",
+      "description": "Algorithm powering the For You feed on X",
       "programmingLanguage": "Rust",
-      "stars": 23151,
-      "forks": 2461,
-      "starsInPeriod": 113
+      "stars": 34761,
+      "forks": 5573,
+      "starsInPeriod": 190
     }
   ]
 }

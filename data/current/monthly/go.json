@@ -4,7 +4,7 @@
   "period": "monthly",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go?since=monthly",
-  "observedAt": "2026-12-13T04:23:36Z",
+  "observedAt": "2026-12-13T21:30:55Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "programmingLanguage": "Go",
-      "stars": 39402,
-      "forks": 14400,
+      "stars": 40150,
+      "forks": 14648,
       "starsInPeriod": 36633
     },
     {
@@ -24,109 +24,109 @@
       "url": "https://github.com/jiwoochris/artex-global",
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "programmingLanguage": "Go",
-      "stars": 6364,
-      "forks": 4602,
+      "stars": 6401,
+      "forks": 4607,
       "starsInPeriod": 3222
     },
     {
       "rank": 3,
-      "fullName": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "programmingLanguage": "Go",
-      "stars": 59315,
-      "forks": 4698,
-      "starsInPeriod": 9629
-    },
-    {
-      "rank": 4,
       "fullName": "cli/cli",
       "url": "https://github.com/cli/cli",
       "description": "GitHub’s official command line tool",
       "programmingLanguage": "Go",
-      "stars": 47594,
-      "forks": 9499,
+      "stars": 47610,
+      "forks": 9506,
       "starsInPeriod": 877
     },
     {
-      "rank": 5,
-      "fullName": "JuliusBrussee/caveman",
-      "url": "https://github.com/JuliusBrussee/caveman",
-      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "rank": 4,
+      "fullName": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "programmingLanguage": "Go",
-      "stars": 126418,
-      "forks": 7391,
-      "starsInPeriod": 7570
+      "stars": 59348,
+      "forks": 4701,
+      "starsInPeriod": 9629
     },
     {
-      "rank": 6,
+      "rank": 5,
       "fullName": "grafana/grafana",
       "url": "https://github.com/grafana/grafana",
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "programmingLanguage": "Go",
-      "stars": 78514,
+      "stars": 78527,
       "forks": 15093,
       "starsInPeriod": 1033
     },
     {
-      "rank": 7,
-      "fullName": "tailscale/tailscale",
-      "url": "https://github.com/tailscale/tailscale",
-      "description": "The easiest, most secure way to use WireGuard and 2FA.",
+      "rank": 6,
+      "fullName": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "programmingLanguage": "Go",
-      "stars": 40732,
-      "forks": 3665,
-      "starsInPeriod": 1945
+      "stars": 126563,
+      "forks": 7404,
+      "starsInPeriod": 7570
     },
     {
-      "rank": 8,
+      "rank": 7,
       "fullName": "multica-ai/multica",
       "url": "https://github.com/multica-ai/multica",
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "programmingLanguage": "Go",
-      "stars": 60259,
-      "forks": 7906,
+      "stars": 60304,
+      "forks": 7911,
       "starsInPeriod": 4586
     },
     {
+      "rank": 8,
+      "fullName": "tailscale/tailscale",
+      "url": "https://github.com/tailscale/tailscale",
+      "description": "The easiest, most secure way to use WireGuard and 2FA.",
+      "programmingLanguage": "Go",
+      "stars": 40785,
+      "forks": 3668,
+      "starsInPeriod": 1945
+    },
+    {
       "rank": 9,
+      "fullName": "Tencent/LoopForge",
+      "url": "https://github.com/Tencent/LoopForge",
+      "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+      "programmingLanguage": "Go",
+      "stars": 6681,
+      "forks": 951,
+      "starsInPeriod": 6715
+    },
+    {
+      "rank": 10,
       "fullName": "google-gemini/gemini-api-cli",
       "url": "https://github.com/google-gemini/gemini-api-cli",
       "description": "An (experimental) CLI for the Gemini API",
       "programmingLanguage": "Go",
-      "stars": 5138,
-      "forks": 364,
+      "stars": 5149,
+      "forks": 363,
       "starsInPeriod": 4667
     },
     {
-      "rank": 10,
+      "rank": 11,
       "fullName": "getarcaneapp/arcane",
       "url": "https://github.com/getarcaneapp/arcane",
       "description": "Modern Docker Management, Designed for Everyone",
       "programmingLanguage": "Go",
-      "stars": 11006,
+      "stars": 11021,
       "forks": 531,
       "starsInPeriod": 2740
     },
     {
-      "rank": 11,
+      "rank": 12,
       "fullName": "agent-substrate/substrate",
       "url": "https://github.com/agent-substrate/substrate",
       "description": "Agent Substrate: the core system",
       "programmingLanguage": "Go",
-      "stars": 8997,
-      "forks": 1022,
+      "stars": 9012,
+      "forks": 1027,
       "starsInPeriod": 2497
-    },
-    {
-      "rank": 12,
-      "fullName": "runkids/skillshare",
-      "url": "https://github.com/runkids/skillshare",
-      "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
-      "programmingLanguage": "Go",
-      "stars": 3699,
-      "forks": 304,
-      "starsInPeriod": 650
     },
     {
       "rank": 13,
@@ -134,59 +134,59 @@
       "url": "https://github.com/docker/compose",
       "description": "Define and run multi-container applications with Docker",
       "programmingLanguage": "Go",
-      "stars": 39198,
-      "forks": 6012,
+      "stars": 39203,
+      "forks": 6010,
       "starsInPeriod": 1722
     },
     {
       "rank": 14,
-      "fullName": "tailscale/tailcat",
-      "url": "https://github.com/tailscale/tailcat",
-      "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
+      "fullName": "runkids/skillshare",
+      "url": "https://github.com/runkids/skillshare",
+      "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
       "programmingLanguage": "Go",
-      "stars": 12456,
-      "forks": 602,
-      "starsInPeriod": 3519
+      "stars": 3706,
+      "forks": 305,
+      "starsInPeriod": 650
     },
     {
       "rank": 15,
-      "fullName": "opensandbox-group/OpenSandbox",
-      "url": "https://github.com/opensandbox-group/OpenSandbox",
-      "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
-      "programmingLanguage": "Go",
-      "stars": 18394,
-      "forks": 1821,
-      "starsInPeriod": 1202
-    },
-    {
-      "rank": 16,
-      "fullName": "netdata/netdata",
-      "url": "https://github.com/netdata/netdata",
-      "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-      "programmingLanguage": "Go",
-      "stars": 81886,
-      "forks": 6769,
-      "starsInPeriod": 618
-    },
-    {
-      "rank": 17,
       "fullName": "RuoJi6/ARTEX",
       "url": "https://github.com/RuoJi6/ARTEX",
       "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
       "programmingLanguage": "Go",
-      "stars": 3815,
-      "forks": 2231,
+      "stars": 3844,
+      "forks": 2247,
       "starsInPeriod": 2047
     },
     {
-      "rank": 18,
-      "fullName": "juanfont/headscale",
-      "url": "https://github.com/juanfont/headscale",
-      "description": "An open source, self-hosted implementation of the Tailscale control server",
+      "rank": 16,
+      "fullName": "opensandbox-group/OpenSandbox",
+      "url": "https://github.com/opensandbox-group/OpenSandbox",
+      "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
       "programmingLanguage": "Go",
-      "stars": 46810,
-      "forks": 2700,
-      "starsInPeriod": 1268
+      "stars": 18404,
+      "forks": 1826,
+      "starsInPeriod": 1202
+    },
+    {
+      "rank": 17,
+      "fullName": "tailscale/tailcat",
+      "url": "https://github.com/tailscale/tailcat",
+      "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
+      "programmingLanguage": "Go",
+      "stars": 12465,
+      "forks": 602,
+      "starsInPeriod": 3519
+    },
+    {
+      "rank": 18,
+      "fullName": "netdata/netdata",
+      "url": "https://github.com/netdata/netdata",
+      "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
+      "programmingLanguage": "Go",
+      "stars": 81893,
+      "forks": 6769,
+      "starsInPeriod": 618
     },
     {
       "rank": 19,
@@ -194,49 +194,29 @@
       "url": "https://github.com/goharbor/harbor",
       "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
       "programmingLanguage": "Go",
-      "stars": 30170,
-      "forks": 5500,
+      "stars": 30173,
+      "forks": 5493,
       "starsInPeriod": 516
     },
     {
       "rank": 20,
-      "fullName": "ollama/ollama",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "programmingLanguage": "Go",
-      "stars": 190013,
-      "forks": 19581,
-      "starsInPeriod": 4190
-    },
-    {
-      "rank": 21,
       "fullName": "avelino/awesome-go",
       "url": "https://github.com/avelino/awesome-go",
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "programmingLanguage": "Go",
-      "stars": 199255,
-      "forks": 13894,
+      "stars": 199405,
+      "forks": 13881,
       "starsInPeriod": 6199
     },
     {
-      "rank": 22,
+      "rank": 21,
       "fullName": "tinygo-org/tinygo",
       "url": "https://github.com/tinygo-org/tinygo",
       "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
       "programmingLanguage": "Go",
-      "stars": 18230,
-      "forks": 1152,
+      "stars": 18231,
+      "forks": 1156,
       "starsInPeriod": 341
-    },
-    {
-      "rank": 23,
-      "fullName": "moby/moby",
-      "url": "https://github.com/moby/moby",
-      "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
-      "programmingLanguage": "Go",
-      "stars": 72377,
-      "forks": 19302,
-      "starsInPeriod": 233
     }
   ]
 }
