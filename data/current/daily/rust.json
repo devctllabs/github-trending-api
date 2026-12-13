@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "observedAt": "2026-12-12T09:31:44Z",
+  "observedAt": "2026-12-13T04:23:20Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,89 +14,59 @@
       "url": "https://github.com/zed-industries/gpui",
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "programmingLanguage": "Rust",
-      "stars": 5615,
-      "forks": 295,
-      "starsInPeriod": 1080
+      "stars": 6088,
+      "forks": 593,
+      "starsInPeriod": 649
     },
     {
       "rank": 2,
+      "fullName": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "programmingLanguage": "Rust",
+      "stars": 12133,
+      "forks": 2380,
+      "starsInPeriod": 62
+    },
+    {
+      "rank": 3,
+      "fullName": "harry0703/MangoDisk",
+      "url": "https://github.com/harry0703/MangoDisk",
+      "description": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.",
+      "programmingLanguage": "Rust",
+      "stars": 6998,
+      "forks": 496,
+      "starsInPeriod": 45
+    },
+    {
+      "rank": 4,
+      "fullName": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "programmingLanguage": "Rust",
+      "stars": 16309,
+      "forks": 544,
+      "starsInPeriod": 1458
+    },
+    {
+      "rank": 5,
       "fullName": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 17867,
-      "forks": 1539,
-      "starsInPeriod": 1422
+      "stars": 18485,
+      "forks": 1576,
+      "starsInPeriod": 837
     },
     {
-      "rank": 3,
-      "fullName": "ruvnet/RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "programmingLanguage": "Rust",
-      "stars": 107090,
-      "forks": 13944,
-      "starsInPeriod": 211
-    },
-    {
-      "rank": 4,
+      "rank": 6,
       "fullName": "jub0t/Concat",
       "url": "https://github.com/jub0t/Concat",
       "description": "The open-source CapCut alternative (with MCP).",
       "programmingLanguage": "Rust",
-      "stars": 26581,
-      "forks": 3302,
-      "starsInPeriod": 379
-    },
-    {
-      "rank": 5,
-      "fullName": "GeorgeXie2333/usque-app",
-      "url": "https://github.com/GeorgeXie2333/usque-app",
-      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
-      "programmingLanguage": "Rust",
-      "stars": 1028,
-      "forks": 170,
-      "starsInPeriod": 72
-    },
-    {
-      "rank": 6,
-      "fullName": "ai-dynamo/dynamo",
-      "url": "https://github.com/ai-dynamo/dynamo",
-      "description": "A Datacenter Scale Distributed Inference Serving Framework",
-      "programmingLanguage": "Rust",
-      "stars": 8672,
-      "forks": 1992,
-      "starsInPeriod": 9
-    },
-    {
-      "rank": 7,
-      "fullName": "longbridge/gpui-kit",
-      "url": "https://github.com/longbridge/gpui-kit",
-      "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
-      "programmingLanguage": "Rust",
-      "stars": 22335,
-      "forks": 1423,
-      "starsInPeriod": 74
-    },
-    {
-      "rank": 8,
-      "fullName": "juspay/hyperswitch",
-      "url": "https://github.com/juspay/hyperswitch",
-      "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
-      "programmingLanguage": "Rust",
-      "stars": 46596,
-      "forks": 7183,
-      "starsInPeriod": 106
-    },
-    {
-      "rank": 9,
-      "fullName": "ShayanAbbas1/dbdelve",
-      "url": "https://github.com/ShayanAbbas1/dbdelve",
-      "description": "Fast and lightweight DB Client made in Rust and GPUI.",
-      "programmingLanguage": "Rust",
-      "stars": 2463,
-      "forks": 135,
-      "starsInPeriod": 49
+      "stars": 26946,
+      "forks": 3336,
+      "starsInPeriod": 284
     }
   ]
 }

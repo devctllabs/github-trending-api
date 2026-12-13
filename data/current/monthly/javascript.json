@@ -4,49 +4,49 @@
   "period": "monthly",
   "language": "javascript",
   "sourceUrl": "https://github.com/trending/javascript?since=monthly",
-  "observedAt": "2026-12-12T09:32:05Z",
+  "observedAt": "2026-12-13T04:23:45Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "lemomo-ai/lemo-opuscar",
-      "url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "programmingLanguage": "JavaScript",
-      "stars": 28647,
-      "forks": 3809,
-      "starsInPeriod": 13685
-    },
-    {
-      "rank": 2,
       "fullName": "coreyhaines31/marketingskills",
       "url": "https://github.com/coreyhaines31/marketingskills",
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "programmingLanguage": "JavaScript",
-      "stars": 65868,
-      "forks": 9808,
-      "starsInPeriod": 6251
+      "stars": 65997,
+      "forks": 9833,
+      "starsInPeriod": 6196
     },
     {
-      "rank": 3,
+      "rank": 2,
       "fullName": "mrdoob/three.js",
       "url": "https://github.com/mrdoob/three.js",
       "description": "JavaScript 3D Library.",
       "programmingLanguage": "JavaScript",
-      "stars": 120930,
-      "forks": 37241,
+      "stars": 121001,
+      "forks": 37260,
       "starsInPeriod": 2903
     },
     {
-      "rank": 4,
+      "rank": 3,
       "fullName": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "programmingLanguage": "JavaScript",
-      "stars": 321511,
-      "forks": 47051,
-      "starsInPeriod": 21280
+      "stars": 321919,
+      "forks": 47114,
+      "starsInPeriod": 21102
+    },
+    {
+      "rank": 4,
+      "fullName": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "programmingLanguage": "JavaScript",
+      "stars": 8666,
+      "forks": 1137,
+      "starsInPeriod": 797
     },
     {
       "rank": 5,
@@ -54,9 +54,9 @@
       "url": "https://github.com/vercel-labs/agent-skills",
       "description": "Vercel's official collection of agent skills",
       "programmingLanguage": "JavaScript",
-      "stars": 35828,
-      "forks": 3139,
-      "starsInPeriod": 2023
+      "stars": 35866,
+      "forks": 3142,
+      "starsInPeriod": 1998
     },
     {
       "rank": 6,
@@ -64,9 +64,9 @@
       "url": "https://github.com/zarazhangrui/frontend-slides",
       "description": "Create beautiful slides on the web using a coding agent's frontend skills",
       "programmingLanguage": "JavaScript",
-      "stars": 34344,
-      "forks": 2598,
-      "starsInPeriod": 2201
+      "stars": 34378,
+      "forks": 2600,
+      "starsInPeriod": 2206
     },
     {
       "rank": 7,
@@ -74,79 +74,69 @@
       "url": "https://github.com/jackwener/OpenCLI",
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "programmingLanguage": "JavaScript",
-      "stars": 33209,
-      "forks": 3331,
-      "starsInPeriod": 2231
+      "stars": 33252,
+      "forks": 3305,
+      "starsInPeriod": 2303
     },
     {
       "rank": 8,
-      "fullName": "louislam/uptime-kuma",
-      "url": "https://github.com/louislam/uptime-kuma",
-      "description": "A fancy self-hosted monitoring tool",
+      "fullName": "citrolabs/ego-lite",
+      "url": "https://github.com/citrolabs/ego-lite",
+      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "programmingLanguage": "JavaScript",
-      "stars": 95450,
-      "forks": 8940,
-      "starsInPeriod": 2128
+      "stars": 27605,
+      "forks": 1549,
+      "starsInPeriod": 5060
     },
     {
       "rank": 9,
+      "fullName": "yuaotian/antigravity-proxy",
+      "url": "https://github.com/yuaotian/antigravity-proxy",
+      "description": "🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。",
+      "programmingLanguage": "JavaScript",
+      "stars": 6894,
+      "forks": 421,
+      "starsInPeriod": 2170
+    },
+    {
+      "rank": 10,
       "fullName": "DeanChensj/jiangshan-map",
       "url": "https://github.com/DeanChensj/jiangshan-map",
       "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
       "programmingLanguage": "JavaScript",
-      "stars": 10433,
+      "stars": 10464,
       "forks": 1257,
-      "starsInPeriod": 5064
+      "starsInPeriod": 5011
     },
     {
-      "rank": 10,
+      "rank": 11,
+      "fullName": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+      "programmingLanguage": "JavaScript",
+      "stars": 42079,
+      "forks": 5562,
+      "starsInPeriod": 1138
+    },
+    {
+      "rank": 12,
       "fullName": "Leonxlnx/taste-skill",
       "url": "https://github.com/Leonxlnx/taste-skill",
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "programmingLanguage": "JavaScript",
-      "stars": 128491,
-      "forks": 8709,
-      "starsInPeriod": 15342
+      "stars": 128746,
+      "forks": 8730,
+      "starsInPeriod": 15060
     },
     {
-      "rank": 11,
+      "rank": 13,
       "fullName": "greensock/GSAP",
       "url": "https://github.com/greensock/GSAP",
       "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
       "programmingLanguage": "JavaScript",
-      "stars": 32155,
-      "forks": 2560,
-      "starsInPeriod": 1740
-    },
-    {
-      "rank": 12,
-      "fullName": "Anil-matcha/Open-Generative-AI",
-      "url": "https://github.com/Anil-matcha/Open-Generative-AI",
-      "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
-      "programmingLanguage": "JavaScript",
-      "stars": 38641,
-      "forks": 7417,
-      "starsInPeriod": 4649
-    },
-    {
-      "rank": 13,
-      "fullName": "serhii-londar/open-source-mac-os-apps",
-      "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
-      "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
-      "programmingLanguage": "JavaScript",
-      "stars": 52262,
-      "forks": 3709,
-      "starsInPeriod": 1016
-    },
-    {
-      "rank": 14,
-      "fullName": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "programmingLanguage": "JavaScript",
-      "stars": 8641,
-      "forks": 1135,
-      "starsInPeriod": 795
+      "stars": 32181,
+      "forks": 2572,
+      "starsInPeriod": 1719
     }
   ]
 }
