@@ -4,29 +4,29 @@
   "period": "monthly",
   "language": "javascript",
   "sourceUrl": "https://github.com/trending/javascript?since=monthly",
-  "observedAt": "2026-12-13T21:31:04Z",
+  "observedAt": "2026-12-14T14:00:34Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "lemomo-ai/lemo-opuscar",
-      "url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "programmingLanguage": "JavaScript",
-      "stars": 29339,
-      "forks": 3897,
-      "starsInPeriod": 13775
-    },
-    {
-      "rank": 2,
       "fullName": "coreyhaines31/marketingskills",
       "url": "https://github.com/coreyhaines31/marketingskills",
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "programmingLanguage": "JavaScript",
-      "stars": 66119,
-      "forks": 9859,
-      "starsInPeriod": 6196
+      "stars": 66251,
+      "forks": 9878,
+      "starsInPeriod": 6180
+    },
+    {
+      "rank": 2,
+      "fullName": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "programmingLanguage": "JavaScript",
+      "stars": 8762,
+      "forks": 1158,
+      "starsInPeriod": 858
     },
     {
       "rank": 3,
@@ -34,49 +34,49 @@
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "programmingLanguage": "JavaScript",
-      "stars": 322379,
-      "forks": 47171,
-      "starsInPeriod": 21102
+      "stars": 322723,
+      "forks": 47220,
+      "starsInPeriod": 21242
     },
     {
       "rank": 4,
-      "fullName": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "programmingLanguage": "JavaScript",
-      "stars": 8727,
-      "forks": 1148,
-      "starsInPeriod": 797
-    },
-    {
-      "rank": 5,
       "fullName": "mrdoob/three.js",
       "url": "https://github.com/mrdoob/three.js",
       "description": "JavaScript 3D Library.",
       "programmingLanguage": "JavaScript",
-      "stars": 121068,
-      "forks": 37276,
-      "starsInPeriod": 2903
+      "stars": 121151,
+      "forks": 37287,
+      "starsInPeriod": 2932
     },
     {
-      "rank": 6,
-      "fullName": "vercel-labs/agent-skills",
-      "url": "https://github.com/vercel-labs/agent-skills",
-      "description": "Vercel's official collection of agent skills",
-      "programmingLanguage": "JavaScript",
-      "stars": 35897,
-      "forks": 3143,
-      "starsInPeriod": 1998
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "fullName": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "programmingLanguage": "JavaScript",
-      "stars": 211799,
-      "forks": 12734,
-      "starsInPeriod": 21912
+      "stars": 212902,
+      "forks": 12865,
+      "starsInPeriod": 22382
+    },
+    {
+      "rank": 6,
+      "fullName": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "programmingLanguage": "JavaScript",
+      "stars": 39957,
+      "forks": 2828,
+      "starsInPeriod": 5974
+    },
+    {
+      "rank": 7,
+      "fullName": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "description": "Vercel's official collection of agent skills",
+      "programmingLanguage": "JavaScript",
+      "stars": 35923,
+      "forks": 3152,
+      "starsInPeriod": 1984
     },
     {
       "rank": 8,
@@ -84,9 +84,9 @@
       "url": "https://github.com/zarazhangrui/frontend-slides",
       "description": "Create beautiful slides on the web using a coding agent's frontend skills",
       "programmingLanguage": "JavaScript",
-      "stars": 34425,
-      "forks": 2604,
-      "starsInPeriod": 2206
+      "stars": 34475,
+      "forks": 2610,
+      "starsInPeriod": 2232
     },
     {
       "rank": 9,
@@ -94,9 +94,9 @@
       "url": "https://github.com/citrolabs/ego-lite",
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "programmingLanguage": "JavaScript",
-      "stars": 27694,
-      "forks": 1554,
-      "starsInPeriod": 5060
+      "stars": 27857,
+      "forks": 1564,
+      "starsInPeriod": 5057
     },
     {
       "rank": 10,
@@ -104,39 +104,39 @@
       "url": "https://github.com/jackwener/OpenCLI",
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "programmingLanguage": "JavaScript",
-      "stars": 33311,
-      "forks": 3269,
-      "starsInPeriod": 2303
+      "stars": 33430,
+      "forks": 3274,
+      "starsInPeriod": 2373
     },
     {
       "rank": 11,
-      "fullName": "DeanChensj/jiangshan-map",
-      "url": "https://github.com/DeanChensj/jiangshan-map",
-      "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
-      "programmingLanguage": "JavaScript",
-      "stars": 10532,
-      "forks": 1262,
-      "starsInPeriod": 5011
-    },
-    {
-      "rank": 12,
       "fullName": "github/awesome-copilot",
       "url": "https://github.com/github/awesome-copilot",
       "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
       "programmingLanguage": "JavaScript",
-      "stars": 42094,
-      "forks": 5565,
-      "starsInPeriod": 1138
+      "stars": 42116,
+      "forks": 5573,
+      "starsInPeriod": 1117
     },
     {
-      "rank": 13,
+      "rank": 12,
       "fullName": "serhii-londar/open-source-mac-os-apps",
       "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
       "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
       "programmingLanguage": "JavaScript",
-      "stars": 52312,
-      "forks": 3734,
-      "starsInPeriod": 1034
+      "stars": 52325,
+      "forks": 3742,
+      "starsInPeriod": 1042
+    },
+    {
+      "rank": 13,
+      "fullName": "DeanChensj/jiangshan-map",
+      "url": "https://github.com/DeanChensj/jiangshan-map",
+      "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
+      "programmingLanguage": "JavaScript",
+      "stars": 10615,
+      "forks": 1274,
+      "starsInPeriod": 5016
     }
   ]
 }

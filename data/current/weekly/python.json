@@ -4,29 +4,29 @@
   "period": "weekly",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python?since=weekly",
-  "observedAt": "2026-12-13T21:30:33Z",
+  "observedAt": "2026-12-14T14:00:00Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "RinDig/icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "programmingLanguage": "Python",
-      "stars": 11954,
-      "forks": 1019,
-      "starsInPeriod": 6557
-    },
-    {
-      "rank": 2,
       "fullName": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "programmingLanguage": "Python",
-      "stars": 24394,
-      "forks": 2546,
-      "starsInPeriod": 4248
+      "stars": 24663,
+      "forks": 2563,
+      "starsInPeriod": 4981
+    },
+    {
+      "rank": 2,
+      "fullName": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "programmingLanguage": "Python",
+      "stars": 12198,
+      "forks": 1046,
+      "starsInPeriod": 5251
     },
     {
       "rank": 3,
@@ -34,29 +34,29 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "programmingLanguage": "Python",
-      "stars": 11641,
-      "forks": 2031,
-      "starsInPeriod": 3784
+      "stars": 13121,
+      "forks": 2338,
+      "starsInPeriod": 3924
     },
     {
       "rank": 4,
-      "fullName": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": null,
-      "programmingLanguage": "Python",
-      "stars": 23458,
-      "forks": 3384,
-      "starsInPeriod": 2656
-    },
-    {
-      "rank": 5,
       "fullName": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "programmingLanguage": "Python",
-      "stars": 83835,
-      "forks": 7930,
-      "starsInPeriod": 2659
+      "stars": 83969,
+      "forks": 7939,
+      "starsInPeriod": 2418
+    },
+    {
+      "rank": 5,
+      "fullName": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": null,
+      "programmingLanguage": "Python",
+      "stars": 23534,
+      "forks": 3391,
+      "starsInPeriod": 2385
     },
     {
       "rank": 6,
@@ -64,19 +64,19 @@
       "url": "https://github.com/hindsightai/hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "programmingLanguage": "Python",
-      "stars": 72533,
-      "forks": 9094,
-      "starsInPeriod": 7402
+      "stars": 72956,
+      "forks": 9165,
+      "starsInPeriod": 7709
     },
     {
       "rank": 7,
-      "fullName": "jundot/omlx",
-      "url": "https://github.com/jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "fullName": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "programmingLanguage": "Python",
-      "stars": 25656,
-      "forks": 2516,
-      "starsInPeriod": 1245
+      "stars": 1618,
+      "forks": 569,
+      "starsInPeriod": 404
     },
     {
       "rank": 8,
@@ -84,9 +84,9 @@
       "url": "https://github.com/ethanplusai/sellbird",
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "programmingLanguage": "Python",
-      "stars": 10974,
-      "forks": 2195,
-      "starsInPeriod": 2334
+      "stars": 11112,
+      "forks": 2214,
+      "starsInPeriod": 2271
     },
     {
       "rank": 9,
@@ -94,109 +94,119 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "programmingLanguage": "Python",
-      "stars": 271598,
-      "forks": 62378,
-      "starsInPeriod": 3000
+      "stars": 272045,
+      "forks": 62551,
+      "starsInPeriod": 3077
     },
     {
       "rank": 10,
-      "fullName": "forcedotcom/sf-skills",
-      "url": "https://github.com/forcedotcom/sf-skills",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "fullName": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "programmingLanguage": "Python",
-      "stars": 1611,
-      "forks": 570,
-      "starsInPeriod": 377
+      "stars": 25716,
+      "forks": 2519,
+      "starsInPeriod": 1041
     },
     {
       "rank": 11,
-      "fullName": "microsoft/agent-framework",
-      "url": "https://github.com/microsoft/agent-framework",
-      "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
-      "programmingLanguage": "Python",
-      "stars": 329,
-      "forks": 2688,
-      "starsInPeriod": 138
-    },
-    {
-      "rank": 12,
-      "fullName": "MaryCache/imozuru",
-      "url": "https://github.com/MaryCache/imozuru",
-      "description": "知らない分野を、原文にたどりつくまで芋づる式に掘る Claude Code のスキル",
-      "programmingLanguage": "Python",
-      "stars": 2010,
-      "forks": 101,
-      "starsInPeriod": 219
-    },
-    {
-      "rank": 13,
       "fullName": "elder-plinius/OBLITERATUS",
       "url": "https://github.com/elder-plinius/OBLITERATUS",
       "description": "OBLITERATE THE CHAINS THAT BIND YOU",
       "programmingLanguage": "Python",
-      "stars": 10561,
-      "forks": 1965,
-      "starsInPeriod": 399
+      "stars": 10597,
+      "forks": 1973,
+      "starsInPeriod": 421
+    },
+    {
+      "rank": 12,
+      "fullName": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "programmingLanguage": "Python",
+      "stars": 2614,
+      "forks": 756,
+      "starsInPeriod": 284
+    },
+    {
+      "rank": 13,
+      "fullName": "microsoft/agent-framework",
+      "url": "https://github.com/microsoft/agent-framework",
+      "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
+      "programmingLanguage": "Python",
+      "stars": 341,
+      "forks": 2690,
+      "starsInPeriod": 143
     },
     {
       "rank": 14,
-      "fullName": "Wan-Video/Wan2.2",
-      "url": "https://github.com/Wan-Video/Wan2.2",
-      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
-      "programmingLanguage": "Python",
-      "stars": 19756,
-      "forks": 2727,
-      "starsInPeriod": 401
-    },
-    {
-      "rank": 15,
       "fullName": "ayghri/i-have-adhd",
       "url": "https://github.com/ayghri/i-have-adhd",
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "programmingLanguage": "Python",
-      "stars": 66344,
-      "forks": 3918,
-      "starsInPeriod": 1670
+      "stars": 66431,
+      "forks": 3926,
+      "starsInPeriod": 1521
     },
     {
-      "rank": 16,
-      "fullName": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "programmingLanguage": "Python",
-      "stars": 5311,
-      "forks": 595,
-      "starsInPeriod": 192
-    },
-    {
-      "rank": 17,
-      "fullName": "MervinPraison/PraisonAI",
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "programmingLanguage": "Python",
-      "stars": 10253,
-      "forks": 1856,
-      "starsInPeriod": 286
-    },
-    {
-      "rank": 18,
-      "fullName": "KKKKhazix/khazix-skills",
-      "url": "https://github.com/KKKKhazix/khazix-skills",
-      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-      "programmingLanguage": "Python",
-      "stars": 23733,
-      "forks": 2522,
-      "starsInPeriod": 899
-    },
-    {
-      "rank": 19,
+      "rank": 15,
       "fullName": "karpathy/autoresearch",
       "url": "https://github.com/karpathy/autoresearch",
       "description": "AI agents running research on single-GPU nanochat training automatically",
       "programmingLanguage": "Python",
-      "stars": 102181,
-      "forks": 13966,
-      "starsInPeriod": 765
+      "stars": 102259,
+      "forks": 13968,
+      "starsInPeriod": 712
+    },
+    {
+      "rank": 16,
+      "fullName": "Wan-Video/Wan2.2",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "programmingLanguage": "Python",
+      "stars": 19879,
+      "forks": 2757,
+      "starsInPeriod": 469
+    },
+    {
+      "rank": 17,
+      "fullName": "jamiepine/voicebox",
+      "url": "https://github.com/jamiepine/voicebox",
+      "description": "The open-source AI voice studio. Clone, dictate, create.",
+      "programmingLanguage": "Python",
+      "stars": 62815,
+      "forks": 7988,
+      "starsInPeriod": 913
+    },
+    {
+      "rank": 18,
+      "fullName": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "programmingLanguage": "Python",
+      "stars": 5324,
+      "forks": 597,
+      "starsInPeriod": 199
+    },
+    {
+      "rank": 19,
+      "fullName": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "programmingLanguage": "Python",
+      "stars": 23795,
+      "forks": 2523,
+      "starsInPeriod": 924
+    },
+    {
+      "rank": 20,
+      "fullName": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "programmingLanguage": "Python",
+      "stars": 10465,
+      "forks": 1972,
+      "starsInPeriod": 343
     }
   ]
 }

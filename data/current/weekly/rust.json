@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust?since=weekly",
-  "observedAt": "2026-12-13T21:30:42Z",
+  "observedAt": "2026-12-14T14:00:09Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 18956,
-      "forks": 1593,
-      "starsInPeriod": 8325
+      "stars": 19384,
+      "forks": 1635,
+      "starsInPeriod": 8800
     },
     {
       "rank": 2,
@@ -24,19 +24,19 @@
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "programmingLanguage": "Rust",
-      "stars": 135139,
-      "forks": 22203,
-      "starsInPeriod": 1607
+      "stars": 135301,
+      "forks": 22238,
+      "starsInPeriod": 1680
     },
     {
       "rank": 3,
-      "fullName": "juspay/hyperswitch",
-      "url": "https://github.com/juspay/hyperswitch",
-      "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
+      "fullName": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "programmingLanguage": "Rust",
-      "stars": 46805,
-      "forks": 7355,
-      "starsInPeriod": 776
+      "stars": 40574,
+      "forks": 2855,
+      "starsInPeriod": 868
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
       "url": "https://github.com/grapedjuice/ytm-rs",
       "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "programmingLanguage": "Rust",
-      "stars": 4461,
-      "forks": 399,
-      "starsInPeriod": 1406
+      "stars": 4518,
+      "forks": 404,
+      "starsInPeriod": 1139
     },
     {
       "rank": 5,
@@ -54,9 +54,9 @@
       "url": "https://github.com/zed-industries/gpui",
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "programmingLanguage": "Rust",
-      "stars": 6379,
-      "forks": 555,
-      "starsInPeriod": 2859
+      "stars": 6595,
+      "forks": 564,
+      "starsInPeriod": 3369
     },
     {
       "rank": 6,
@@ -64,9 +64,9 @@
       "url": "https://github.com/GeorgeXie2333/usque-app",
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "programmingLanguage": "Rust",
-      "stars": 1430,
-      "forks": 230,
-      "starsInPeriod": 542
+      "stars": 1524,
+      "forks": 240,
+      "starsInPeriod": 815
     },
     {
       "rank": 7,
@@ -74,69 +74,39 @@
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "programmingLanguage": "Rust",
-      "stars": 17920,
-      "forks": 593,
-      "starsInPeriod": 10857
+      "stars": 19334,
+      "forks": 641,
+      "starsInPeriod": 11030
     },
     {
       "rank": 8,
-      "fullName": "dmtrKovalenko/fframes",
-      "url": "https://github.com/dmtrKovalenko/fframes",
-      "description": "programmatic video rendering framework that is actually fast",
-      "programmingLanguage": "Rust",
-      "stars": 7019,
-      "forks": 249,
-      "starsInPeriod": 1390
-    },
-    {
-      "rank": 9,
       "fullName": "flectar/mail",
       "url": "https://github.com/flectar/mail",
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "programmingLanguage": "Rust",
-      "stars": 4313,
-      "forks": 320,
-      "starsInPeriod": 2033
+      "stars": 4543,
+      "forks": 331,
+      "starsInPeriod": 1986
+    },
+    {
+      "rank": 9,
+      "fullName": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
+      "programmingLanguage": "Rust",
+      "stars": 7096,
+      "forks": 260,
+      "starsInPeriod": 1014
     },
     {
       "rank": 10,
-      "fullName": "trycua/cua",
-      "url": "https://github.com/trycua/cua",
-      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "fullName": "slint-ui/slint",
+      "url": "https://github.com/slint-ui/slint",
+      "description": "Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.",
       "programmingLanguage": "Rust",
-      "stars": 35643,
-      "forks": 2669,
-      "starsInPeriod": 1280
-    },
-    {
-      "rank": 11,
-      "fullName": "steelbrain/reims-vgpu",
-      "url": "https://github.com/steelbrain/reims-vgpu",
-      "description": "reims-vgpu is an experimental virtual GPU for macOS guests",
-      "programmingLanguage": "Rust",
-      "stars": 1193,
-      "forks": 170,
-      "starsInPeriod": 211
-    },
-    {
-      "rank": 12,
-      "fullName": "laravel/rust-framework",
-      "url": "https://github.com/laravel/rust-framework",
-      "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
-      "programmingLanguage": "Rust",
-      "stars": 1329,
-      "forks": 297,
-      "starsInPeriod": 296
-    },
-    {
-      "rank": 13,
-      "fullName": "xai-org/x-algorithm",
-      "url": "https://github.com/xai-org/x-algorithm",
-      "description": "Algorithm powering the For You feed on X",
-      "programmingLanguage": "Rust",
-      "stars": 34761,
-      "forks": 5573,
-      "starsInPeriod": 190
+      "stars": 24988,
+      "forks": 1104,
+      "starsInPeriod": 161
     }
   ]
 }
