@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "observedAt": "2026-12-14T14:00:06Z",
+  "observedAt": "2026-12-15T13:54:45Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,79 +14,89 @@
       "url": "https://github.com/horizon-rust/horizon",
       "description": "Minecraft 26.3 rewritten in Rust.",
       "programmingLanguage": "Rust",
-      "stars": 12350,
-      "forks": 2435,
-      "starsInPeriod": 131
+      "stars": 13556,
+      "forks": 2534,
+      "starsInPeriod": 1215
     },
     {
       "rank": 2,
+      "fullName": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "programmingLanguage": "Rust",
+      "stars": 1513,
+      "forks": 183,
+      "starsInPeriod": 616
+    },
+    {
+      "rank": 3,
       "fullName": "AlexsJones/llmfit",
       "url": "https://github.com/AlexsJones/llmfit",
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "programmingLanguage": "Rust",
-      "stars": 40574,
-      "forks": 2855,
-      "starsInPeriod": 553
-    },
-    {
-      "rank": 3,
-      "fullName": "openai/codex",
-      "url": "https://github.com/openai/codex",
-      "description": "Lightweight coding agent that runs in your terminal",
-      "programmingLanguage": "Rust",
-      "stars": 138430,
-      "forks": 21915,
-      "starsInPeriod": 255
+      "stars": 41054,
+      "forks": 2953,
+      "starsInPeriod": 529
     },
     {
       "rank": 4,
-      "fullName": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "fullName": "malisper/pgrust",
+      "url": "https://github.com/malisper/pgrust",
+      "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
       "programmingLanguage": "Rust",
-      "stars": 19334,
-      "forks": 641,
-      "starsInPeriod": 2047
+      "stars": 6674,
+      "forks": 276,
+      "starsInPeriod": 49
     },
     {
       "rank": 5,
-      "fullName": "GeorgeXie2333/usque-app",
-      "url": "https://github.com/GeorgeXie2333/usque-app",
-      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+      "fullName": "longbridge/gpui-kit",
+      "url": "https://github.com/longbridge/gpui-kit",
+      "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
       "programmingLanguage": "Rust",
-      "stars": 1524,
-      "forks": 240,
-      "starsInPeriod": 152
+      "stars": 22909,
+      "forks": 1444,
+      "starsInPeriod": 490
     },
     {
       "rank": 6,
-      "fullName": "cube-js/cube",
-      "url": "https://github.com/cube-js/cube",
-      "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
+      "fullName": "cjpais/Handy",
+      "url": "https://github.com/cjpais/Handy",
+      "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
       "programmingLanguage": "Rust",
-      "stars": 21399,
-      "forks": 2222,
-      "starsInPeriod": 13
+      "stars": 42672,
+      "forks": 4076,
+      "starsInPeriod": 162
     },
     {
       "rank": 7,
-      "fullName": "zed-industries/gpui",
-      "url": "https://github.com/zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "fullName": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "description": "Coding agent that runs in your terminal",
       "programmingLanguage": "Rust",
-      "stars": 6595,
-      "forks": 564,
-      "starsInPeriod": 310
+      "stars": 138602,
+      "forks": 21945,
+      "starsInPeriod": 263
     },
     {
       "rank": 8,
-      "fullName": "nautechsystems/nautilus_trader",
-      "url": "https://github.com/nautechsystems/nautilus_trader",
-      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
+      "fullName": "rust-lang/rust",
+      "url": "https://github.com/rust-lang/rust",
+      "description": "Empowering everyone to build reliable and efficient software.",
       "programmingLanguage": "Rust",
-      "stars": 32314,
-      "forks": 4474,
-      "starsInPeriod": 44
+      "stars": 121491,
+      "forks": 16533,
+      "starsInPeriod": 67
+    },
+    {
+      "rank": 9,
+      "fullName": "NextAgentX/qoder-trae-workbuddy-switch",
+      "url": "https://github.com/NextAgentX/qoder-trae-workbuddy-switch",
+      "description": "WorkBuddy / Trae / Qoder国内和国际版账号切换桌面 App（Tauri），支持积分到期监控/签到/转Api。 WorkBuddy / Trae / Qoder domestic and international version account switching desktop app (Tauri), supports points expiration monitoring / check-in / transfer to API.",
+      "programmingLanguage": "Rust",
+      "stars": 621,
+      "forks": 128,
+      "starsInPeriod": 25
     }
   ]
 }

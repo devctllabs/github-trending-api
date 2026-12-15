@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust?since=weekly",
-  "observedAt": "2026-12-14T14:00:09Z",
+  "observedAt": "2026-12-15T13:54:48Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,19 +14,19 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 19384,
-      "forks": 1635,
-      "starsInPeriod": 8800
+      "stars": 20160,
+      "forks": 1667,
+      "starsInPeriod": 8440
     },
     {
       "rank": 2,
-      "fullName": "rustdesk/rustdesk",
-      "url": "https://github.com/rustdesk/rustdesk",
-      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "fullName": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "programmingLanguage": "Rust",
-      "stars": 135301,
-      "forks": 22238,
-      "starsInPeriod": 1680
+      "stars": 4687,
+      "forks": 322,
+      "starsInPeriod": 1889
     },
     {
       "rank": 3,
@@ -34,79 +34,99 @@
       "url": "https://github.com/AlexsJones/llmfit",
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "programmingLanguage": "Rust",
-      "stars": 40574,
-      "forks": 2855,
-      "starsInPeriod": 868
+      "stars": 41054,
+      "forks": 2953,
+      "starsInPeriod": 1000
     },
     {
       "rank": 4,
+      "fullName": "juspay/hyperswitch",
+      "url": "https://github.com/juspay/hyperswitch",
+      "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
+      "programmingLanguage": "Rust",
+      "stars": 46894,
+      "forks": 7427,
+      "starsInPeriod": 957
+    },
+    {
+      "rank": 5,
       "fullName": "grapedjuice/ytm-rs",
       "url": "https://github.com/grapedjuice/ytm-rs",
       "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "programmingLanguage": "Rust",
-      "stars": 4518,
-      "forks": 404,
-      "starsInPeriod": 1139
+      "stars": 4598,
+      "forks": 415,
+      "starsInPeriod": 1034
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "fullName": "longbridge/gpui-kit",
+      "url": "https://github.com/longbridge/gpui-kit",
+      "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
+      "programmingLanguage": "Rust",
+      "stars": 22909,
+      "forks": 1444,
+      "starsInPeriod": 806
+    },
+    {
+      "rank": 7,
+      "fullName": "longbridge/nsh",
+      "url": "https://github.com/longbridge/nsh",
+      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "programmingLanguage": "Rust",
+      "stars": 4638,
+      "forks": 396,
+      "starsInPeriod": 546
+    },
+    {
+      "rank": 8,
       "fullName": "zed-industries/gpui",
       "url": "https://github.com/zed-industries/gpui",
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "programmingLanguage": "Rust",
-      "stars": 6595,
-      "forks": 564,
-      "starsInPeriod": 3369
+      "stars": 6914,
+      "forks": 318,
+      "starsInPeriod": 3679
     },
     {
-      "rank": 6,
+      "rank": 9,
       "fullName": "GeorgeXie2333/usque-app",
       "url": "https://github.com/GeorgeXie2333/usque-app",
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "programmingLanguage": "Rust",
-      "stars": 1524,
-      "forks": 240,
-      "starsInPeriod": 815
+      "stars": 1663,
+      "forks": 266,
+      "starsInPeriod": 919
     },
     {
-      "rank": 7,
+      "rank": 10,
       "fullName": "Ray-lea/Argus",
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "programmingLanguage": "Rust",
-      "stars": 19334,
-      "forks": 641,
-      "starsInPeriod": 11030
+      "stars": 20755,
+      "forks": 702,
+      "starsInPeriod": 11576
     },
     {
-      "rank": 8,
-      "fullName": "flectar/mail",
-      "url": "https://github.com/flectar/mail",
-      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "rank": 11,
+      "fullName": "steelbrain/reims-vgpu",
+      "url": "https://github.com/steelbrain/reims-vgpu",
+      "description": "reims-vgpu is an experimental virtual GPU for macOS guests",
       "programmingLanguage": "Rust",
-      "stars": 4543,
-      "forks": 331,
-      "starsInPeriod": 1986
+      "stars": 1242,
+      "forks": 175,
+      "starsInPeriod": 228
     },
     {
-      "rank": 9,
-      "fullName": "dmtrKovalenko/fframes",
-      "url": "https://github.com/dmtrKovalenko/fframes",
-      "description": "programmatic video rendering framework that is actually fast",
+      "rank": 12,
+      "fullName": "crmne/spotifast",
+      "url": "https://github.com/crmne/spotifast",
+      "description": "Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.",
       "programmingLanguage": "Rust",
-      "stars": 7096,
-      "forks": 260,
-      "starsInPeriod": 1014
-    },
-    {
-      "rank": 10,
-      "fullName": "slint-ui/slint",
-      "url": "https://github.com/slint-ui/slint",
-      "description": "Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.",
-      "programmingLanguage": "Rust",
-      "stars": 24988,
-      "forks": 1104,
-      "starsInPeriod": 161
+      "stars": 11966,
+      "forks": 762,
+      "starsInPeriod": 472
     }
   ]
 }
