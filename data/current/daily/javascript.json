@@ -4,119 +4,79 @@
   "period": "daily",
   "language": "javascript",
   "sourceUrl": "https://github.com/trending/javascript",
-  "observedAt": "2026-12-16T08:32:30Z",
+  "observedAt": "2026-12-16T21:02:18Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "programmingLanguage": "JavaScript",
-      "stars": 41454,
-      "forks": 2743,
-      "starsInPeriod": 968
-    },
-    {
-      "rank": 2,
       "fullName": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "programmingLanguage": "JavaScript",
-      "stars": 9398,
-      "forks": 1208,
-      "starsInPeriod": 106
+      "stars": 9960,
+      "forks": 1255,
+      "starsInPeriod": 621
+    },
+    {
+      "rank": 2,
+      "fullName": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "programmingLanguage": "JavaScript",
+      "stars": 41721,
+      "forks": 2770,
+      "starsInPeriod": 794
     },
     {
       "rank": 3,
-      "fullName": "HaD0Yun/CozyClay",
-      "url": "https://github.com/HaD0Yun/CozyClay",
-      "description": "Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model.",
+      "fullName": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "Production-grade engineering skills for AI coding agents.",
       "programmingLanguage": "JavaScript",
-      "stars": 1893,
-      "forks": 225,
-      "starsInPeriod": 57
+      "stars": 125282,
+      "forks": 13066,
+      "starsInPeriod": 348
     },
     {
       "rank": 4,
-      "fullName": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "fullName": "maboloshi/github-chinese",
+      "url": "https://github.com/maboloshi/github-chinese",
+      "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "programmingLanguage": "JavaScript",
-      "stars": 214219,
-      "forks": 12722,
-      "starsInPeriod": 769
+      "stars": 41067,
+      "forks": 2246,
+      "starsInPeriod": 136
     },
     {
       "rank": 5,
-      "fullName": "DeanChensj/jiangshan-map",
-      "url": "https://github.com/DeanChensj/jiangshan-map",
-      "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
+      "fullName": "jonobr1/two.js",
+      "url": "https://github.com/jonobr1/two.js",
+      "description": "A renderer agnostic two-dimensional drawing api for the web",
       "programmingLanguage": "JavaScript",
-      "stars": 10766,
-      "forks": 1291,
-      "starsInPeriod": 99
+      "stars": 9003,
+      "forks": 508,
+      "starsInPeriod": 54
     },
     {
       "rank": 6,
-      "fullName": "airbnb/lottie-web",
-      "url": "https://github.com/airbnb/lottie-web",
-      "description": "Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/",
+      "fullName": "mattdesl/gifenc",
+      "url": "https://github.com/mattdesl/gifenc",
+      "description": "fast GIF encoding",
       "programmingLanguage": "JavaScript",
-      "stars": 33046,
-      "forks": 3042,
-      "starsInPeriod": 46
+      "stars": 579,
+      "forks": 53,
+      "starsInPeriod": 47
     },
     {
       "rank": 7,
-      "fullName": "juliangarnier/anime",
-      "url": "https://github.com/juliangarnier/anime",
-      "description": "JavaScript animation engine",
+      "fullName": "DefiLlama/DefiLlama-Adapters",
+      "url": "https://github.com/DefiLlama/DefiLlama-Adapters",
+      "description": null,
       "programmingLanguage": "JavaScript",
-      "stars": 75929,
-      "forks": 5183,
-      "starsInPeriod": 69
-    },
-    {
-      "rank": 8,
-      "fullName": "T-Auto/dsh-ops",
-      "url": "https://github.com/T-Auto/dsh-ops",
-      "description": "A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时",
-      "programmingLanguage": "JavaScript",
-      "stars": 6371,
-      "forks": 250,
-      "starsInPeriod": 41
-    },
-    {
-      "rank": 9,
-      "fullName": "amElnagdy/delegate-skills",
-      "url": "https://github.com/amElnagdy/delegate-skills",
-      "description": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.",
-      "programmingLanguage": "JavaScript",
-      "stars": 2809,
-      "forks": 272,
-      "starsInPeriod": 26
-    },
-    {
-      "rank": 10,
-      "fullName": "openwrt/luci",
-      "url": "https://github.com/openwrt/luci",
-      "description": "LuCI - OpenWrt Configuration Interface",
-      "programmingLanguage": "JavaScript",
-      "stars": 8072,
-      "forks": 3093,
-      "starsInPeriod": 3
-    },
-    {
-      "rank": 11,
-      "fullName": "S4YN3X/F_ckCensor",
-      "url": "https://github.com/S4YN3X/F_ckCensor",
-      "description": "Обход цензуры Яндекс Музыки: оригинальные версии треков и удалённые альбомы",
-      "programmingLanguage": "JavaScript",
-      "stars": 556,
-      "forks": 13,
-      "starsInPeriod": 42
+      "stars": 1285,
+      "forks": 8140,
+      "starsInPeriod": 0
     }
   ]
 }

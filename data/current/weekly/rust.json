@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust?since=weekly",
-  "observedAt": "2026-12-16T08:32:09Z",
+  "observedAt": "2026-12-16T21:02:01Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 20770,
-      "forks": 1719,
+      "stars": 21104,
+      "forks": 1748,
       "starsInPeriod": 7804
     },
     {
@@ -24,8 +24,8 @@
       "url": "https://github.com/flectar/mail",
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "programmingLanguage": "Rust",
-      "stars": 4899,
-      "forks": 334,
+      "stars": 4957,
+      "forks": 338,
       "starsInPeriod": 1251
     },
     {
@@ -34,59 +34,59 @@
       "url": "https://github.com/AlexsJones/llmfit",
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "programmingLanguage": "Rust",
-      "stars": 41196,
-      "forks": 2962,
+      "stars": 41327,
+      "forks": 2975,
       "starsInPeriod": 1461
     },
     {
       "rank": 4,
-      "fullName": "juspay/hyperswitch",
-      "url": "https://github.com/juspay/hyperswitch",
-      "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
-      "programmingLanguage": "Rust",
-      "stars": 46910,
-      "forks": 7434,
-      "starsInPeriod": 774
-    },
-    {
-      "rank": 5,
-      "fullName": "grapedjuice/ytm-rs",
-      "url": "https://github.com/grapedjuice/ytm-rs",
-      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
-      "programmingLanguage": "Rust",
-      "stars": 4668,
-      "forks": 423,
-      "starsInPeriod": 904
-    },
-    {
-      "rank": 6,
       "fullName": "longbridge/gpui-kit",
       "url": "https://github.com/longbridge/gpui-kit",
       "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
       "programmingLanguage": "Rust",
-      "stars": 23023,
-      "forks": 1444,
+      "stars": 23074,
+      "forks": 1447,
       "starsInPeriod": 845
     },
     {
-      "rank": 7,
-      "fullName": "longbridge/nsh",
-      "url": "https://github.com/longbridge/nsh",
-      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "rank": 5,
+      "fullName": "steelbrain/reims-vgpu",
+      "url": "https://github.com/steelbrain/reims-vgpu",
+      "description": "reims-vgpu is an experimental virtual GPU for macOS guests",
       "programmingLanguage": "Rust",
-      "stars": 4715,
-      "forks": 402,
-      "starsInPeriod": 480
+      "stars": 1266,
+      "forks": 180,
+      "starsInPeriod": 227
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "fullName": "rustdesk/rustdesk",
+      "url": "https://github.com/rustdesk/rustdesk",
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "programmingLanguage": "Rust",
+      "stars": 135805,
+      "forks": 22389,
+      "starsInPeriod": 1647
+    },
+    {
+      "rank": 7,
       "fullName": "zed-industries/gpui",
       "url": "https://github.com/zed-industries/gpui",
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "programmingLanguage": "Rust",
-      "stars": 7122,
-      "forks": 333,
+      "stars": 7246,
+      "forks": 348,
       "starsInPeriod": 3963
+    },
+    {
+      "rank": 8,
+      "fullName": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "programmingLanguage": "Rust",
+      "stars": 22866,
+      "forks": 778,
+      "starsInPeriod": 11684
     },
     {
       "rank": 9,
@@ -94,39 +94,29 @@
       "url": "https://github.com/GeorgeXie2333/usque-app",
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "programmingLanguage": "Rust",
-      "stars": 1744,
-      "forks": 277,
+      "stars": 1786,
+      "forks": 286,
       "starsInPeriod": 1011
     },
     {
       "rank": 10,
-      "fullName": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "fullName": "longbridge/nsh",
+      "url": "https://github.com/longbridge/nsh",
+      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "programmingLanguage": "Rust",
-      "stars": 22050,
-      "forks": 747,
-      "starsInPeriod": 11684
+      "stars": 4792,
+      "forks": 408,
+      "starsInPeriod": 480
     },
     {
       "rank": 11,
-      "fullName": "steelbrain/reims-vgpu",
-      "url": "https://github.com/steelbrain/reims-vgpu",
-      "description": "reims-vgpu is an experimental virtual GPU for macOS guests",
+      "fullName": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "programmingLanguage": "Rust",
-      "stars": 1255,
-      "forks": 177,
-      "starsInPeriod": 227
-    },
-    {
-      "rank": 12,
-      "fullName": "crmne/spotifast",
-      "url": "https://github.com/crmne/spotifast",
-      "description": "Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.",
-      "programmingLanguage": "Rust",
-      "stars": 12042,
-      "forks": 772,
-      "starsInPeriod": 473
+      "stars": 107570,
+      "forks": 14013,
+      "starsInPeriod": 991
     }
   ]
 }

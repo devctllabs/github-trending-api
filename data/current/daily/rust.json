@@ -4,99 +4,129 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "observedAt": "2026-12-16T08:32:03Z",
+  "observedAt": "2026-12-16T21:01:58Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "horizon-rust/horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "programmingLanguage": "Rust",
-      "stars": 14328,
-      "forks": 2571,
-      "starsInPeriod": 1216
-    },
-    {
-      "rank": 2,
       "fullName": "danieldaeschle/rusty-teams",
       "url": "https://github.com/danieldaeschle/rusty-teams",
       "description": "A fast, native Microsoft Teams chat client.",
       "programmingLanguage": "Rust",
-      "stars": 2116,
-      "forks": 234,
-      "starsInPeriod": 621
+      "stars": 2514,
+      "forks": 287,
+      "starsInPeriod": 830
+    },
+    {
+      "rank": 2,
+      "fullName": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "programmingLanguage": "Rust",
+      "stars": 14746,
+      "forks": 2601,
+      "starsInPeriod": 1040
     },
     {
       "rank": 3,
+      "fullName": "ardia-browser/ardia",
+      "url": "https://github.com/ardia-browser/ardia",
+      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+      "programmingLanguage": "Rust",
+      "stars": 4446,
+      "forks": 585,
+      "starsInPeriod": 166
+    },
+    {
+      "rank": 4,
+      "fullName": "t8y2/dbx",
+      "url": "https://github.com/t8y2/dbx",
+      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+      "programmingLanguage": "Rust",
+      "stars": 33563,
+      "forks": 3026,
+      "starsInPeriod": 191
+    },
+    {
+      "rank": 5,
+      "fullName": "CapSoftware/Cap",
+      "url": "https://github.com/CapSoftware/Cap",
+      "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
+      "programmingLanguage": "Rust",
+      "stars": 26674,
+      "forks": 2624,
+      "starsInPeriod": 65
+    },
+    {
+      "rank": 6,
       "fullName": "AlexsJones/llmfit",
       "url": "https://github.com/AlexsJones/llmfit",
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "programmingLanguage": "Rust",
-      "stars": 41196,
-      "forks": 2962,
-      "starsInPeriod": 486
-    },
-    {
-      "rank": 4,
-      "fullName": "malisper/pgrust",
-      "url": "https://github.com/malisper/pgrust",
-      "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
-      "programmingLanguage": "Rust",
-      "stars": 6704,
-      "forks": 276,
-      "starsInPeriod": 35
-    },
-    {
-      "rank": 5,
-      "fullName": "longbridge/gpui-kit",
-      "url": "https://github.com/longbridge/gpui-kit",
-      "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
-      "programmingLanguage": "Rust",
-      "stars": 23023,
-      "forks": 1444,
-      "starsInPeriod": 467
-    },
-    {
-      "rank": 6,
-      "fullName": "cjpais/Handy",
-      "url": "https://github.com/cjpais/Handy",
-      "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
-      "programmingLanguage": "Rust",
-      "stars": 42788,
-      "forks": 4090,
-      "starsInPeriod": 159
+      "stars": 41327,
+      "forks": 2975,
+      "starsInPeriod": 204
     },
     {
       "rank": 7,
-      "fullName": "openai/codex",
-      "url": "https://github.com/openai/codex",
-      "description": "Coding agent that runs in your terminal",
+      "fullName": "serde-rs/serde",
+      "url": "https://github.com/serde-rs/serde",
+      "description": "Serialization framework for Rust",
       "programmingLanguage": "Rust",
-      "stars": 138735,
-      "forks": 21960,
-      "starsInPeriod": 193
+      "stars": 11160,
+      "forks": 1158,
+      "starsInPeriod": 22
     },
     {
       "rank": 8,
-      "fullName": "rust-lang/rust",
-      "url": "https://github.com/rust-lang/rust",
-      "description": "Empowering everyone to build reliable and efficient software.",
+      "fullName": "rustdesk/rustdesk",
+      "url": "https://github.com/rustdesk/rustdesk",
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "programmingLanguage": "Rust",
-      "stars": 121558,
-      "forks": 16549,
-      "starsInPeriod": 68
+      "stars": 135805,
+      "forks": 22389,
+      "starsInPeriod": 234
     },
     {
       "rank": 9,
+      "fullName": "max-sixty/worktrunk",
+      "url": "https://github.com/max-sixty/worktrunk",
+      "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
+      "programmingLanguage": "Rust",
+      "stars": 13052,
+      "forks": 535,
+      "starsInPeriod": 14
+    },
+    {
+      "rank": 10,
+      "fullName": "surrealdb/surrealdb",
+      "url": "https://github.com/surrealdb/surrealdb",
+      "description": "A scalable, distributed, collaborative, document-graph database, for the realtime web",
+      "programmingLanguage": "Rust",
+      "stars": 33434,
+      "forks": 1421,
+      "starsInPeriod": 3
+    },
+    {
+      "rank": 11,
+      "fullName": "zed-industries/zed",
+      "url": "https://github.com/zed-industries/zed",
+      "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+      "programmingLanguage": "Rust",
+      "stars": 97040,
+      "forks": 12157,
+      "starsInPeriod": 103
+    },
+    {
+      "rank": 12,
       "fullName": "NextAgentX/qoder-trae-workbuddy-switch",
       "url": "https://github.com/NextAgentX/qoder-trae-workbuddy-switch",
       "description": "WorkBuddy / Trae / Qoder国内和国际版账号切换桌面 App（Tauri），支持积分到期监控/签到/转Api。 WorkBuddy / Trae / Qoder domestic and international version account switching desktop app (Tauri), supports points expiration monitoring / check-in / transfer to API.",
       "programmingLanguage": "Rust",
-      "stars": 635,
-      "forks": 134,
-      "starsInPeriod": 31
+      "stars": 644,
+      "forks": 136,
+      "starsInPeriod": 21
     }
   ]
 }

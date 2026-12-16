@@ -4,7 +4,7 @@
   "period": "monthly",
   "language": "typescript",
   "sourceUrl": "https://github.com/trending/typescript?since=monthly",
-  "observedAt": "2026-12-16T08:33:00Z",
+  "observedAt": "2026-12-16T21:02:35Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "programmingLanguage": "TypeScript",
-      "stars": 18234,
-      "forks": 1822,
+      "stars": 18267,
+      "forks": 1825,
       "starsInPeriod": 9279
     },
     {
@@ -24,8 +24,8 @@
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "programmingLanguage": "TypeScript",
-      "stars": 102229,
-      "forks": 17188,
+      "stars": 102848,
+      "forks": 17272,
       "starsInPeriod": 41116
     },
     {
@@ -34,8 +34,8 @@
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "programmingLanguage": "TypeScript",
-      "stars": 25444,
-      "forks": 2951,
+      "stars": 25629,
+      "forks": 2971,
       "starsInPeriod": 8931
     },
     {
@@ -44,39 +44,39 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "programmingLanguage": "TypeScript",
-      "stars": 187279,
-      "forks": 12062,
+      "stars": 188594,
+      "forks": 12173,
       "starsInPeriod": 60391
     },
     {
       "rank": 5,
-      "fullName": "arjun988/blender-skills",
-      "url": "https://github.com/arjun988/blender-skills",
-      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
-      "programmingLanguage": "TypeScript",
-      "stars": 8226,
-      "forks": 688,
-      "starsInPeriod": 4544
-    },
-    {
-      "rank": 6,
       "fullName": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "programmingLanguage": "TypeScript",
-      "stars": 220873,
-      "forks": 11635,
+      "stars": 221073,
+      "forks": 11644,
       "starsInPeriod": 19557
     },
     {
-      "rank": 7,
-      "fullName": "backnotprop/plannotator",
-      "url": "https://github.com/backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "rank": 6,
+      "fullName": "arjun988/blender-skills",
+      "url": "https://github.com/arjun988/blender-skills",
+      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "programmingLanguage": "TypeScript",
-      "stars": 17445,
-      "forks": 1413,
-      "starsInPeriod": 5754
+      "stars": 8308,
+      "forks": 696,
+      "starsInPeriod": 4544
+    },
+    {
+      "rank": 7,
+      "fullName": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "programmingLanguage": "TypeScript",
+      "stars": 108390,
+      "forks": 10206,
+      "starsInPeriod": 22354
     },
     {
       "rank": 8,
@@ -84,19 +84,19 @@
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "programmingLanguage": "TypeScript",
-      "stars": 24029,
-      "forks": 1659,
+      "stars": 24183,
+      "forks": 1665,
       "starsInPeriod": 8799
     },
     {
       "rank": 9,
-      "fullName": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "fullName": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "programmingLanguage": "TypeScript",
-      "stars": 107491,
-      "forks": 10136,
-      "starsInPeriod": 22354
+      "stars": 17470,
+      "forks": 1415,
+      "starsInPeriod": 5754
     },
     {
       "rank": 10,
@@ -104,89 +104,89 @@
       "url": "https://github.com/microsoft/playwright",
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
       "programmingLanguage": "TypeScript",
-      "stars": 102619,
-      "forks": 7198,
+      "stars": 102682,
+      "forks": 7205,
       "starsInPeriod": 2549
     },
     {
       "rank": 11,
-      "fullName": "Infisical/infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "programmingLanguage": "TypeScript",
-      "stars": 34189,
-      "forks": 2808,
-      "starsInPeriod": 3741
-    },
-    {
-      "rank": 12,
       "fullName": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "programmingLanguage": "TypeScript",
-      "stars": 47549,
-      "forks": 7296,
+      "stars": 47604,
+      "forks": 7305,
       "starsInPeriod": 4001
     },
     {
-      "rank": 13,
+      "rank": 12,
       "fullName": "vercel-labs/skills",
       "url": "https://github.com/vercel-labs/skills",
       "description": "The open agent skills tool - npx skills",
       "programmingLanguage": "TypeScript",
-      "stars": 43863,
-      "forks": 3939,
+      "stars": 43931,
+      "forks": 3950,
       "starsInPeriod": 4445
     },
     {
-      "rank": 14,
-      "fullName": "tashfeenahmed/freellmapi",
-      "url": "https://github.com/tashfeenahmed/freellmapi",
-      "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
-      "programmingLanguage": "TypeScript",
-      "stars": 65970,
-      "forks": 9912,
-      "starsInPeriod": 13412
-    },
-    {
-      "rank": 15,
-      "fullName": "n8n-io/n8n",
-      "url": "https://github.com/n8n-io/n8n",
-      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "programmingLanguage": "TypeScript",
-      "stars": 214293,
-      "forks": 61877,
-      "starsInPeriod": 5006
-    },
-    {
-      "rank": 16,
-      "fullName": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "programmingLanguage": "TypeScript",
-      "stars": 95099,
-      "forks": 14782,
-      "starsInPeriod": 4533
-    },
-    {
-      "rank": 17,
+      "rank": 13,
       "fullName": "getpaseo/paseo",
       "url": "https://github.com/getpaseo/paseo",
       "description": "Orchestrate multiple coding agents from desktop and mobile",
       "programmingLanguage": "TypeScript",
-      "stars": 28193,
-      "forks": 3508,
+      "stars": 28242,
+      "forks": 3514,
       "starsInPeriod": 4235
     },
     {
-      "rank": 18,
+      "rank": 14,
+      "fullName": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "programmingLanguage": "TypeScript",
+      "stars": 95194,
+      "forks": 14791,
+      "starsInPeriod": 4533
+    },
+    {
+      "rank": 15,
+      "fullName": "tashfeenahmed/freellmapi",
+      "url": "https://github.com/tashfeenahmed/freellmapi",
+      "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+      "programmingLanguage": "TypeScript",
+      "stars": 66173,
+      "forks": 9961,
+      "starsInPeriod": 13412
+    },
+    {
+      "rank": 16,
+      "fullName": "upstash/context7",
+      "url": "https://github.com/upstash/context7",
+      "description": "Context7 Platform -- Up-to-date docs for AI agents",
+      "programmingLanguage": "TypeScript",
+      "stars": 66507,
+      "forks": 3383,
+      "starsInPeriod": 1759
+    },
+    {
+      "rank": 17,
       "fullName": "yc-software/qm",
       "url": "https://github.com/yc-software/qm",
       "description": "Multiplayer agent harness for teams",
       "programmingLanguage": "TypeScript",
-      "stars": 16645,
+      "stars": 16651,
       "forks": 2063,
       "starsInPeriod": 973
+    },
+    {
+      "rank": 18,
+      "fullName": "a2ui-project/a2ui",
+      "url": "https://github.com/a2ui-project/a2ui",
+      "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
+      "programmingLanguage": "TypeScript",
+      "stars": 19831,
+      "forks": 1583,
+      "starsInPeriod": 2400
     }
   ]
 }
