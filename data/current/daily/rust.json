@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "observedAt": "2026-12-17T05:49:49Z",
+  "observedAt": "2026-12-17T12:59:39Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,119 +14,99 @@
       "url": "https://github.com/danieldaeschle/rusty-teams",
       "description": "A fast, native Microsoft Teams chat client.",
       "programmingLanguage": "Rust",
-      "stars": 2721,
-      "forks": 294,
-      "starsInPeriod": 825
+      "stars": 2904,
+      "forks": 310,
+      "starsInPeriod": 669
     },
     {
       "rank": 2,
-      "fullName": "horizon-rust/horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
+      "fullName": "degenview/degenview",
+      "url": "https://github.com/degenview/degenview",
+      "description": "Open-source TradingView alternative with Pine script support",
       "programmingLanguage": "Rust",
-      "stars": 14941,
-      "forks": 2518,
-      "starsInPeriod": 1040
+      "stars": 450,
+      "forks": 122,
+      "starsInPeriod": 26
     },
     {
       "rank": 3,
-      "fullName": "ardia-browser/ardia",
-      "url": "https://github.com/ardia-browser/ardia",
-      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
-      "programmingLanguage": "Rust",
-      "stars": 4498,
-      "forks": 591,
-      "starsInPeriod": 166
-    },
-    {
-      "rank": 4,
       "fullName": "t8y2/dbx",
       "url": "https://github.com/t8y2/dbx",
       "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "programmingLanguage": "Rust",
-      "stars": 33645,
+      "stars": 33747,
       "forks": 3040,
-      "starsInPeriod": 191
+      "starsInPeriod": 226
+    },
+    {
+      "rank": 4,
+      "fullName": "storytold/pdfcraft",
+      "url": "https://github.com/storytold/pdfcraft",
+      "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+      "programmingLanguage": "Rust",
+      "stars": 23736,
+      "forks": 8109,
+      "starsInPeriod": 199
     },
     {
       "rank": 5,
-      "fullName": "CapSoftware/Cap",
-      "url": "https://github.com/CapSoftware/Cap",
-      "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
+      "fullName": "ardia-browser/ardia",
+      "url": "https://github.com/ardia-browser/ardia",
+      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "programmingLanguage": "Rust",
-      "stars": 26698,
-      "forks": 2629,
-      "starsInPeriod": 65
+      "stars": 4536,
+      "forks": 595,
+      "starsInPeriod": 146
     },
     {
       "rank": 6,
-      "fullName": "AlexsJones/llmfit",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "fullName": "Automattic/harper",
+      "url": "https://github.com/Automattic/harper",
+      "description": "Offline, privacy-first grammar checker. Fast, open-source, Rust-powered",
       "programmingLanguage": "Rust",
-      "stars": 41381,
-      "forks": 2723,
-      "starsInPeriod": 222
+      "stars": 18451,
+      "forks": 933,
+      "starsInPeriod": 36
     },
     {
       "rank": 7,
-      "fullName": "serde-rs/serde",
-      "url": "https://github.com/serde-rs/serde",
-      "description": "Serialization framework for Rust",
+      "fullName": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
       "programmingLanguage": "Rust",
-      "stars": 11163,
-      "forks": 1159,
-      "starsInPeriod": 21
+      "stars": 15074,
+      "forks": 2520,
+      "starsInPeriod": 644
     },
     {
       "rank": 8,
-      "fullName": "rustdesk/rustdesk",
-      "url": "https://github.com/rustdesk/rustdesk",
-      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "fullName": "FortoGraphy/prism-download-manager",
+      "url": "https://github.com/FortoGraphy/prism-download-manager",
+      "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "programmingLanguage": "Rust",
-      "stars": 135869,
-      "forks": 22406,
-      "starsInPeriod": 237
+      "stars": 5266,
+      "forks": 301,
+      "starsInPeriod": 319
     },
     {
       "rank": 9,
-      "fullName": "max-sixty/worktrunk",
-      "url": "https://github.com/max-sixty/worktrunk",
-      "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
+      "fullName": "rolldown/rolldown",
+      "url": "https://github.com/rolldown/rolldown",
+      "description": "Fast Rust bundler for JavaScript/TypeScript with Rollup-compatible API.",
       "programmingLanguage": "Rust",
-      "stars": 13060,
-      "forks": 535,
-      "starsInPeriod": 14
+      "stars": 14180,
+      "forks": 1003,
+      "starsInPeriod": 10
     },
     {
       "rank": 10,
-      "fullName": "surrealdb/surrealdb",
-      "url": "https://github.com/surrealdb/surrealdb",
-      "description": "A scalable, distributed, collaborative, document-graph database, for the realtime web",
+      "fullName": "rust-unofficial/awesome-rust",
+      "url": "https://github.com/rust-unofficial/awesome-rust",
+      "description": "A curated list of Rust code and resources.",
       "programmingLanguage": "Rust",
-      "stars": 33436,
-      "forks": 1421,
-      "starsInPeriod": 3
-    },
-    {
-      "rank": 11,
-      "fullName": "zed-industries/zed",
-      "url": "https://github.com/zed-industries/zed",
-      "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
-      "programmingLanguage": "Rust",
-      "stars": 97067,
-      "forks": 12166,
-      "starsInPeriod": 103
-    },
-    {
-      "rank": 12,
-      "fullName": "NextAgentX/qoder-trae-workbuddy-switch",
-      "url": "https://github.com/NextAgentX/qoder-trae-workbuddy-switch",
-      "description": "WorkBuddy / Trae / Qoder国内和国际版账号切换桌面 App（Tauri），支持积分到期监控/签到/转Api。 WorkBuddy / Trae / Qoder domestic and international version account switching desktop app (Tauri), supports points expiration monitoring / check-in / transfer to API.",
-      "programmingLanguage": "Rust",
-      "stars": 653,
-      "forks": 137,
-      "starsInPeriod": 25
+      "stars": 61554,
+      "forks": 3963,
+      "starsInPeriod": 47
     }
   ]
 }

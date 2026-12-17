@@ -4,29 +4,29 @@
   "period": "monthly",
   "language": "javascript",
   "sourceUrl": "https://github.com/trending/javascript?since=monthly",
-  "observedAt": "2026-12-17T05:50:15Z",
+  "observedAt": "2026-12-17T13:00:06Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "programmingLanguage": "JavaScript",
-      "stars": 41853,
-      "forks": 2761,
-      "starsInPeriod": 7719
-    },
-    {
-      "rank": 2,
       "fullName": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "programmingLanguage": "JavaScript",
-      "stars": 10384,
-      "forks": 1274,
+      "stars": 10748,
+      "forks": 1308,
       "starsInPeriod": 1737
+    },
+    {
+      "rank": 2,
+      "fullName": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "programmingLanguage": "JavaScript",
+      "stars": 41981,
+      "forks": 2764,
+      "starsInPeriod": 7719
     },
     {
       "rank": 3,
@@ -34,29 +34,29 @@
       "url": "https://github.com/coreyhaines31/marketingskills",
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "programmingLanguage": "JavaScript",
-      "stars": 66782,
-      "forks": 9981,
+      "stars": 66834,
+      "forks": 9984,
       "starsInPeriod": 6163
     },
     {
       "rank": 4,
-      "fullName": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "programmingLanguage": "JavaScript",
-      "stars": 214880,
-      "forks": 12581,
-      "starsInPeriod": 23367
-    },
-    {
-      "rank": 5,
       "fullName": "mrdoob/three.js",
       "url": "https://github.com/mrdoob/three.js",
       "description": "JavaScript 3D Library.",
       "programmingLanguage": "JavaScript",
-      "stars": 121426,
-      "forks": 37327,
+      "stars": 121466,
+      "forks": 37332,
       "starsInPeriod": 2926
+    },
+    {
+      "rank": 5,
+      "fullName": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "programmingLanguage": "JavaScript",
+      "stars": 215108,
+      "forks": 12602,
+      "starsInPeriod": 23367
     },
     {
       "rank": 6,
@@ -64,69 +64,79 @@
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "programmingLanguage": "JavaScript",
-      "stars": 324024,
-      "forks": 47388,
+      "stars": 324154,
+      "forks": 47403,
       "starsInPeriod": 20769
     },
     {
       "rank": 7,
-      "fullName": "vercel-labs/agent-skills",
-      "url": "https://github.com/vercel-labs/agent-skills",
-      "description": "Vercel's official collection of agent skills",
-      "programmingLanguage": "JavaScript",
-      "stars": 36015,
-      "forks": 3164,
-      "starsInPeriod": 1928
-    },
-    {
-      "rank": 8,
-      "fullName": "zarazhangrui/frontend-slides",
-      "url": "https://github.com/zarazhangrui/frontend-slides",
-      "description": "Create beautiful slides on the web using a coding agent's frontend skills",
-      "programmingLanguage": "JavaScript",
-      "stars": 34637,
-      "forks": 2618,
-      "starsInPeriod": 2294
-    },
-    {
-      "rank": 9,
       "fullName": "citrolabs/ego-lite",
       "url": "https://github.com/citrolabs/ego-lite",
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "programmingLanguage": "JavaScript",
-      "stars": 28290,
-      "forks": 1592,
+      "stars": 28345,
+      "forks": 1594,
       "starsInPeriod": 5250
     },
     {
-      "rank": 10,
-      "fullName": "asgeirtj/system_prompts_leaks",
-      "url": "https://github.com/asgeirtj/system_prompts_leaks",
-      "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
-      "programmingLanguage": "JavaScript",
-      "stars": 74793,
-      "forks": 12201,
-      "starsInPeriod": 3424
-    },
-    {
-      "rank": 11,
-      "fullName": "jackwener/OpenCLI",
-      "url": "https://github.com/jackwener/OpenCLI",
-      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "programmingLanguage": "JavaScript",
-      "stars": 33555,
-      "forks": 3258,
-      "starsInPeriod": 2534
-    },
-    {
-      "rank": 12,
+      "rank": 8,
       "fullName": "tt-a1i/archify",
       "url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "programmingLanguage": "JavaScript",
-      "stars": 111562,
-      "forks": 7626,
+      "stars": 111717,
+      "forks": 7642,
       "starsInPeriod": 14676
+    },
+    {
+      "rank": 9,
+      "fullName": "asgeirtj/system_prompts_leaks",
+      "url": "https://github.com/asgeirtj/system_prompts_leaks",
+      "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
+      "programmingLanguage": "JavaScript",
+      "stars": 74805,
+      "forks": 12201,
+      "starsInPeriod": 3424
+    },
+    {
+      "rank": 10,
+      "fullName": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "programmingLanguage": "JavaScript",
+      "stars": 33569,
+      "forks": 3261,
+      "starsInPeriod": 2534
+    },
+    {
+      "rank": 11,
+      "fullName": "zarazhangrui/frontend-slides",
+      "url": "https://github.com/zarazhangrui/frontend-slides",
+      "description": "Create beautiful slides on the web using a coding agent's frontend skills",
+      "programmingLanguage": "JavaScript",
+      "stars": 34659,
+      "forks": 2617,
+      "starsInPeriod": 2294
+    },
+    {
+      "rank": 12,
+      "fullName": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "description": "Vercel's official collection of agent skills",
+      "programmingLanguage": "JavaScript",
+      "stars": 36033,
+      "forks": 3165,
+      "starsInPeriod": 1928
+    },
+    {
+      "rank": 13,
+      "fullName": "serhii-londar/open-source-mac-os-apps",
+      "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
+      "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
+      "programmingLanguage": "JavaScript",
+      "stars": 52384,
+      "forks": 3802,
+      "starsInPeriod": 1052
     }
   ]
 }

@@ -4,239 +4,209 @@
   "period": "daily",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go",
-  "observedAt": "2026-12-17T05:49:59Z",
+  "observedAt": "2026-12-17T12:59:48Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "aquasecurity/trivy",
-      "url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "programmingLanguage": "Go",
-      "stars": 40574,
-      "forks": 1071,
-      "starsInPeriod": 48
-    },
-    {
-      "rank": 2,
       "fullName": "gofiber/fiber",
       "url": "https://github.com/gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
       "programmingLanguage": "Go",
-      "stars": 40762,
-      "forks": 2240,
-      "starsInPeriod": 33
+      "stars": 40854,
+      "forks": 2245,
+      "starsInPeriod": 388
+    },
+    {
+      "rank": 2,
+      "fullName": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "programmingLanguage": "Go",
+      "stars": 40679,
+      "forks": 1076,
+      "starsInPeriod": 366
     },
     {
       "rank": 3,
-      "fullName": "grafana/grafana",
-      "url": "https://github.com/grafana/grafana",
-      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "fullName": "komari-monitor/komari",
+      "url": "https://github.com/komari-monitor/komari",
+      "description": "A simple server monitor tool.",
       "programmingLanguage": "Go",
-      "stars": 78573,
-      "forks": 15090,
-      "starsInPeriod": 19
+      "stars": 7710,
+      "forks": 860,
+      "starsInPeriod": 41
     },
     {
       "rank": 4,
-      "fullName": "cockroachdb/cockroach",
-      "url": "https://github.com/cockroachdb/cockroach",
-      "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
+      "fullName": "skyhook-io/radar",
+      "url": "https://github.com/skyhook-io/radar",
+      "description": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.",
       "programmingLanguage": "Go",
-      "stars": 32674,
-      "forks": 4191,
-      "starsInPeriod": 4
+      "stars": 4476,
+      "forks": 298,
+      "starsInPeriod": 17
     },
     {
       "rank": 5,
-      "fullName": "moby/moby",
-      "url": "https://github.com/moby/moby",
-      "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+      "fullName": "vxcontrol/pentagi",
+      "url": "https://github.com/vxcontrol/pentagi",
+      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
       "programmingLanguage": "Go",
-      "stars": 72391,
-      "forks": 19278,
-      "starsInPeriod": 8
+      "stars": 36398,
+      "forks": 6008,
+      "starsInPeriod": 91
     },
     {
       "rank": 6,
-      "fullName": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "fullName": "seaweedfs/seaweedfs",
+      "url": "https://github.com/seaweedfs/seaweedfs",
+      "description": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
       "programmingLanguage": "Go",
-      "stars": 44280,
-      "forks": 15890,
-      "starsInPeriod": 1276
+      "stars": 36632,
+      "forks": 3177,
+      "starsInPeriod": 25
     },
     {
       "rank": 7,
-      "fullName": "sirupsen/logrus",
-      "url": "https://github.com/sirupsen/logrus",
-      "description": "Structured, pluggable logging for Go.",
+      "fullName": "traefik/traefik",
+      "url": "https://github.com/traefik/traefik",
+      "description": "The Cloud Native Application Proxy",
       "programmingLanguage": "Go",
-      "stars": 25772,
-      "forks": 2388,
-      "starsInPeriod": 0
+      "stars": 65995,
+      "forks": 6378,
+      "starsInPeriod": 20
     },
     {
       "rank": 8,
-      "fullName": "NdoleStudio/httpsms",
-      "url": "https://github.com/NdoleStudio/httpsms",
-      "description": "Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.",
+      "fullName": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "programmingLanguage": "Go",
-      "stars": 7330,
-      "forks": 1299,
-      "starsInPeriod": 11
+      "stars": 49808,
+      "forks": 4690,
+      "starsInPeriod": 407
     },
     {
       "rank": 9,
-      "fullName": "docker/compose",
-      "url": "https://github.com/docker/compose",
-      "description": "Define and run multi-container applications with Docker",
+      "fullName": "temporalio/temporal",
+      "url": "https://github.com/temporalio/temporal",
+      "description": "Temporal service",
       "programmingLanguage": "Go",
-      "stars": 39284,
-      "forks": 6010,
-      "starsInPeriod": 37
+      "stars": 25128,
+      "forks": 2223,
+      "starsInPeriod": 24
     },
     {
       "rank": 10,
-      "fullName": "HelixDB/helix-foundry",
-      "url": "https://github.com/HelixDB/helix-foundry",
-      "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
+      "fullName": "go-acme/lego",
+      "url": "https://github.com/go-acme/lego",
+      "description": "Let's Encrypt/ACME client and library written in Go",
       "programmingLanguage": "Go",
-      "stars": 2702,
-      "forks": 364,
-      "starsInPeriod": 78
+      "stars": 10107,
+      "forks": 1205,
+      "starsInPeriod": 10
     },
     {
       "rank": 11,
-      "fullName": "misakano7545/workbuddy2api-panel",
-      "url": "https://github.com/misakano7545/workbuddy2api-panel",
-      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+      "fullName": "dsx-ai-factory/run-ai",
+      "url": "https://github.com/dsx-ai-factory/run-ai",
+      "description": "Run:ai is the AI workload orchestration platform for Kubernetes. This monorepo contains the control plane services, in-cluster Kubernetes operator/controllers, shared libraries and clients, the installer, and the local dev environment.",
       "programmingLanguage": "Go",
-      "stars": 1985,
-      "forks": 483,
-      "starsInPeriod": 40
+      "stars": 818,
+      "forks": 169,
+      "starsInPeriod": 3
     },
     {
       "rank": 12,
-      "fullName": "sundowndev/phoneinfoga",
-      "url": "https://github.com/sundowndev/phoneinfoga",
-      "description": "Information gathering framework for phone numbers",
+      "fullName": "golangci/golangci-lint",
+      "url": "https://github.com/golangci/golangci-lint",
+      "description": "Fast linters runner for Go",
       "programmingLanguage": "Go",
-      "stars": 18968,
-      "forks": 6569,
-      "starsInPeriod": 39
+      "stars": 19602,
+      "forks": 1654,
+      "starsInPeriod": 3
     },
     {
       "rank": 13,
-      "fullName": "yreidev/workbuddy2api-panel",
-      "url": "https://github.com/yreidev/workbuddy2api-panel",
-      "description": "把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker / 单文件部署。",
+      "fullName": "zeromicro/go-zero",
+      "url": "https://github.com/zeromicro/go-zero",
+      "description": "A cloud-native Go microservices framework with cli tool for productivity.",
       "programmingLanguage": "Go",
-      "stars": 323,
-      "forks": 75,
+      "stars": 33477,
+      "forks": 4338,
       "starsInPeriod": 5
     },
     {
       "rank": 14,
-      "fullName": "kyverno/kyverno",
-      "url": "https://github.com/kyverno/kyverno",
-      "description": "Unified Policy as Code",
+      "fullName": "argoproj/argo-workflows",
+      "url": "https://github.com/argoproj/argo-workflows",
+      "description": "Workflow Engine for Kubernetes",
       "programmingLanguage": "Go",
-      "stars": 8457,
-      "forks": 1832,
+      "stars": 17163,
+      "forks": 3776,
       "starsInPeriod": 4
     },
     {
       "rank": 15,
-      "fullName": "go-gorm/gorm",
-      "url": "https://github.com/go-gorm/gorm",
-      "description": "The fantastic ORM library for Golang, aims to be developer friendly",
+      "fullName": "kedacore/keda",
+      "url": "https://github.com/kedacore/keda",
+      "description": "KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event driven scale for any container running in Kubernetes",
       "programmingLanguage": "Go",
-      "stars": 40029,
-      "forks": 4259,
-      "starsInPeriod": 5
+      "stars": 10782,
+      "forks": 1640,
+      "starsInPeriod": 3
     },
     {
       "rank": 16,
+      "fullName": "gitleaks/gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "description": "Find secrets with Gitleaks 🔑",
+      "programmingLanguage": "Go",
+      "stars": 31896,
+      "forks": 2486,
+      "starsInPeriod": 49
+    },
+    {
+      "rank": 17,
+      "fullName": "Christ9038/Ydisks-Xianyu-Helper",
+      "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
+      "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
+      "programmingLanguage": "Go",
+      "stars": 2711,
+      "forks": 709,
+      "starsInPeriod": 18
+    },
+    {
+      "rank": 18,
+      "fullName": "sundowndev/phoneinfoga",
+      "url": "https://github.com/sundowndev/phoneinfoga",
+      "description": "Information gathering framework for phone numbers",
+      "programmingLanguage": "Go",
+      "stars": 18982,
+      "forks": 6576,
+      "starsInPeriod": 50
+    },
+    {
+      "rank": 19,
+      "fullName": "go-vikunja/vikunja",
+      "url": "https://github.com/go-vikunja/vikunja",
+      "description": "The task manager you actually own.",
+      "programmingLanguage": "Go",
+      "stars": 6377,
+      "forks": 930,
+      "starsInPeriod": 6
+    },
+    {
+      "rank": 20,
       "fullName": "open-telemetry/opentelemetry-collector-contrib",
       "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib",
       "description": "Contrib repository for the OpenTelemetry Collector",
       "programmingLanguage": "Go",
       "stars": 5107,
       "forks": 4242,
-      "starsInPeriod": null
-    },
-    {
-      "rank": 17,
-      "fullName": "gitleaks/gitleaks",
-      "url": "https://github.com/gitleaks/gitleaks",
-      "description": "Find secrets with Gitleaks 🔑",
-      "programmingLanguage": "Go",
-      "stars": 31876,
-      "forks": 2486,
-      "starsInPeriod": 31
-    },
-    {
-      "rank": 18,
-      "fullName": "argoproj/argo-rollouts",
-      "url": "https://github.com/argoproj/argo-rollouts",
-      "description": "Progressive Delivery for Kubernetes",
-      "programmingLanguage": "Go",
-      "stars": 3655,
-      "forks": 1292,
-      "starsInPeriod": null
-    },
-    {
-      "rank": 19,
-      "fullName": "rclone/rclone",
-      "url": "https://github.com/rclone/rclone",
-      "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "programmingLanguage": "Go",
-      "stars": 61741,
-      "forks": 5871,
-      "starsInPeriod": 29
-    },
-    {
-      "rank": 20,
-      "fullName": "yetone/magpie",
-      "url": "https://github.com/yetone/magpie",
-      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "programmingLanguage": "Go",
-      "stars": 49620,
-      "forks": 4673,
-      "starsInPeriod": 404
-    },
-    {
-      "rank": 21,
-      "fullName": "open-telemetry/opentelemetry-collector",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector",
-      "description": "OpenTelemetry Collector",
-      "programmingLanguage": "Go",
-      "stars": 7881,
-      "forks": 2421,
-      "starsInPeriod": 5
-    },
-    {
-      "rank": 22,
-      "fullName": "Wei-Shaw/sub2api",
-      "url": "https://github.com/Wei-Shaw/sub2api",
-      "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
-      "programmingLanguage": "Go",
-      "stars": 47621,
-      "forks": 10376,
-      "starsInPeriod": 104
-    },
-    {
-      "rank": 23,
-      "fullName": "grafana/gcx",
-      "url": "https://github.com/grafana/gcx",
-      "description": "A CLI for managing Grafana and Grafana Cloud resources. Optimized for agentic usage.",
-      "programmingLanguage": "Go",
-      "stars": 868,
-      "forks": 83,
-      "starsInPeriod": null
+      "starsInPeriod": 4
     }
   ]
 }
