@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go",
-  "observedAt": "2026-12-18T12:42:18Z",
+  "observedAt": "2026-12-18T21:58:01Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "programmingLanguage": "Go",
-      "stars": 40980,
-      "forks": 1085,
+      "stars": 41073,
+      "forks": 1089,
       "starsInPeriod": 320
     },
     {
@@ -24,8 +24,8 @@
       "url": "https://github.com/gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
       "programmingLanguage": "Go",
-      "stars": 41081,
-      "forks": 2254,
+      "stars": 41093,
+      "forks": 2257,
       "starsInPeriod": 246
     },
     {
@@ -34,8 +34,8 @@
       "url": "https://github.com/traefik/traefik",
       "description": "The Cloud Native Application Proxy",
       "programmingLanguage": "Go",
-      "stars": 66015,
-      "forks": 6380,
+      "stars": 66019,
+      "forks": 6384,
       "starsInPeriod": 23
     },
     {
@@ -44,8 +44,8 @@
       "url": "https://github.com/skydive-project/skydive",
       "description": "An open source real-time network topology and protocols analyzer",
       "programmingLanguage": "Go",
-      "stars": 3081,
-      "forks": 467,
+      "stars": 3094,
+      "forks": 469,
       "starsInPeriod": 64
     },
     {
@@ -54,8 +54,8 @@
       "url": "https://github.com/trufflesecurity/trufflehog",
       "description": "Find, verify, and analyze leaked credentials",
       "programmingLanguage": "Go",
-      "stars": 30178,
-      "forks": 2891,
+      "stars": 30191,
+      "forks": 2890,
       "starsInPeriod": 68
     },
     {
@@ -64,8 +64,8 @@
       "url": "https://github.com/Wei-Shaw/sub2api",
       "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
       "programmingLanguage": "Go",
-      "stars": 47723,
-      "forks": 10401,
+      "stars": 47731,
+      "forks": 10408,
       "starsInPeriod": 75
     },
     {
@@ -74,8 +74,8 @@
       "url": "https://github.com/golang/go",
       "description": "The Go programming language",
       "programmingLanguage": "Go",
-      "stars": 138360,
-      "forks": 19622,
+      "stars": 138377,
+      "forks": 19623,
       "starsInPeriod": 55
     },
     {
@@ -84,9 +84,9 @@
       "url": "https://github.com/kedacore/keda",
       "description": "KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event driven scale for any container running in Kubernetes",
       "programmingLanguage": "Go",
-      "stars": 10785,
+      "stars": 10787,
       "forks": 1640,
-      "starsInPeriod": 5
+      "starsInPeriod": 4
     },
     {
       "rank": 9,
@@ -94,8 +94,8 @@
       "url": "https://github.com/getopenpost/openpost",
       "description": "Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted.",
       "programmingLanguage": "Go",
-      "stars": 1159,
-      "forks": 169,
+      "stars": 1163,
+      "forks": 172,
       "starsInPeriod": 34
     },
     {
@@ -104,8 +104,8 @@
       "url": "https://github.com/argoproj/argo-workflows",
       "description": "Workflow Engine for Kubernetes",
       "programmingLanguage": "Go",
-      "stars": 17167,
-      "forks": 3778,
+      "stars": 17169,
+      "forks": 3779,
       "starsInPeriod": 5
     },
     {
@@ -114,7 +114,7 @@
       "url": "https://github.com/agentscope-ai/AgentTeams",
       "description": "An open-source Collaborative Multi-Agent OS for transparent, human-in-the-loop task coordination via Matrix rooms.",
       "programmingLanguage": "Go",
-      "stars": 6353,
+      "stars": 6355,
       "forks": 789,
       "starsInPeriod": 8
     },
@@ -124,7 +124,7 @@
       "url": "https://github.com/Tencent/LoopForge",
       "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
       "programmingLanguage": "Go",
-      "stars": 6920,
+      "stars": 6929,
       "forks": 985,
       "starsInPeriod": 68
     },
@@ -134,8 +134,8 @@
       "url": "https://github.com/AlexxIT/go2rtc",
       "description": "Ultimate camera streaming application and universal low-latency media gateway",
       "programmingLanguage": "Go",
-      "stars": 14947,
-      "forks": 1593,
+      "stars": 14952,
+      "forks": 1596,
       "starsInPeriod": 19
     },
     {
@@ -144,7 +144,7 @@
       "url": "https://github.com/Project-HAMi/HAMi",
       "description": "Heterogeneous GPU Sharing on Kubernetes",
       "programmingLanguage": "Go",
-      "stars": 5523,
+      "stars": 5525,
       "forks": 939,
       "starsInPeriod": 18
     },
@@ -154,8 +154,8 @@
       "url": "https://github.com/Tencent/WeKnora",
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "programmingLanguage": "Go",
-      "stars": 39676,
-      "forks": 5685,
+      "stars": 39686,
+      "forks": 5690,
       "starsInPeriod": 49
     },
     {
@@ -164,8 +164,8 @@
       "url": "https://github.com/netbirdio/netbird",
       "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "programmingLanguage": "Go",
-      "stars": 31895,
-      "forks": 1954,
+      "stars": 31905,
+      "forks": 1955,
       "starsInPeriod": 41
     },
     {
@@ -174,8 +174,8 @@
       "url": "https://github.com/tailscale/tailscale",
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "programmingLanguage": "Go",
-      "stars": 41080,
-      "forks": 3680,
+      "stars": 41104,
+      "forks": 3690,
       "starsInPeriod": 97
     },
     {
@@ -184,9 +184,9 @@
       "url": "https://github.com/yetone/magpie",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "programmingLanguage": "Go",
-      "stars": 50128,
-      "forks": 4728,
-      "starsInPeriod": 400
+      "stars": 50225,
+      "forks": 4746,
+      "starsInPeriod": 341
     },
     {
       "rank": 19,
@@ -194,8 +194,8 @@
       "url": "https://github.com/infiniflow/ragflow",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "programmingLanguage": "Go",
-      "stars": 95663,
-      "forks": 11644,
+      "stars": 95677,
+      "forks": 11643,
       "starsInPeriod": 38
     }
   ]
