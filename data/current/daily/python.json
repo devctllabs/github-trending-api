@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python",
-  "observedAt": "2026-12-18T05:19:16Z",
+  "observedAt": "2026-12-18T12:41:59Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "programmingLanguage": "Python",
-      "stars": 6133,
-      "forks": 651,
-      "starsInPeriod": 265
+      "stars": 6341,
+      "forks": 661,
+      "starsInPeriod": 711
     },
     {
       "rank": 2,
@@ -24,79 +24,109 @@
       "url": "https://github.com/commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "programmingLanguage": "Python",
-      "stars": 65470,
-      "forks": 11588,
-      "starsInPeriod": 218
+      "stars": 65638,
+      "forks": 11605,
+      "starsInPeriod": 715
     },
     {
       "rank": 3,
-      "fullName": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "programmingLanguage": "Python",
-      "stars": 19373,
-      "forks": 3263,
-      "starsInPeriod": 1419
-    },
-    {
-      "rank": 4,
       "fullName": "vllm-project/vllm-ascend",
       "url": "https://github.com/vllm-project/vllm-ascend",
       "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "programmingLanguage": "Python",
-      "stars": 3454,
-      "forks": 3072,
+      "stars": 3470,
+      "forks": 3079,
       "starsInPeriod": 136
     },
     {
-      "rank": 5,
-      "fullName": "anthropics/knowledge-work-plugins",
-      "url": "https://github.com/anthropics/knowledge-work-plugins",
-      "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+      "rank": 4,
+      "fullName": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
       "programmingLanguage": "Python",
-      "stars": 38397,
-      "forks": 4336,
-      "starsInPeriod": 78
+      "stars": 3661,
+      "forks": 886,
+      "starsInPeriod": 37
+    },
+    {
+      "rank": 5,
+      "fullName": "anthropics/claude-plugins-official",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+      "programmingLanguage": "Python",
+      "stars": 50145,
+      "forks": 5350,
+      "starsInPeriod": 73
     },
     {
       "rank": 6,
-      "fullName": "MemPalace/mempalace",
-      "url": "https://github.com/MemPalace/mempalace",
-      "description": "The best-benchmarked open-source AI memory system. And it's free.",
+      "fullName": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "programmingLanguage": "Python",
-      "stars": 60989,
-      "forks": 7692,
-      "starsInPeriod": 20
+      "stars": 65271,
+      "forks": 14196,
+      "starsInPeriod": 86
     },
     {
       "rank": 7,
-      "fullName": "Wan-Video/Wan2.1",
-      "url": "https://github.com/Wan-Video/Wan2.1",
-      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "fullName": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "programmingLanguage": "Python",
-      "stars": 17731,
-      "forks": 4297,
-      "starsInPeriod": 51
+      "stars": 40234,
+      "forks": 6528,
+      "starsInPeriod": 64
     },
     {
       "rank": 8,
-      "fullName": "jamwithai/production-agentic-rag-course",
-      "url": "https://github.com/jamwithai/production-agentic-rag-course",
-      "description": null,
+      "fullName": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "programmingLanguage": "Python",
-      "stars": 11163,
-      "forks": 2381,
-      "starsInPeriod": 374
+      "stars": 15116,
+      "forks": 3173,
+      "starsInPeriod": 521
     },
     {
       "rank": 9,
-      "fullName": "apache/superset",
-      "url": "https://github.com/apache/superset",
-      "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
+      "fullName": "timschneeb/awesome-shizuku",
+      "url": "https://github.com/timschneeb/awesome-shizuku",
+      "description": "Curated list of awesome Android apps making use of Shizuku",
       "programmingLanguage": "Python",
-      "stars": 76007,
-      "forks": 18716,
-      "starsInPeriod": 33
+      "stars": 11303,
+      "forks": 368,
+      "starsInPeriod": 19
+    },
+    {
+      "rank": 10,
+      "fullName": "mbillow/localthings",
+      "url": "https://github.com/mbillow/localthings",
+      "description": "Control your Samsung appliances from Home Assistant over your home network, with no cloud account.",
+      "programmingLanguage": "Python",
+      "stars": 1877,
+      "forks": 204,
+      "starsInPeriod": 51
+    },
+    {
+      "rank": 11,
+      "fullName": "digitalsamba/agent-video-toolkit",
+      "url": "https://github.com/digitalsamba/agent-video-toolkit",
+      "description": "Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents",
+      "programmingLanguage": "Python",
+      "stars": 3066,
+      "forks": 526,
+      "starsInPeriod": 11
+    },
+    {
+      "rank": 12,
+      "fullName": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "programmingLanguage": "Python",
+      "stars": 163274,
+      "forks": 25887,
+      "starsInPeriod": 61
     }
   ]
 }

@@ -4,119 +4,129 @@
   "period": "weekly",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust?since=weekly",
-  "observedAt": "2026-12-18T05:19:28Z",
+  "observedAt": "2026-12-18T12:42:12Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "programmingLanguage": "Rust",
-      "stars": 21870,
-      "forks": 1799,
-      "starsInPeriod": 5835
-    },
-    {
-      "rank": 2,
-      "fullName": "flectar/mail",
-      "url": "https://github.com/flectar/mail",
-      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-      "programmingLanguage": "Rust",
-      "stars": 5034,
-      "forks": 319,
-      "starsInPeriod": 1178
-    },
-    {
-      "rank": 3,
-      "fullName": "AlexsJones/llmfit",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "programmingLanguage": "Rust",
-      "stars": 41487,
-      "forks": 2730,
-      "starsInPeriod": 1757
-    },
-    {
-      "rank": 4,
-      "fullName": "openai/codex",
-      "url": "https://github.com/openai/codex",
-      "description": "Coding agent that runs in your terminal",
-      "programmingLanguage": "Rust",
-      "stars": 138973,
-      "forks": 21982,
-      "starsInPeriod": 1223
-    },
-    {
-      "rank": 5,
-      "fullName": "longbridge/gpui-kit",
-      "url": "https://github.com/longbridge/gpui-kit",
-      "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
-      "programmingLanguage": "Rust",
-      "stars": 23353,
-      "forks": 1458,
-      "starsInPeriod": 1068
-    },
-    {
-      "rank": 6,
       "fullName": "Ray-lea/Argus",
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "programmingLanguage": "Rust",
-      "stars": 24788,
-      "forks": 841,
+      "stars": 25463,
+      "forks": 863,
       "starsInPeriod": 11560
     },
     {
-      "rank": 7,
+      "rank": 2,
       "fullName": "zed-industries/gpui",
       "url": "https://github.com/zed-industries/gpui",
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "programmingLanguage": "Rust",
-      "stars": 7581,
-      "forks": 328,
+      "stars": 7671,
+      "forks": 336,
       "starsInPeriod": 3244
     },
     {
-      "rank": 8,
-      "fullName": "GeorgeXie2333/usque-app",
-      "url": "https://github.com/GeorgeXie2333/usque-app",
-      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+      "rank": 3,
+      "fullName": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 1839,
-      "forks": 301,
-      "starsInPeriod": 949
+      "stars": 22062,
+      "forks": 1824,
+      "starsInPeriod": 5835
     },
     {
-      "rank": 9,
+      "rank": 4,
       "fullName": "horizon-rust/horizon",
       "url": "https://github.com/horizon-rust/horizon",
       "description": "Minecraft 26.3 rewritten in Rust.",
       "programmingLanguage": "Rust",
-      "stars": 15159,
-      "forks": 2533,
+      "stars": 15194,
+      "forks": 2538,
       "starsInPeriod": 3221
     },
     {
+      "rank": 5,
+      "fullName": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "programmingLanguage": "Rust",
+      "stars": 41519,
+      "forks": 2731,
+      "starsInPeriod": 1757
+    },
+    {
+      "rank": 6,
+      "fullName": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "programmingLanguage": "Rust",
+      "stars": 5050,
+      "forks": 320,
+      "starsInPeriod": 1178
+    },
+    {
+      "rank": 7,
+      "fullName": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "description": "Coding agent that runs in your terminal",
+      "programmingLanguage": "Rust",
+      "stars": 139029,
+      "forks": 21987,
+      "starsInPeriod": 1223
+    },
+    {
+      "rank": 8,
+      "fullName": "longbridge/gpui-kit",
+      "url": "https://github.com/longbridge/gpui-kit",
+      "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
+      "programmingLanguage": "Rust",
+      "stars": 23415,
+      "forks": 1465,
+      "starsInPeriod": 1068
+    },
+    {
+      "rank": 9,
+      "fullName": "cube-js/cube",
+      "url": "https://github.com/cube-js/cube",
+      "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
+      "programmingLanguage": "Rust",
+      "stars": 21450,
+      "forks": 2233,
+      "starsInPeriod": 81
+    },
+    {
       "rank": 10,
+      "fullName": "GeorgeXie2333/usque-app",
+      "url": "https://github.com/GeorgeXie2333/usque-app",
+      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+      "programmingLanguage": "Rust",
+      "stars": 1851,
+      "forks": 303,
+      "starsInPeriod": 949
+    },
+    {
+      "rank": 11,
       "fullName": "longbridge/nsh",
       "url": "https://github.com/longbridge/nsh",
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "programmingLanguage": "Rust",
-      "stars": 4945,
-      "forks": 426,
+      "stars": 5021,
+      "forks": 432,
       "starsInPeriod": 563
     },
     {
-      "rank": 11,
-      "fullName": "ruvnet/RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "rank": 12,
+      "fullName": "NORMAL-EX/LetRecovery",
+      "url": "https://github.com/NORMAL-EX/LetRecovery",
+      "description": "一款免费开源的 Windows 系统重装工具",
       "programmingLanguage": "Rust",
-      "stars": 107676,
-      "forks": 14024,
-      "starsInPeriod": 884
+      "stars": 3813,
+      "forks": 405,
+      "starsInPeriod": 890
     }
   ]
 }

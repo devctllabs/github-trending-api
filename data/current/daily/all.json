@@ -4,119 +4,139 @@
   "period": "daily",
   "language": "all",
   "sourceUrl": "https://github.com/trending",
-  "observedAt": "2026-12-18T05:19:06Z",
+  "observedAt": "2026-12-18T12:41:48Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "programmingLanguage": "JavaScript",
-      "stars": 11482,
-      "forks": 1351,
-      "starsInPeriod": 1248
-    },
-    {
-      "rank": 2,
       "fullName": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "programmingLanguage": "Shell",
-      "stars": 351105,
-      "forks": 29768,
-      "starsInPeriod": 1347
+      "stars": 351502,
+      "forks": 29803,
+      "starsInPeriod": 1242
+    },
+    {
+      "rank": 2,
+      "fullName": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "programmingLanguage": "TypeScript",
+      "stars": 3349,
+      "forks": 238,
+      "starsInPeriod": 812
     },
     {
       "rank": 3,
-      "fullName": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "programmingLanguage": "HTML",
-      "stars": 72751,
-      "forks": 7110,
-      "starsInPeriod": 1265
+      "fullName": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "programmingLanguage": "JavaScript",
+      "stars": 11797,
+      "forks": 1390,
+      "starsInPeriod": 1117
     },
     {
       "rank": 4,
+      "fullName": "php/php-src",
+      "url": "https://github.com/php/php-src",
+      "description": "The PHP Interpreter",
+      "programmingLanguage": "C",
+      "stars": 41938,
+      "forks": 8563,
+      "starsInPeriod": 17
+    },
+    {
+      "rank": 5,
       "fullName": "google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "programmingLanguage": "Python",
-      "stars": 6132,
-      "forks": 651,
-      "starsInPeriod": 265
-    },
-    {
-      "rank": 5,
-      "fullName": "danieldaeschle/rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "programmingLanguage": "Rust",
-      "stars": 3107,
-      "forks": 331,
-      "starsInPeriod": 670
+      "stars": 6341,
+      "forks": 661,
+      "starsInPeriod": 711
     },
     {
       "rank": 6,
-      "fullName": "gofiber/fiber",
-      "url": "https://github.com/gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "programmingLanguage": "Go",
-      "stars": 41023,
-      "forks": 2251,
-      "starsInPeriod": 385
-    },
-    {
-      "rank": 7,
       "fullName": "commaai/openpilot",
       "url": "https://github.com/commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "programmingLanguage": "Python",
-      "stars": 65470,
-      "forks": 11588,
-      "starsInPeriod": 218
+      "stars": 65638,
+      "forks": 11605,
+      "starsInPeriod": 715
+    },
+    {
+      "rank": 7,
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "programmingLanguage": "HTML",
+      "stars": 73090,
+      "forks": 7123,
+      "starsInPeriod": 1179
     },
     {
       "rank": 8,
-      "fullName": "aquasecurity/trivy",
-      "url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "programmingLanguage": "Go",
-      "stars": 40879,
-      "forks": 1083,
-      "starsInPeriod": 369
-    },
-    {
-      "rank": 9,
-      "fullName": "Zaneris/passenger",
-      "url": "https://github.com/Zaneris/passenger",
-      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "programmingLanguage": "C#",
-      "stars": 2199,
-      "forks": 155,
-      "starsInPeriod": 386
-    },
-    {
-      "rank": 10,
-      "fullName": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "programmingLanguage": "Python",
-      "stars": 19373,
-      "forks": 3263,
-      "starsInPeriod": 1419
-    },
-    {
-      "rank": 11,
       "fullName": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "programmingLanguage": "Shell",
-      "stars": 339917,
-      "forks": 30264,
-      "starsInPeriod": 571
+      "stars": 340144,
+      "forks": 30282,
+      "starsInPeriod": 715
+    },
+    {
+      "rank": 9,
+      "fullName": "unitycatalog/unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "programmingLanguage": "Java",
+      "stars": 3805,
+      "forks": 744,
+      "starsInPeriod": 137
+    },
+    {
+      "rank": 10,
+      "fullName": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "programmingLanguage": "Rust",
+      "stars": 10270,
+      "forks": 875,
+      "starsInPeriod": 16
+    },
+    {
+      "rank": 11,
+      "fullName": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "programmingLanguage": "Go",
+      "stars": 40980,
+      "forks": 1085,
+      "starsInPeriod": 320
+    },
+    {
+      "rank": 12,
+      "fullName": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "programmingLanguage": "Python",
+      "stars": 3470,
+      "forks": 3079,
+      "starsInPeriod": 136
+    },
+    {
+      "rank": 13,
+      "fullName": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "programmingLanguage": "Python",
+      "stars": 3661,
+      "forks": 886,
+      "starsInPeriod": 37
     }
   ]
 }

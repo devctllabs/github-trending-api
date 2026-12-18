@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "javascript",
   "sourceUrl": "https://github.com/trending/javascript?since=weekly",
-  "observedAt": "2026-12-18T05:19:47Z",
+  "observedAt": "2026-12-18T12:42:32Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "programmingLanguage": "JavaScript",
-      "stars": 42208,
-      "forks": 2782,
+      "stars": 42370,
+      "forks": 2791,
       "starsInPeriod": 6461
     },
     {
@@ -24,8 +24,8 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "programmingLanguage": "JavaScript",
-      "stars": 11483,
-      "forks": 1351,
+      "stars": 11798,
+      "forks": 1390,
       "starsInPeriod": 2209
     },
     {
@@ -34,8 +34,8 @@
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "programmingLanguage": "JavaScript",
-      "stars": 215548,
-      "forks": 12640,
+      "stars": 215773,
+      "forks": 12664,
       "starsInPeriod": 7133
     },
     {
@@ -44,8 +44,8 @@
       "url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "programmingLanguage": "JavaScript",
-      "stars": 111948,
-      "forks": 7663,
+      "stars": 112042,
+      "forks": 7676,
       "starsInPeriod": 4605
     },
     {
@@ -54,49 +54,49 @@
       "url": "https://github.com/cloudflare/security-audit-skill",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "programmingLanguage": "JavaScript",
-      "stars": 88620,
-      "forks": 6089,
+      "stars": 88705,
+      "forks": 6093,
       "starsInPeriod": 4492
     },
     {
       "rank": 6,
+      "fullName": "amElnagdy/delegate-skills",
+      "url": "https://github.com/amElnagdy/delegate-skills",
+      "description": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.",
+      "programmingLanguage": "JavaScript",
+      "stars": 2872,
+      "forks": 237,
+      "starsInPeriod": 135
+    },
+    {
+      "rank": 7,
       "fullName": "serhii-londar/open-source-mac-os-apps",
       "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
       "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
       "programmingLanguage": "JavaScript",
-      "stars": 52400,
-      "forks": 3807,
+      "stars": 52409,
+      "forks": 3814,
       "starsInPeriod": 436
     },
     {
-      "rank": 7,
+      "rank": 8,
       "fullName": "is-a-dev/register",
       "url": "https://github.com/is-a-dev/register",
       "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
       "programmingLanguage": "JavaScript",
       "stars": 12168,
-      "forks": 38870,
+      "forks": 38914,
       "starsInPeriod": 143
     },
     {
-      "rank": 8,
+      "rank": 9,
       "fullName": "juliangarnier/anime",
       "url": "https://github.com/juliangarnier/anime",
       "description": "JavaScript animation engine",
       "programmingLanguage": "JavaScript",
-      "stars": 76060,
+      "stars": 76070,
       "forks": 5193,
       "starsInPeriod": 429
-    },
-    {
-      "rank": 9,
-      "fullName": "InukaAsith/TwinDesk",
-      "url": "https://github.com/InukaAsith/TwinDesk",
-      "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
-      "programmingLanguage": "JavaScript",
-      "stars": 6695,
-      "forks": 586,
-      "starsInPeriod": 530
     },
     {
       "rank": 10,
@@ -104,29 +104,39 @@
       "url": "https://github.com/mozilla-firefox/firefox",
       "description": "The official repository of Mozilla's Firefox web browser.",
       "programmingLanguage": "JavaScript",
-      "stars": 14171,
-      "forks": 1941,
+      "stars": 14176,
+      "forks": 1943,
       "starsInPeriod": 91
     },
     {
       "rank": 11,
-      "fullName": "citrolabs/ego-lite",
-      "url": "https://github.com/citrolabs/ego-lite",
-      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "fullName": "maboloshi/github-chinese",
+      "url": "https://github.com/maboloshi/github-chinese",
+      "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "programmingLanguage": "JavaScript",
-      "stars": 28437,
-      "forks": 1600,
-      "starsInPeriod": 1156
+      "stars": 41350,
+      "forks": 2254,
+      "starsInPeriod": 941
     },
     {
       "rank": 12,
-      "fullName": "projectdiscovery/nuclei-templates",
-      "url": "https://github.com/projectdiscovery/nuclei-templates",
-      "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
+      "fullName": "poteto/hiring-without-whiteboards",
+      "url": "https://github.com/poteto/hiring-without-whiteboards",
+      "description": "⭐️ Companies that don't have a broken hiring process",
       "programmingLanguage": "JavaScript",
-      "stars": 13577,
-      "forks": 3855,
-      "starsInPeriod": 55
+      "stars": 54386,
+      "forks": 4034,
+      "starsInPeriod": 331
+    },
+    {
+      "rank": 13,
+      "fullName": "T-Auto/dsh-ops",
+      "url": "https://github.com/T-Auto/dsh-ops",
+      "description": "A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时",
+      "programmingLanguage": "JavaScript",
+      "stars": 6424,
+      "forks": 256,
+      "starsInPeriod": 274
     }
   ]
 }

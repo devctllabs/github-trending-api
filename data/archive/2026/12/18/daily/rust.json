@@ -5,7 +5,7 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "updatedAt": "2026-12-18T05:19:25Z",
+  "updatedAt": "2026-12-18T12:42:08Z",
   "latestStatus": "complete",
   "latestIssues": [],
   "items": [
@@ -14,13 +14,27 @@
       "url": "https://github.com/danieldaeschle/rusty-teams",
       "description": "A fast, native Microsoft Teams chat client.",
       "programmingLanguage": "Rust",
-      "stars": 3107,
-      "forks": 331,
-      "starsInPeriod": 670,
+      "stars": 3194,
+      "forks": 336,
+      "starsInPeriod": 315,
+      "bestRank": 1,
+      "latestRank": 13,
+      "firstSeenAt": "2026-12-18T05:19:25Z",
+      "lastSeenAt": "2026-12-18T12:42:08Z",
+      "appearances": 2
+    },
+    {
+      "fullName": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "programmingLanguage": "Rust",
+      "stars": 10270,
+      "forks": 875,
+      "starsInPeriod": 16,
       "bestRank": 1,
       "latestRank": 1,
-      "firstSeenAt": "2026-12-18T05:19:25Z",
-      "lastSeenAt": "2026-12-18T05:19:25Z",
+      "firstSeenAt": "2026-12-18T12:42:08Z",
+      "lastSeenAt": "2026-12-18T12:42:08Z",
       "appearances": 1
     },
     {
@@ -36,6 +50,34 @@
       "firstSeenAt": "2026-12-18T05:19:25Z",
       "lastSeenAt": "2026-12-18T05:19:25Z",
       "appearances": 1
+    },
+    {
+      "fullName": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "programmingLanguage": "Rust",
+      "stars": 127960,
+      "forks": 7811,
+      "starsInPeriod": 429,
+      "bestRank": 2,
+      "latestRank": 2,
+      "firstSeenAt": "2026-12-18T12:42:08Z",
+      "lastSeenAt": "2026-12-18T12:42:08Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "ardia-browser/ardia",
+      "url": "https://github.com/ardia-browser/ardia",
+      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+      "programmingLanguage": "Rust",
+      "stars": 4719,
+      "forks": 620,
+      "starsInPeriod": 143,
+      "bestRank": 3,
+      "latestRank": 3,
+      "firstSeenAt": "2026-12-18T05:19:25Z",
+      "lastSeenAt": "2026-12-18T12:42:08Z",
+      "appearances": 2
     },
     {
       "fullName": "t8y2/dbx",
@@ -66,17 +108,31 @@
       "appearances": 1
     },
     {
-      "fullName": "ardia-browser/ardia",
-      "url": "https://github.com/ardia-browser/ardia",
-      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+      "fullName": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "programmingLanguage": "Rust",
-      "stars": 4676,
-      "forks": 614,
-      "starsInPeriod": 143,
+      "stars": 36297,
+      "forks": 2748,
+      "starsInPeriod": 139,
+      "bestRank": 4,
+      "latestRank": 4,
+      "firstSeenAt": "2026-12-18T12:42:08Z",
+      "lastSeenAt": "2026-12-18T12:42:08Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "grapedjuice/ytm-rs",
+      "url": "https://github.com/grapedjuice/ytm-rs",
+      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+      "programmingLanguage": "Rust",
+      "stars": 5091,
+      "forks": 454,
+      "starsInPeriod": 114,
       "bestRank": 5,
       "latestRank": 5,
-      "firstSeenAt": "2026-12-18T05:19:25Z",
-      "lastSeenAt": "2026-12-18T05:19:25Z",
+      "firstSeenAt": "2026-12-18T12:42:08Z",
+      "lastSeenAt": "2026-12-18T12:42:08Z",
       "appearances": 1
     },
     {
@@ -94,6 +150,20 @@
       "appearances": 1
     },
     {
+      "fullName": "longbridge/nsh",
+      "url": "https://github.com/longbridge/nsh",
+      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "programmingLanguage": "Rust",
+      "stars": 5021,
+      "forks": 432,
+      "starsInPeriod": 120,
+      "bestRank": 6,
+      "latestRank": 6,
+      "firstSeenAt": "2026-12-18T12:42:08Z",
+      "lastSeenAt": "2026-12-18T12:42:08Z",
+      "appearances": 1
+    },
+    {
       "fullName": "horizon-rust/horizon",
       "url": "https://github.com/horizon-rust/horizon",
       "description": "Minecraft 26.3 rewritten in Rust.",
@@ -105,6 +175,20 @@
       "latestRank": 7,
       "firstSeenAt": "2026-12-18T05:19:25Z",
       "lastSeenAt": "2026-12-18T05:19:25Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "akitaonrails/ai-memory",
+      "url": "https://github.com/akitaonrails/ai-memory",
+      "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
+      "programmingLanguage": "Rust",
+      "stars": 17111,
+      "forks": 1350,
+      "starsInPeriod": 39,
+      "bestRank": 7,
+      "latestRank": 7,
+      "firstSeenAt": "2026-12-18T12:42:08Z",
+      "lastSeenAt": "2026-12-18T12:42:08Z",
       "appearances": 1
     },
     {
@@ -122,6 +206,20 @@
       "appearances": 1
     },
     {
+      "fullName": "oxc-project/oxc",
+      "url": "https://github.com/oxc-project/oxc",
+      "description": "⚓ A collection of high-performance JavaScript tools.",
+      "programmingLanguage": "Rust",
+      "stars": 23898,
+      "forks": 1540,
+      "starsInPeriod": 25,
+      "bestRank": 8,
+      "latestRank": 8,
+      "firstSeenAt": "2026-12-18T12:42:08Z",
+      "lastSeenAt": "2026-12-18T12:42:08Z",
+      "appearances": 1
+    },
+    {
       "fullName": "rolldown/rolldown",
       "url": "https://github.com/rolldown/rolldown",
       "description": "Fast Rust bundler for JavaScript/TypeScript with Rollup-compatible API.",
@@ -136,6 +234,20 @@
       "appearances": 1
     },
     {
+      "fullName": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "description": "The open source coding agent.",
+      "programmingLanguage": "Rust",
+      "stars": 234086,
+      "forks": 32178,
+      "starsInPeriod": 406,
+      "bestRank": 9,
+      "latestRank": 9,
+      "firstSeenAt": "2026-12-18T12:42:08Z",
+      "lastSeenAt": "2026-12-18T12:42:08Z",
+      "appearances": 1
+    },
+    {
       "fullName": "rust-unofficial/awesome-rust",
       "url": "https://github.com/rust-unofficial/awesome-rust",
       "description": "A curated list of Rust code and resources.",
@@ -147,6 +259,62 @@
       "latestRank": 10,
       "firstSeenAt": "2026-12-18T05:19:25Z",
       "lastSeenAt": "2026-12-18T05:19:25Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "peetzweg/opendisplay",
+      "url": "https://github.com/peetzweg/opendisplay",
+      "description": "Turn any screen into a second monitor: use an iPhone, iPad, Android device or spare laptop as a true extended display for your Mac or Linux computer.",
+      "programmingLanguage": "Rust",
+      "stars": 7000,
+      "forks": 526,
+      "starsInPeriod": 23,
+      "bestRank": 10,
+      "latestRank": 10,
+      "firstSeenAt": "2026-12-18T12:42:08Z",
+      "lastSeenAt": "2026-12-18T12:42:08Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "huggingface/tokenizers",
+      "url": "https://github.com/huggingface/tokenizers",
+      "description": "💥 Fast State-of-the-Art Tokenizers optimized for Research and Production",
+      "programmingLanguage": "Rust",
+      "stars": 11424,
+      "forks": 1323,
+      "starsInPeriod": 10,
+      "bestRank": 11,
+      "latestRank": 11,
+      "firstSeenAt": "2026-12-18T12:42:08Z",
+      "lastSeenAt": "2026-12-18T12:42:08Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "lexmount/moli",
+      "url": "https://github.com/lexmount/moli",
+      "description": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
+      "programmingLanguage": "Rust",
+      "stars": 25261,
+      "forks": 744,
+      "starsInPeriod": 37,
+      "bestRank": 12,
+      "latestRank": 12,
+      "firstSeenAt": "2026-12-18T12:42:08Z",
+      "lastSeenAt": "2026-12-18T12:42:08Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "lencx/ChatGPT",
+      "url": "https://github.com/lencx/ChatGPT",
+      "description": "❄️ ChatGPT Desktop Application (Mac, Windows and Linux)",
+      "programmingLanguage": "Rust",
+      "stars": 54768,
+      "forks": 6157,
+      "starsInPeriod": 17,
+      "bestRank": 14,
+      "latestRank": 14,
+      "firstSeenAt": "2026-12-18T12:42:08Z",
+      "lastSeenAt": "2026-12-18T12:42:08Z",
       "appearances": 1
     }
   ]
