@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go",
-  "observedAt": "2026-12-17T22:03:44Z",
+  "observedAt": "2026-12-18T05:19:35Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
       "programmingLanguage": "Go",
-      "stars": 40943,
-      "forks": 2249,
-      "starsInPeriod": 388
+      "stars": 41023,
+      "forks": 2251,
+      "starsInPeriod": 385
     },
     {
       "rank": 2,
@@ -24,9 +24,9 @@
       "url": "https://github.com/aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "programmingLanguage": "Go",
-      "stars": 40786,
-      "forks": 1079,
-      "starsInPeriod": 366
+      "stars": 40879,
+      "forks": 1083,
+      "starsInPeriod": 369
     },
     {
       "rank": 3,
@@ -34,9 +34,9 @@
       "url": "https://github.com/komari-monitor/komari",
       "description": "A simple server monitor tool.",
       "programmingLanguage": "Go",
-      "stars": 7714,
+      "stars": 7720,
       "forks": 860,
-      "starsInPeriod": 41
+      "starsInPeriod": 32
     },
     {
       "rank": 4,
@@ -44,8 +44,8 @@
       "url": "https://github.com/skyhook-io/radar",
       "description": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.",
       "programmingLanguage": "Go",
-      "stars": 4480,
-      "forks": 298,
+      "stars": 4482,
+      "forks": 299,
       "starsInPeriod": 17
     },
     {
@@ -54,9 +54,9 @@
       "url": "https://github.com/vxcontrol/pentagi",
       "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
       "programmingLanguage": "Go",
-      "stars": 36435,
-      "forks": 6015,
-      "starsInPeriod": 91
+      "stars": 36453,
+      "forks": 6020,
+      "starsInPeriod": 96
     },
     {
       "rank": 6,
@@ -64,9 +64,9 @@
       "url": "https://github.com/seaweedfs/seaweedfs",
       "description": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
       "programmingLanguage": "Go",
-      "stars": 36640,
-      "forks": 3178,
-      "starsInPeriod": 25
+      "stars": 36649,
+      "forks": 3179,
+      "starsInPeriod": 18
     },
     {
       "rank": 7,
@@ -74,9 +74,9 @@
       "url": "https://github.com/traefik/traefik",
       "description": "The Cloud Native Application Proxy",
       "programmingLanguage": "Go",
-      "stars": 66004,
+      "stars": 66008,
       "forks": 6381,
-      "starsInPeriod": 20
+      "starsInPeriod": 19
     },
     {
       "rank": 8,
@@ -84,9 +84,9 @@
       "url": "https://github.com/yetone/magpie",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "programmingLanguage": "Go",
-      "stars": 49878,
-      "forks": 4697,
-      "starsInPeriod": 407
+      "stars": 49972,
+      "forks": 4707,
+      "starsInPeriod": 400
     },
     {
       "rank": 9,
@@ -94,8 +94,8 @@
       "url": "https://github.com/temporalio/temporal",
       "description": "Temporal service",
       "programmingLanguage": "Go",
-      "stars": 25138,
-      "forks": 2225,
+      "stars": 25146,
+      "forks": 2226,
       "starsInPeriod": 24
     },
     {
@@ -104,9 +104,9 @@
       "url": "https://github.com/go-acme/lego",
       "description": "Let's Encrypt/ACME client and library written in Go",
       "programmingLanguage": "Go",
-      "stars": 10109,
+      "stars": 10110,
       "forks": 1205,
-      "starsInPeriod": 10
+      "starsInPeriod": 9
     },
     {
       "rank": 11,
@@ -114,9 +114,9 @@
       "url": "https://github.com/dsx-ai-factory/run-ai",
       "description": "Run:ai is the AI workload orchestration platform for Kubernetes. This monorepo contains the control plane services, in-cluster Kubernetes operator/controllers, shared libraries and clients, the installer, and the local dev environment.",
       "programmingLanguage": "Go",
-      "stars": 820,
-      "forks": 169,
-      "starsInPeriod": 3
+      "stars": 821,
+      "forks": 170,
+      "starsInPeriod": 4
     },
     {
       "rank": 12,
@@ -126,7 +126,7 @@
       "programmingLanguage": "Go",
       "stars": 19604,
       "forks": 1653,
-      "starsInPeriod": 3
+      "starsInPeriod": 5
     },
     {
       "rank": 13,
@@ -134,9 +134,9 @@
       "url": "https://github.com/zeromicro/go-zero",
       "description": "A cloud-native Go microservices framework with cli tool for productivity.",
       "programmingLanguage": "Go",
-      "stars": 33478,
-      "forks": 4338,
-      "starsInPeriod": 5
+      "stars": 33479,
+      "forks": 4337,
+      "starsInPeriod": 4
     },
     {
       "rank": 14,
@@ -144,9 +144,9 @@
       "url": "https://github.com/argoproj/argo-workflows",
       "description": "Workflow Engine for Kubernetes",
       "programmingLanguage": "Go",
-      "stars": 17165,
+      "stars": 17166,
       "forks": 3778,
-      "starsInPeriod": 4
+      "starsInPeriod": 5
     },
     {
       "rank": 15,
@@ -154,9 +154,9 @@
       "url": "https://github.com/kedacore/keda",
       "description": "KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event driven scale for any container running in Kubernetes",
       "programmingLanguage": "Go",
-      "stars": 10783,
+      "stars": 10784,
       "forks": 1640,
-      "starsInPeriod": 3
+      "starsInPeriod": 5
     },
     {
       "rank": 16,
@@ -164,9 +164,9 @@
       "url": "https://github.com/gitleaks/gitleaks",
       "description": "Find secrets with Gitleaks 🔑",
       "programmingLanguage": "Go",
-      "stars": 31908,
-      "forks": 2486,
-      "starsInPeriod": 49
+      "stars": 31916,
+      "forks": 2487,
+      "starsInPeriod": 48
     },
     {
       "rank": 17,
@@ -174,9 +174,9 @@
       "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
       "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
       "programmingLanguage": "Go",
-      "stars": 2719,
+      "stars": 2729,
       "forks": 710,
-      "starsInPeriod": 18
+      "starsInPeriod": 15
     },
     {
       "rank": 18,
@@ -184,9 +184,9 @@
       "url": "https://github.com/sundowndev/phoneinfoga",
       "description": "Information gathering framework for phone numbers",
       "programmingLanguage": "Go",
-      "stars": 18992,
-      "forks": 6582,
-      "starsInPeriod": 50
+      "stars": 18998,
+      "forks": 6583,
+      "starsInPeriod": 49
     },
     {
       "rank": 19,
@@ -194,8 +194,8 @@
       "url": "https://github.com/go-vikunja/vikunja",
       "description": "The task manager you actually own.",
       "programmingLanguage": "Go",
-      "stars": 6376,
-      "forks": 930,
+      "stars": 6382,
+      "forks": 932,
       "starsInPeriod": 6
     },
     {
@@ -204,9 +204,9 @@
       "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib",
       "description": "Contrib repository for the OpenTelemetry Collector",
       "programmingLanguage": "Go",
-      "stars": 5108,
-      "forks": 4242,
-      "starsInPeriod": 4
+      "stars": 5109,
+      "forks": 4241,
+      "starsInPeriod": 5
     }
   ]
 }
