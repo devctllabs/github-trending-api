@@ -4,39 +4,39 @@
   "period": "daily",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python",
-  "observedAt": "2026-12-19T05:08:29Z",
+  "observedAt": "2026-12-19T12:01:31Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "fullName": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "programmingLanguage": "Python",
-      "stars": 6649,
-      "forks": 682,
-      "starsInPeriod": 718
+      "stars": 2328,
+      "forks": 254,
+      "starsInPeriod": 329
     },
     {
       "rank": 2,
+      "fullName": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "programmingLanguage": "Python",
+      "stars": 51807,
+      "forks": 7576,
+      "starsInPeriod": 83
+    },
+    {
+      "rank": 3,
       "fullName": "commaai/openpilot",
       "url": "https://github.com/commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "programmingLanguage": "Python",
-      "stars": 65889,
-      "forks": 11623,
-      "starsInPeriod": 719
-    },
-    {
-      "rank": 3,
-      "fullName": "vllm-project/vllm-ascend",
-      "url": "https://github.com/vllm-project/vllm-ascend",
-      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "programmingLanguage": "Python",
-      "stars": 3527,
-      "forks": 3081,
-      "starsInPeriod": 22
+      "stars": 65997,
+      "forks": 11628,
+      "starsInPeriod": 383
     },
     {
       "rank": 4,
@@ -44,29 +44,29 @@
       "url": "https://github.com/NVIDIA/physicsnemo",
       "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
       "programmingLanguage": "Python",
-      "stars": 3868,
-      "forks": 894,
-      "starsInPeriod": 38
+      "stars": 3948,
+      "forks": 901,
+      "starsInPeriod": 305
     },
     {
       "rank": 5,
-      "fullName": "anthropics/claude-plugins-official",
-      "url": "https://github.com/anthropics/claude-plugins-official",
-      "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+      "fullName": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "programmingLanguage": "Python",
-      "stars": 50191,
-      "forks": 5357,
-      "starsInPeriod": 75
+      "stars": 15399,
+      "forks": 3240,
+      "starsInPeriod": 654
     },
     {
       "rank": 6,
-      "fullName": "BerriAI/litellm",
-      "url": "https://github.com/BerriAI/litellm",
-      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "fullName": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "programmingLanguage": "Python",
-      "stars": 65299,
-      "forks": 14207,
-      "starsInPeriod": 74
+      "stars": 6795,
+      "forks": 691,
+      "starsInPeriod": 464
     },
     {
       "rank": 7,
@@ -74,59 +74,79 @@
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "programmingLanguage": "Python",
-      "stars": 40265,
-      "forks": 6540,
+      "stars": 40330,
+      "forks": 6551,
       "starsInPeriod": 62
     },
     {
       "rank": 8,
-      "fullName": "0x4m4/hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "fullName": "FlashML-org/FreeToken",
+      "url": "https://github.com/FlashML-org/FreeToken",
+      "description": "FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.",
       "programmingLanguage": "Python",
-      "stars": 15324,
-      "forks": 3226,
-      "starsInPeriod": 654
+      "stars": 18078,
+      "forks": 1790,
+      "starsInPeriod": 73
     },
     {
       "rank": 9,
-      "fullName": "timschneeb/awesome-shizuku",
-      "url": "https://github.com/timschneeb/awesome-shizuku",
-      "description": "Curated list of awesome Android apps making use of Shizuku",
+      "fullName": "openbq-org/OpenBB",
+      "url": "https://github.com/openbq-org/OpenBB",
+      "description": "Open Data Platform for analysts, quants and AI agents.",
       "programmingLanguage": "Python",
-      "stars": 11323,
-      "forks": 373,
-      "starsInPeriod": 18
+      "stars": 76550,
+      "forks": 8024,
+      "starsInPeriod": 86
     },
     {
       "rank": 10,
-      "fullName": "mbillow/localthings",
-      "url": "https://github.com/mbillow/localthings",
-      "description": "Control your Samsung appliances from Home Assistant over your home network, with no cloud account.",
+      "fullName": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
       "programmingLanguage": "Python",
-      "stars": 1901,
-      "forks": 209,
-      "starsInPeriod": 48
+      "stars": 148553,
+      "forks": 21930,
+      "starsInPeriod": 126
     },
     {
       "rank": 11,
-      "fullName": "digitalsamba/agent-video-toolkit",
-      "url": "https://github.com/digitalsamba/agent-video-toolkit",
-      "description": "Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents",
+      "fullName": "CloakHQ/CloakBrowser",
+      "url": "https://github.com/CloakHQ/CloakBrowser",
+      "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
       "programmingLanguage": "Python",
-      "stars": 3082,
-      "forks": 530,
-      "starsInPeriod": 17
+      "stars": 36166,
+      "forks": 3093,
+      "starsInPeriod": 165
     },
     {
       "rank": 12,
-      "fullName": "langgenius/dify",
-      "url": "https://github.com/langgenius/dify",
-      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "fullName": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "programmingLanguage": "Python",
-      "stars": 163312,
-      "forks": 25894,
-      "starsInPeriod": 69
+      "stars": 47906,
+      "forks": 10334,
+      "starsInPeriod": 218
+    },
+    {
+      "rank": 13,
+      "fullName": "ahujasid/mcp-for-blender",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+      "programmingLanguage": "Python",
+      "stars": 40009,
+      "forks": 3761,
+      "starsInPeriod": 197
+    },
+    {
+      "rank": 14,
+      "fullName": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "programmingLanguage": "Python",
+      "stars": 83635,
+      "forks": 15098,
+      "starsInPeriod": 110
     }
   ]
 }

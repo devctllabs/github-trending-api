@@ -4,7 +4,7 @@
   "period": "monthly",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python?since=monthly",
-  "observedAt": "2026-12-19T05:08:36Z",
+  "observedAt": "2026-12-19T12:01:37Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "programmingLanguage": "Python",
-      "stars": 39527,
-      "forks": 3643,
+      "stars": 39584,
+      "forks": 3648,
       "starsInPeriod": 29282
     },
     {
@@ -24,8 +24,8 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "programmingLanguage": "Python",
-      "stars": 85715,
-      "forks": 7756,
+      "stars": 85783,
+      "forks": 7768,
       "starsInPeriod": 16343
     },
     {
@@ -34,8 +34,8 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "programmingLanguage": "Python",
-      "stars": 74648,
-      "forks": 6853,
+      "stars": 74701,
+      "forks": 6858,
       "starsInPeriod": 15466
     },
     {
@@ -44,8 +44,8 @@
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "programmingLanguage": "Python",
-      "stars": 47851,
-      "forks": 10275,
+      "stars": 47906,
+      "forks": 10334,
       "starsInPeriod": 6113
     },
     {
@@ -54,99 +54,99 @@
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "programmingLanguage": "Python",
-      "stars": 209591,
-      "forks": 24531,
+      "stars": 209688,
+      "forks": 24538,
       "starsInPeriod": 12830
     },
     {
       "rank": 6,
-      "fullName": "jingyaogong/minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "programmingLanguage": "Python",
-      "stars": 77451,
-      "forks": 10070,
-      "starsInPeriod": 11298
-    },
-    {
-      "rank": 7,
       "fullName": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "programmingLanguage": "Python",
-      "stars": 17742,
-      "forks": 1350,
+      "stars": 17808,
+      "forks": 1352,
       "starsInPeriod": 9776
     },
     {
-      "rank": 8,
-      "fullName": "unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "rank": 7,
+      "fullName": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "programmingLanguage": "Python",
-      "stars": 84643,
-      "forks": 7921,
-      "starsInPeriod": 5094
+      "stars": 77476,
+      "forks": 10069,
+      "starsInPeriod": 11298
     },
     {
-      "rank": 9,
+      "rank": 8,
       "fullName": "jundot/omlx",
       "url": "https://github.com/jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "programmingLanguage": "Python",
-      "stars": 25967,
-      "forks": 2487,
+      "stars": 25979,
+      "forks": 2489,
       "starsInPeriod": 2314
     },
     {
+      "rank": 9,
+      "fullName": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "programmingLanguage": "Python",
+      "stars": 84673,
+      "forks": 7926,
+      "starsInPeriod": 5094
+    },
+    {
       "rank": 10,
-      "fullName": "ethanplusai/sellbird",
-      "url": "https://github.com/ethanplusai/sellbird",
-      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "programmingLanguage": "Python",
-      "stars": 11832,
-      "forks": 2334,
-      "starsInPeriod": 5444
-    },
-    {
-      "rank": 11,
-      "fullName": "openai/skills",
-      "url": "https://github.com/openai/skills",
-      "description": "Skills Catalog for Codex",
-      "programmingLanguage": "Python",
-      "stars": 30475,
-      "forks": 2187,
-      "starsInPeriod": 1759
-    },
-    {
-      "rank": 12,
-      "fullName": "bradautomates/claude-video",
-      "url": "https://github.com/bradautomates/claude-video",
-      "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
-      "programmingLanguage": "Python",
-      "stars": 23898,
-      "forks": 2632,
-      "starsInPeriod": 2750
-    },
-    {
-      "rank": 13,
       "fullName": "forcedotcom/sf-skills",
       "url": "https://github.com/forcedotcom/sf-skills",
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "programmingLanguage": "Python",
       "stars": 1778,
-      "forks": 481,
+      "forks": 482,
       "starsInPeriod": 618
     },
     {
-      "rank": 14,
+      "rank": 11,
+      "fullName": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "programmingLanguage": "Python",
+      "stars": 11862,
+      "forks": 2344,
+      "starsInPeriod": 5444
+    },
+    {
+      "rank": 12,
+      "fullName": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "description": "Skills Catalog for Codex",
+      "programmingLanguage": "Python",
+      "stars": 30491,
+      "forks": 2187,
+      "starsInPeriod": 1759
+    },
+    {
+      "rank": 13,
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "programmingLanguage": "Python",
-      "stars": 165419,
-      "forks": 17328,
+      "stars": 165513,
+      "forks": 17339,
       "starsInPeriod": 14641
+    },
+    {
+      "rank": 14,
+      "fullName": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "programmingLanguage": "Python",
+      "stars": 274403,
+      "forks": 62701,
+      "starsInPeriod": 11029
     },
     {
       "rank": 15,
@@ -154,49 +154,49 @@
       "url": "https://github.com/blader/humanizer",
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "programmingLanguage": "Python",
-      "stars": 82224,
-      "forks": 6548,
+      "stars": 82346,
+      "forks": 6557,
       "starsInPeriod": 11704
     },
     {
       "rank": 16,
-      "fullName": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
+      "fullName": "bradautomates/claude-video",
+      "url": "https://github.com/bradautomates/claude-video",
+      "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
       "programmingLanguage": "Python",
-      "stars": 274331,
-      "forks": 62682,
-      "starsInPeriod": 11029
+      "stars": 23911,
+      "forks": 2635,
+      "starsInPeriod": 2750
     },
     {
       "rank": 17,
-      "fullName": "tradermonty/claude-trading-skills",
-      "url": "https://github.com/tradermonty/claude-trading-skills",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "programmingLanguage": "Python",
-      "stars": 11083,
-      "forks": 1617,
-      "starsInPeriod": 4111
-    },
-    {
-      "rank": 18,
       "fullName": "ahujasid/mcp-for-blender",
       "url": "https://github.com/ahujasid/mcp-for-blender",
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
       "programmingLanguage": "Python",
-      "stars": 39945,
-      "forks": 3753,
+      "stars": 40009,
+      "forks": 3761,
       "starsInPeriod": 5085
     },
     {
-      "rank": 19,
-      "fullName": "Jakeschincariol/instagram-agent-skill",
-      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
-      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+      "rank": 18,
+      "fullName": "yt-dlp/yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "description": "A feature-rich command-line audio/video downloader",
       "programmingLanguage": "Python",
-      "stars": 13745,
-      "forks": 2184,
-      "starsInPeriod": 6694
+      "stars": 216664,
+      "forks": 19244,
+      "starsInPeriod": 8214
+    },
+    {
+      "rank": 19,
+      "fullName": "tradermonty/claude-trading-skills",
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "programmingLanguage": "Python",
+      "stars": 11089,
+      "forks": 1619,
+      "starsInPeriod": 4111
     }
   ]
 }

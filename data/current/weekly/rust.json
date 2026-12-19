@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust?since=weekly",
-  "observedAt": "2026-12-19T05:08:42Z",
+  "observedAt": "2026-12-19T12:01:43Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,29 +14,29 @@
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "programmingLanguage": "Rust",
-      "stars": 26395,
-      "forks": 899,
+      "stars": 26859,
+      "forks": 908,
       "starsInPeriod": 11510
     },
     {
       "rank": 2,
-      "fullName": "zed-industries/gpui",
-      "url": "https://github.com/zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "programmingLanguage": "Rust",
-      "stars": 7804,
-      "forks": 354,
-      "starsInPeriod": 2593
-    },
-    {
-      "rank": 3,
       "fullName": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 22437,
-      "forks": 1861,
+      "stars": 22614,
+      "forks": 1873,
       "starsInPeriod": 4978
+    },
+    {
+      "rank": 3,
+      "fullName": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "programmingLanguage": "Rust",
+      "stars": 7884,
+      "forks": 368,
+      "starsInPeriod": 2593
     },
     {
       "rank": 4,
@@ -44,8 +44,8 @@
       "url": "https://github.com/horizon-rust/horizon",
       "description": "Minecraft 26.3 rewritten in Rust.",
       "programmingLanguage": "Rust",
-      "stars": 15276,
-      "forks": 2551,
+      "stars": 15308,
+      "forks": 2563,
       "starsInPeriod": 3257
     },
     {
@@ -54,8 +54,8 @@
       "url": "https://github.com/AlexsJones/llmfit",
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "programmingLanguage": "Rust",
-      "stars": 41574,
-      "forks": 2735,
+      "stars": 41611,
+      "forks": 2736,
       "starsInPeriod": 1813
     },
     {
@@ -64,8 +64,8 @@
       "url": "https://github.com/flectar/mail",
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "programmingLanguage": "Rust",
-      "stars": 5078,
-      "forks": 321,
+      "stars": 5096,
+      "forks": 324,
       "starsInPeriod": 1112
     },
     {
@@ -74,58 +74,78 @@
       "url": "https://github.com/openai/codex",
       "description": "Coding agent that runs in your terminal",
       "programmingLanguage": "Rust",
-      "stars": 139096,
-      "forks": 22005,
+      "stars": 139137,
+      "forks": 22016,
       "starsInPeriod": 1253
     },
     {
       "rank": 8,
+      "fullName": "steelbrain/reims-vgpu",
+      "url": "https://github.com/steelbrain/reims-vgpu",
+      "description": "reims-vgpu is an experimental virtual GPU for macOS guests",
+      "programmingLanguage": "Rust",
+      "stars": 1322,
+      "forks": 188,
+      "starsInPeriod": 171
+    },
+    {
+      "rank": 9,
       "fullName": "longbridge/gpui-kit",
       "url": "https://github.com/longbridge/gpui-kit",
       "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
       "programmingLanguage": "Rust",
-      "stars": 23471,
-      "forks": 1473,
+      "stars": 23502,
+      "forks": 1477,
       "starsInPeriod": 1175
     },
     {
-      "rank": 9,
-      "fullName": "cube-js/cube",
-      "url": "https://github.com/cube-js/cube",
-      "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
-      "programmingLanguage": "Rust",
-      "stars": 21523,
-      "forks": 2246,
-      "starsInPeriod": 87
-    },
-    {
       "rank": 10,
-      "fullName": "GeorgeXie2333/usque-app",
-      "url": "https://github.com/GeorgeXie2333/usque-app",
-      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+      "fullName": "clash-verge-rev/clash-verge-rev",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
       "programmingLanguage": "Rust",
-      "stars": 1878,
-      "forks": 306,
-      "starsInPeriod": 915
+      "stars": 165867,
+      "forks": 11875,
+      "starsInPeriod": 2050
     },
     {
       "rank": 11,
+      "fullName": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "programmingLanguage": "Rust",
+      "stars": 10817,
+      "forks": 893,
+      "starsInPeriod": 692
+    },
+    {
+      "rank": 12,
       "fullName": "longbridge/nsh",
       "url": "https://github.com/longbridge/nsh",
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "programmingLanguage": "Rust",
-      "stars": 5118,
-      "forks": 440,
+      "stars": 5155,
+      "forks": 444,
       "starsInPeriod": 667
     },
     {
-      "rank": 12,
+      "rank": 13,
+      "fullName": "GeorgeXie2333/usque-app",
+      "url": "https://github.com/GeorgeXie2333/usque-app",
+      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+      "programmingLanguage": "Rust",
+      "stars": 1885,
+      "forks": 308,
+      "starsInPeriod": 915
+    },
+    {
+      "rank": 14,
       "fullName": "NORMAL-EX/LetRecovery",
       "url": "https://github.com/NORMAL-EX/LetRecovery",
       "description": "一款免费开源的 Windows 系统重装工具",
       "programmingLanguage": "Rust",
-      "stars": 3878,
-      "forks": 410,
+      "stars": 3925,
+      "forks": 414,
       "starsInPeriod": 904
     }
   ]
