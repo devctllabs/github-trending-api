@@ -5,7 +5,7 @@
   "period": "daily",
   "language": "all",
   "sourceUrl": "https://github.com/trending",
-  "updatedAt": "2026-12-20T12:11:35Z",
+  "updatedAt": "2026-12-20T17:19:20Z",
   "latestStatus": "complete",
   "latestIssues": [],
   "items": [
@@ -14,56 +14,70 @@
       "url": "https://github.com/google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "programmingLanguage": "Python",
-      "stars": 3553,
-      "forks": 332,
+      "stars": 3833,
+      "forks": 358,
       "starsInPeriod": 1241,
       "bestRank": 1,
       "latestRank": 1,
       "firstSeenAt": "2026-12-20T04:57:01Z",
-      "lastSeenAt": "2026-12-20T12:11:35Z",
-      "appearances": 2
-    },
-    {
-      "fullName": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "programmingLanguage": "TypeScript",
-      "stars": 6003,
-      "forks": 386,
-      "starsInPeriod": 1368,
-      "bestRank": 2,
-      "latestRank": 2,
-      "firstSeenAt": "2026-12-20T04:57:01Z",
-      "lastSeenAt": "2026-12-20T12:11:35Z",
-      "appearances": 2
-    },
-    {
-      "fullName": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "programmingLanguage": "Python",
-      "stars": 52425,
-      "forks": 7619,
-      "starsInPeriod": 613,
-      "bestRank": 3,
-      "latestRank": 3,
-      "firstSeenAt": "2026-12-20T04:57:01Z",
-      "lastSeenAt": "2026-12-20T12:11:35Z",
-      "appearances": 2
+      "lastSeenAt": "2026-12-20T17:19:20Z",
+      "appearances": 3
     },
     {
       "fullName": "HiveForensics-AI/knolo-core",
       "url": "https://github.com/HiveForensics-AI/knolo-core",
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "programmingLanguage": "JavaScript",
-      "stars": 600,
-      "forks": 297,
+      "stars": 682,
+      "forks": 302,
       "starsInPeriod": 326,
+      "bestRank": 2,
+      "latestRank": 2,
+      "firstSeenAt": "2026-12-20T04:57:01Z",
+      "lastSeenAt": "2026-12-20T17:19:20Z",
+      "appearances": 3
+    },
+    {
+      "fullName": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "programmingLanguage": "TypeScript",
+      "stars": 6421,
+      "forks": 424,
+      "starsInPeriod": 1368,
+      "bestRank": 2,
+      "latestRank": 3,
+      "firstSeenAt": "2026-12-20T04:57:01Z",
+      "lastSeenAt": "2026-12-20T17:19:20Z",
+      "appearances": 3
+    },
+    {
+      "fullName": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "programmingLanguage": "Python",
+      "stars": 52583,
+      "forks": 7636,
+      "starsInPeriod": 613,
+      "bestRank": 3,
+      "latestRank": 7,
+      "firstSeenAt": "2026-12-20T04:57:01Z",
+      "lastSeenAt": "2026-12-20T17:19:20Z",
+      "appearances": 3
+    },
+    {
+      "fullName": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "programmingLanguage": "TypeScript",
+      "stars": 23218,
+      "forks": 2058,
+      "starsInPeriod": 91,
       "bestRank": 4,
       "latestRank": 4,
-      "firstSeenAt": "2026-12-20T04:57:01Z",
-      "lastSeenAt": "2026-12-20T12:11:35Z",
-      "appearances": 2
+      "firstSeenAt": "2026-12-20T17:19:20Z",
+      "lastSeenAt": "2026-12-20T17:19:20Z",
+      "appearances": 1
     },
     {
       "fullName": "mattpocock/skills",
@@ -78,6 +92,34 @@
       "firstSeenAt": "2026-12-20T04:57:01Z",
       "lastSeenAt": "2026-12-20T12:11:35Z",
       "appearances": 2
+    },
+    {
+      "fullName": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "programmingLanguage": "Rust",
+      "stars": 22943,
+      "forks": 2712,
+      "starsInPeriod": 180,
+      "bestRank": 5,
+      "latestRank": 5,
+      "firstSeenAt": "2026-12-20T17:19:20Z",
+      "lastSeenAt": "2026-12-20T17:19:20Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "programmingLanguage": "C",
+      "stars": 24991,
+      "forks": 2457,
+      "starsInPeriod": 202,
+      "bestRank": 6,
+      "latestRank": 6,
+      "firstSeenAt": "2026-12-20T04:57:01Z",
+      "lastSeenAt": "2026-12-20T17:19:20Z",
+      "appearances": 3
     },
     {
       "fullName": "commaai/openpilot",
@@ -98,14 +140,14 @@
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "programmingLanguage": "Rust",
-      "stars": 11345,
-      "forks": 914,
+      "stars": 11502,
+      "forks": 920,
       "starsInPeriod": 532,
       "bestRank": 7,
-      "latestRank": 7,
+      "latestRank": 10,
       "firstSeenAt": "2026-12-20T04:57:01Z",
-      "lastSeenAt": "2026-12-20T12:11:35Z",
-      "appearances": 2
+      "lastSeenAt": "2026-12-20T17:19:20Z",
+      "appearances": 3
     },
     {
       "fullName": "NVIDIA/physicsnemo",
@@ -122,18 +164,32 @@
       "appearances": 2
     },
     {
-      "fullName": "antirez/ds4",
-      "url": "https://github.com/antirez/ds4",
-      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-      "programmingLanguage": "C",
-      "stars": 24949,
-      "forks": 2453,
-      "starsInPeriod": 202,
+      "fullName": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": null,
+      "programmingLanguage": "Python",
+      "stars": 30709,
+      "forks": 3062,
+      "starsInPeriod": 357,
+      "bestRank": 8,
+      "latestRank": 8,
+      "firstSeenAt": "2026-12-20T17:19:20Z",
+      "lastSeenAt": "2026-12-20T17:19:20Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "SnailSploit/Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "programmingLanguage": "Python",
+      "stars": 12818,
+      "forks": 1836,
+      "starsInPeriod": 191,
       "bestRank": 9,
       "latestRank": 9,
-      "firstSeenAt": "2026-12-20T04:57:01Z",
-      "lastSeenAt": "2026-12-20T12:11:35Z",
-      "appearances": 2
+      "firstSeenAt": "2026-12-20T17:19:20Z",
+      "lastSeenAt": "2026-12-20T17:19:20Z",
+      "appearances": 1
     },
     {
       "fullName": "0x4m4/hexstrike-ai",
@@ -150,6 +206,20 @@
       "appearances": 2
     },
     {
+      "fullName": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "programmingLanguage": "TypeScript",
+      "stars": 122771,
+      "forks": 7975,
+      "starsInPeriod": 684,
+      "bestRank": 11,
+      "latestRank": 11,
+      "firstSeenAt": "2026-12-20T04:57:01Z",
+      "lastSeenAt": "2026-12-20T17:19:20Z",
+      "appearances": 3
+    },
+    {
       "fullName": "seemoo-lab/openhaystack",
       "url": "https://github.com/seemoo-lab/openhaystack",
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
@@ -164,18 +234,18 @@
       "appearances": 2
     },
     {
-      "fullName": "immich-app/immich",
-      "url": "https://github.com/immich-app/immich",
-      "description": "High performance self-hosted photo and video management solution.",
+      "fullName": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
       "programmingLanguage": "TypeScript",
-      "stars": 122612,
-      "forks": 7970,
-      "starsInPeriod": 684,
+      "stars": 2631,
+      "forks": 502,
+      "starsInPeriod": 512,
       "bestRank": 12,
       "latestRank": 12,
-      "firstSeenAt": "2026-12-20T04:57:01Z",
-      "lastSeenAt": "2026-12-20T12:11:35Z",
-      "appearances": 2
+      "firstSeenAt": "2026-12-20T17:19:20Z",
+      "lastSeenAt": "2026-12-20T17:19:20Z",
+      "appearances": 1
     },
     {
       "fullName": "google-gemini/gemini-skills",
@@ -192,6 +262,20 @@
       "appearances": 2
     },
     {
+      "fullName": "ZigZagBoi1/V14.00-v14.23-Research",
+      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+      "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+      "programmingLanguage": "Assembly",
+      "stars": 891,
+      "forks": 175,
+      "starsInPeriod": 42,
+      "bestRank": 13,
+      "latestRank": 13,
+      "firstSeenAt": "2026-12-20T17:19:20Z",
+      "lastSeenAt": "2026-12-20T17:19:20Z",
+      "appearances": 1
+    },
+    {
       "fullName": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
@@ -204,6 +288,20 @@
       "firstSeenAt": "2026-12-20T04:57:01Z",
       "lastSeenAt": "2026-12-20T12:11:35Z",
       "appearances": 2
+    },
+    {
+      "fullName": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "programmingLanguage": "Python",
+      "stars": 131052,
+      "forks": 14783,
+      "starsInPeriod": 656,
+      "bestRank": 14,
+      "latestRank": 14,
+      "firstSeenAt": "2026-12-20T17:19:20Z",
+      "lastSeenAt": "2026-12-20T17:19:20Z",
+      "appearances": 1
     }
   ]
 }

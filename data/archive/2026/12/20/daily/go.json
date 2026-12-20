@@ -5,7 +5,7 @@
   "period": "daily",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go",
-  "updatedAt": "2026-12-20T12:12:05Z",
+  "updatedAt": "2026-12-20T17:19:49Z",
   "latestStatus": "complete",
   "latestIssues": [],
   "items": [
@@ -22,6 +22,34 @@
       "firstSeenAt": "2026-12-20T04:57:29Z",
       "lastSeenAt": "2026-12-20T12:12:05Z",
       "appearances": 2
+    },
+    {
+      "fullName": "google-gemini/gemini-api-cli",
+      "url": "https://github.com/google-gemini/gemini-api-cli",
+      "description": "An (experimental) CLI for the Gemini API",
+      "programmingLanguage": "Go",
+      "stars": 5506,
+      "forks": 398,
+      "starsInPeriod": 129,
+      "bestRank": 1,
+      "latestRank": 1,
+      "firstSeenAt": "2026-12-20T17:19:49Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "MHSanaei/3x-ui",
+      "url": "https://github.com/MHSanaei/3x-ui",
+      "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
+      "programmingLanguage": "Go",
+      "stars": 51948,
+      "forks": 13127,
+      "starsInPeriod": 68,
+      "bestRank": 2,
+      "latestRank": 2,
+      "firstSeenAt": "2026-12-20T04:57:29Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 3
     },
     {
       "fullName": "mudler/LocalAI",
@@ -42,28 +70,42 @@
       "url": "https://github.com/betterleaks/betterleaks",
       "description": "Find leaked secrets everywhere.",
       "programmingLanguage": "Go",
-      "stars": 3602,
-      "forks": 272,
-      "starsInPeriod": 95,
+      "stars": 3607,
+      "forks": 275,
+      "starsInPeriod": 41,
+      "bestRank": 3,
+      "latestRank": 7,
+      "firstSeenAt": "2026-12-20T04:57:29Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 3
+    },
+    {
+      "fullName": "meshery/meshery",
+      "url": "https://github.com/meshery/meshery",
+      "description": "Meshery, the cloud native manager",
+      "programmingLanguage": "Go",
+      "stars": 12578,
+      "forks": 4572,
+      "starsInPeriod": 20,
       "bestRank": 3,
       "latestRank": 3,
       "firstSeenAt": "2026-12-20T04:57:29Z",
-      "lastSeenAt": "2026-12-20T12:12:05Z",
-      "appearances": 2
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 3
     },
     {
       "fullName": "Armur-Ai/Pentest-Swarm-AI",
       "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
       "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
       "programmingLanguage": "Go",
-      "stars": 3752,
-      "forks": 742,
-      "starsInPeriod": 126,
+      "stars": 3760,
+      "forks": 743,
+      "starsInPeriod": 23,
       "bestRank": 4,
       "latestRank": 4,
       "firstSeenAt": "2026-12-20T04:57:29Z",
-      "lastSeenAt": "2026-12-20T12:12:05Z",
-      "appearances": 2
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 3
     },
     {
       "fullName": "go-vikunja/vikunja",
@@ -80,6 +122,20 @@
       "appearances": 2
     },
     {
+      "fullName": "zzet/gortex",
+      "url": "https://github.com/zzet/gortex",
+      "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
+      "programmingLanguage": "Go",
+      "stars": 2987,
+      "forks": 357,
+      "starsInPeriod": 12,
+      "bestRank": 5,
+      "latestRank": 5,
+      "firstSeenAt": "2026-12-20T17:19:49Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 1
+    },
+    {
       "fullName": "HuskerMinion/techo5",
       "url": "https://github.com/HuskerMinion/techo5",
       "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
@@ -92,6 +148,20 @@
       "firstSeenAt": "2026-12-20T04:57:29Z",
       "lastSeenAt": "2026-12-20T12:12:05Z",
       "appearances": 2
+    },
+    {
+      "fullName": "aldinokemal/go-whatsapp-web-multidevice",
+      "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
+      "description": "GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
+      "programmingLanguage": "Go",
+      "stars": 5295,
+      "forks": 1296,
+      "starsInPeriod": 19,
+      "bestRank": 6,
+      "latestRank": 6,
+      "firstSeenAt": "2026-12-20T17:19:49Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 1
     },
     {
       "fullName": "agentscope-ai/AgentTeams",
@@ -122,6 +192,20 @@
       "appearances": 2
     },
     {
+      "fullName": "dagucloud/dagu",
+      "url": "https://github.com/dagucloud/dagu",
+      "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
+      "programmingLanguage": "Go",
+      "stars": 4869,
+      "forks": 485,
+      "starsInPeriod": 8,
+      "bestRank": 8,
+      "latestRank": 8,
+      "firstSeenAt": "2026-12-20T17:19:49Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 1
+    },
+    {
       "fullName": "eugenioenko/ttt",
       "url": "https://github.com/eugenioenko/ttt",
       "description": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.",
@@ -134,6 +218,20 @@
       "firstSeenAt": "2026-12-20T04:57:29Z",
       "lastSeenAt": "2026-12-20T12:12:05Z",
       "appearances": 2
+    },
+    {
+      "fullName": "strelov1/freehire",
+      "url": "https://github.com/strelov1/freehire",
+      "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
+      "programmingLanguage": "Go",
+      "stars": 4070,
+      "forks": 436,
+      "starsInPeriod": 12,
+      "bestRank": 9,
+      "latestRank": 9,
+      "firstSeenAt": "2026-12-20T17:19:49Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 1
     },
     {
       "fullName": "vxcontrol/pentagi",
@@ -150,18 +248,32 @@
       "appearances": 2
     },
     {
-      "fullName": "meshery/meshery",
-      "url": "https://github.com/meshery/meshery",
-      "description": "Meshery, the cloud native manager",
+      "fullName": "cockroachdb/cockroach",
+      "url": "https://github.com/cockroachdb/cockroach",
+      "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
       "programmingLanguage": "Go",
-      "stars": 12569,
-      "forks": 4560,
-      "starsInPeriod": 16,
+      "stars": 32692,
+      "forks": 4201,
+      "starsInPeriod": 8,
+      "bestRank": 10,
+      "latestRank": 10,
+      "firstSeenAt": "2026-12-20T17:19:49Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "NoFxAiOS/nofx",
+      "url": "https://github.com/NoFxAiOS/nofx",
+      "description": "Your AI trading terminal assistant for US stocks, commodities, forex, and crypto.",
+      "programmingLanguage": "Go",
+      "stars": 13450,
+      "forks": 3082,
+      "starsInPeriod": 9,
       "bestRank": 11,
       "latestRank": 11,
-      "firstSeenAt": "2026-12-20T04:57:29Z",
-      "lastSeenAt": "2026-12-20T12:12:05Z",
-      "appearances": 2
+      "firstSeenAt": "2026-12-20T17:19:49Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 1
     },
     {
       "fullName": "JuliusBrussee/caveman",
@@ -178,6 +290,20 @@
       "appearances": 2
     },
     {
+      "fullName": "Silo-Server/silo-server",
+      "url": "https://github.com/Silo-Server/silo-server",
+      "description": "Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.",
+      "programmingLanguage": "Go",
+      "stars": 1472,
+      "forks": 148,
+      "starsInPeriod": 19,
+      "bestRank": 12,
+      "latestRank": 12,
+      "firstSeenAt": "2026-12-20T17:19:49Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 1
+    },
+    {
       "fullName": "yetone/magpie",
       "url": "https://github.com/yetone/magpie",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
@@ -190,6 +316,20 @@
       "firstSeenAt": "2026-12-20T04:57:29Z",
       "lastSeenAt": "2026-12-20T12:12:05Z",
       "appearances": 2
+    },
+    {
+      "fullName": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "programmingLanguage": "Go",
+      "stars": 190849,
+      "forks": 19744,
+      "starsInPeriod": 147,
+      "bestRank": 13,
+      "latestRank": 13,
+      "firstSeenAt": "2026-12-20T17:19:49Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 1
     },
     {
       "fullName": "gofiber/fiber",
@@ -206,18 +346,32 @@
       "appearances": 2
     },
     {
-      "fullName": "MHSanaei/3x-ui",
-      "url": "https://github.com/MHSanaei/3x-ui",
-      "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
+      "fullName": "milvus-io/milvus",
+      "url": "https://github.com/milvus-io/milvus",
+      "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
       "programmingLanguage": "Go",
-      "stars": 51930,
-      "forks": 13119,
-      "starsInPeriod": 63,
+      "stars": 46916,
+      "forks": 4381,
+      "starsInPeriod": 8,
+      "bestRank": 14,
+      "latestRank": 14,
+      "firstSeenAt": "2026-12-20T17:19:49Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "SagerNet/sing-box",
+      "url": "https://github.com/SagerNet/sing-box",
+      "description": "The universal proxy platform",
+      "programmingLanguage": "Go",
+      "stars": 41125,
+      "forks": 5126,
+      "starsInPeriod": 51,
       "bestRank": 15,
       "latestRank": 15,
-      "firstSeenAt": "2026-12-20T04:57:29Z",
-      "lastSeenAt": "2026-12-20T12:12:05Z",
-      "appearances": 2
+      "firstSeenAt": "2026-12-20T17:19:49Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 1
     },
     {
       "fullName": "chu0119/Pojun",
@@ -234,6 +388,20 @@
       "appearances": 2
     },
     {
+      "fullName": "micro-editor/micro",
+      "url": "https://github.com/micro-editor/micro",
+      "description": "A modern and intuitive terminal-based text editor",
+      "programmingLanguage": "Go",
+      "stars": 30134,
+      "forks": 1426,
+      "starsInPeriod": 3,
+      "bestRank": 16,
+      "latestRank": 16,
+      "firstSeenAt": "2026-12-20T17:19:49Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 1
+    },
+    {
       "fullName": "skydive-project/skydive",
       "url": "https://github.com/skydive-project/skydive",
       "description": "An open source real-time network topology and protocols analyzer",
@@ -246,6 +414,20 @@
       "firstSeenAt": "2026-12-20T04:57:29Z",
       "lastSeenAt": "2026-12-20T12:12:05Z",
       "appearances": 2
+    },
+    {
+      "fullName": "qier222/YesPlayMusic",
+      "url": "https://github.com/qier222/YesPlayMusic",
+      "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
+      "programmingLanguage": "Go",
+      "stars": 34119,
+      "forks": 4687,
+      "starsInPeriod": 17,
+      "bestRank": 17,
+      "latestRank": 17,
+      "firstSeenAt": "2026-12-20T17:19:49Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 1
     },
     {
       "fullName": "QuantumNous/new-api",
@@ -262,6 +444,20 @@
       "appearances": 2
     },
     {
+      "fullName": "Azure/AgentBaker",
+      "url": "https://github.com/Azure/AgentBaker",
+      "description": "Agent Baker is aiming to provide a centralized, portable k8s agent node provisioning lib as well as rich support on different OS image with optimized k8s binaries.",
+      "programmingLanguage": "Go",
+      "stars": 163,
+      "forks": 285,
+      "starsInPeriod": 0,
+      "bestRank": 18,
+      "latestRank": 18,
+      "firstSeenAt": "2026-12-20T17:19:49Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 1
+    },
+    {
       "fullName": "seaweedfs/seaweedfs",
       "url": "https://github.com/seaweedfs/seaweedfs",
       "description": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
@@ -274,6 +470,20 @@
       "firstSeenAt": "2026-12-20T04:57:29Z",
       "lastSeenAt": "2026-12-20T12:12:05Z",
       "appearances": 2
+    },
+    {
+      "fullName": "navidrome/navidrome",
+      "url": "https://github.com/navidrome/navidrome",
+      "description": "🎧 Your Personal Streaming Service",
+      "programmingLanguage": "Go",
+      "stars": 25441,
+      "forks": 1911,
+      "starsInPeriod": 20,
+      "bestRank": 19,
+      "latestRank": 19,
+      "firstSeenAt": "2026-12-20T17:19:49Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 1
     },
     {
       "fullName": "dagger/dagger",
@@ -290,6 +500,20 @@
       "appearances": 2
     },
     {
+      "fullName": "Azure/azure-dev",
+      "url": "https://github.com/Azure/azure-dev",
+      "description": "A developer CLI for working with Azure resources to build and deploy AI applications. Commands map to key workflow stages: code, build, deploy, and monitor.",
+      "programmingLanguage": "Go",
+      "stars": 577,
+      "forks": 404,
+      "starsInPeriod": 0,
+      "bestRank": 20,
+      "latestRank": 20,
+      "firstSeenAt": "2026-12-20T17:19:49Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 1
+    },
+    {
       "fullName": "woodpecker-ci/woodpecker",
       "url": "https://github.com/woodpecker-ci/woodpecker",
       "description": "Woodpecker is a simple, yet powerful CI/CD engine with great extensibility.",
@@ -304,6 +528,20 @@
       "appearances": 2
     },
     {
+      "fullName": "gohugoio/hugo",
+      "url": "https://github.com/gohugoio/hugo",
+      "description": "The world’s fastest framework for building websites.",
+      "programmingLanguage": "Go",
+      "stars": 90786,
+      "forks": 8537,
+      "starsInPeriod": 11,
+      "bestRank": 21,
+      "latestRank": 21,
+      "firstSeenAt": "2026-12-20T17:19:49Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 1
+    },
+    {
       "fullName": "black-ant/Ant-Browser",
       "url": "https://github.com/black-ant/Ant-Browser",
       "description": "指纹浏览器",
@@ -316,6 +554,20 @@
       "firstSeenAt": "2026-12-20T04:57:29Z",
       "lastSeenAt": "2026-12-20T12:12:05Z",
       "appearances": 2
+    },
+    {
+      "fullName": "erigontech/erigon",
+      "url": "https://github.com/erigontech/erigon",
+      "description": "Ethereum implementation on the efficiency frontier",
+      "programmingLanguage": "Go",
+      "stars": 3631,
+      "forks": 1610,
+      "starsInPeriod": 2,
+      "bestRank": 22,
+      "latestRank": 22,
+      "firstSeenAt": "2026-12-20T17:19:49Z",
+      "lastSeenAt": "2026-12-20T17:19:49Z",
+      "appearances": 1
     }
   ]
 }

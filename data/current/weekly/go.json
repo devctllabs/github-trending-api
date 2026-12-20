@@ -4,29 +4,29 @@
   "period": "weekly",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go?since=weekly",
-  "observedAt": "2026-12-20T12:12:08Z",
+  "observedAt": "2026-12-20T17:19:52Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
+      "fullName": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "programmingLanguage": "Go",
+      "stars": 5543,
+      "forks": 518,
+      "starsInPeriod": 1794
+    },
+    {
+      "rank": 2,
       "fullName": "aquasecurity/trivy",
       "url": "https://github.com/aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "programmingLanguage": "Go",
-      "stars": 41228,
-      "forks": 1104,
+      "stars": 41237,
+      "forks": 1103,
       "starsInPeriod": 1063
-    },
-    {
-      "rank": 2,
-      "fullName": "HelixDB/helix-foundry",
-      "url": "https://github.com/HelixDB/helix-foundry",
-      "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
-      "programmingLanguage": "Go",
-      "stars": 2730,
-      "forks": 371,
-      "starsInPeriod": 202
     },
     {
       "rank": 3,
@@ -35,48 +35,48 @@
       "description": "⚡️ Express inspired web framework written in Go",
       "programmingLanguage": "Go",
       "stars": 41114,
-      "forks": 2258,
+      "forks": 2257,
       "starsInPeriod": 744
     },
     {
       "rank": 4,
-      "fullName": "abhinavxd/libredesk",
-      "url": "https://github.com/abhinavxd/libredesk",
-      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "fullName": "HelixDB/helix-foundry",
+      "url": "https://github.com/HelixDB/helix-foundry",
+      "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
       "programmingLanguage": "Go",
-      "stars": 5494,
-      "forks": 513,
-      "starsInPeriod": 1794
+      "stars": 2732,
+      "forks": 371,
+      "starsInPeriod": 202
     },
     {
       "rank": 5,
-      "fullName": "weave-os/router",
-      "url": "https://github.com/weave-os/router",
-      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-      "programmingLanguage": "Go",
-      "stars": 6523,
-      "forks": 337,
-      "starsInPeriod": 340
-    },
-    {
-      "rank": 6,
       "fullName": "sundowndev/phoneinfoga",
       "url": "https://github.com/sundowndev/phoneinfoga",
       "description": "Information gathering framework for phone numbers",
       "programmingLanguage": "Go",
-      "stars": 19030,
-      "forks": 6621,
+      "stars": 19036,
+      "forks": 6625,
       "starsInPeriod": 175
     },
     {
-      "rank": 7,
-      "fullName": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "rank": 6,
+      "fullName": "Armur-Ai/Pentest-Swarm-AI",
+      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
       "programmingLanguage": "Go",
-      "stars": 47214,
-      "forks": 16998,
-      "starsInPeriod": 7935
+      "stars": 3760,
+      "forks": 743,
+      "starsInPeriod": 213
+    },
+    {
+      "rank": 7,
+      "fullName": "milvus-io/milvus",
+      "url": "https://github.com/milvus-io/milvus",
+      "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
+      "programmingLanguage": "Go",
+      "stars": 46916,
+      "forks": 4381,
+      "starsInPeriod": 71
     },
     {
       "rank": 8,
@@ -84,49 +84,49 @@
       "url": "https://github.com/vshulcz/deja-vu",
       "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.",
       "programmingLanguage": "Go",
-      "stars": 1956,
+      "stars": 1958,
       "forks": 286,
       "starsInPeriod": 148
     },
     {
       "rank": 9,
-      "fullName": "d2lang/d2",
-      "url": "https://github.com/d2lang/d2",
-      "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
-      "programmingLanguage": "Go",
-      "stars": 26262,
-      "forks": 818,
-      "starsInPeriod": 156
-    },
-    {
-      "rank": 10,
-      "fullName": "aldinokemal/go-whatsapp-web-multidevice",
-      "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
-      "description": "GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
-      "programmingLanguage": "Go",
-      "stars": 5287,
-      "forks": 1296,
-      "starsInPeriod": 87
-    },
-    {
-      "rank": 11,
       "fullName": "betterleaks/betterleaks",
       "url": "https://github.com/betterleaks/betterleaks",
       "description": "Find leaked secrets everywhere.",
       "programmingLanguage": "Go",
-      "stars": 3602,
-      "forks": 272,
+      "stars": 3607,
+      "forks": 275,
       "starsInPeriod": 265
     },
     {
-      "rank": 12,
-      "fullName": "pocket-id/pocket-id",
-      "url": "https://github.com/pocket-id/pocket-id",
-      "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
+      "rank": 10,
+      "fullName": "d2lang/d2",
+      "url": "https://github.com/d2lang/d2",
+      "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
       "programmingLanguage": "Go",
-      "stars": 11092,
-      "forks": 388,
-      "starsInPeriod": 238
+      "stars": 26264,
+      "forks": 818,
+      "starsInPeriod": 156
+    },
+    {
+      "rank": 11,
+      "fullName": "aldinokemal/go-whatsapp-web-multidevice",
+      "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
+      "description": "GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
+      "programmingLanguage": "Go",
+      "stars": 5295,
+      "forks": 1296,
+      "starsInPeriod": 87
+    },
+    {
+      "rank": 12,
+      "fullName": "netbirdio/netbird",
+      "url": "https://github.com/netbirdio/netbird",
+      "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
+      "programmingLanguage": "Go",
+      "stars": 31950,
+      "forks": 1955,
+      "starsInPeriod": 215
     },
     {
       "rank": 13,
@@ -134,79 +134,89 @@
       "url": "https://github.com/superplanehq/superplane",
       "description": "Open Source workflow engine for building your own software factory.",
       "programmingLanguage": "Go",
-      "stars": 10609,
+      "stars": 10611,
       "forks": 760,
       "starsInPeriod": 197
     },
     {
       "rank": 14,
-      "fullName": "Armur-Ai/Pentest-Swarm-AI",
-      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
-      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
-      "programmingLanguage": "Go",
-      "stars": 3752,
-      "forks": 742,
-      "starsInPeriod": 213
-    },
-    {
-      "rank": 15,
-      "fullName": "charmbracelet/crush",
-      "url": "https://github.com/charmbracelet/crush",
-      "description": "Glamourous agentic coding for all 💘",
-      "programmingLanguage": "Go",
-      "stars": 29788,
-      "forks": 2437,
-      "starsInPeriod": 198
-    },
-    {
-      "rank": 16,
-      "fullName": "netbirdio/netbird",
-      "url": "https://github.com/netbirdio/netbird",
-      "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
-      "programmingLanguage": "Go",
-      "stars": 31942,
-      "forks": 1955,
-      "starsInPeriod": 215
-    },
-    {
-      "rank": 17,
       "fullName": "vllm-project/semantic-router",
       "url": "https://github.com/vllm-project/semantic-router",
       "description": "An open, programmable decision layer for models and compute.",
       "programmingLanguage": "Go",
-      "stars": 6797,
-      "forks": 1250,
+      "stars": 6800,
+      "forks": 1251,
       "starsInPeriod": 93
     },
     {
-      "rank": 18,
-      "fullName": "GoogleCloudPlatform/scion",
-      "url": "https://github.com/GoogleCloudPlatform/scion",
-      "description": null,
+      "rank": 15,
+      "fullName": "HuskerMinion/techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
       "programmingLanguage": "Go",
-      "stars": 2237,
-      "forks": 327,
-      "starsInPeriod": 43
+      "stars": 1436,
+      "forks": 217,
+      "starsInPeriod": 291
+    },
+    {
+      "rank": 16,
+      "fullName": "pocket-id/pocket-id",
+      "url": "https://github.com/pocket-id/pocket-id",
+      "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
+      "programmingLanguage": "Go",
+      "stars": 11096,
+      "forks": 388,
+      "starsInPeriod": 238
+    },
+    {
+      "rank": 17,
+      "fullName": "mudler/LocalAI",
+      "url": "https://github.com/mudler/LocalAI",
+      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+      "programmingLanguage": "Go",
+      "stars": 51008,
+      "forks": 4714,
+      "starsInPeriod": 169
+    },
+    {
+      "rank": 18,
+      "fullName": "argoproj/argo-workflows",
+      "url": "https://github.com/argoproj/argo-workflows",
+      "description": "Workflow Engine for Kubernetes",
+      "programmingLanguage": "Go",
+      "stars": 17169,
+      "forks": 3783,
+      "starsInPeriod": 21
     },
     {
       "rank": 19,
-      "fullName": "mostlygeek/llama-swap",
-      "url": "https://github.com/mostlygeek/llama-swap",
-      "description": "Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don't have it, you probably don't need it.",
+      "fullName": "dagucloud/dagu",
+      "url": "https://github.com/dagucloud/dagu",
+      "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
       "programmingLanguage": "Go",
-      "stars": 6549,
-      "forks": 606,
-      "starsInPeriod": 83
+      "stars": 4869,
+      "forks": 485,
+      "starsInPeriod": 58
     },
     {
       "rank": 20,
-      "fullName": "jaegertracing/jaeger",
-      "url": "https://github.com/jaegertracing/jaeger",
-      "description": "CNCF Jaeger, a Distributed Tracing Platform",
+      "fullName": "getopenpost/openpost",
+      "url": "https://github.com/getopenpost/openpost",
+      "description": "Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted.",
       "programmingLanguage": "Go",
-      "stars": 23537,
-      "forks": 3378,
-      "starsInPeriod": 39
+      "stars": 1202,
+      "forks": 175,
+      "starsInPeriod": 141
+    },
+    {
+      "rank": 21,
+      "fullName": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "programmingLanguage": "Go",
+      "stars": 190849,
+      "forks": 19744,
+      "starsInPeriod": 980
     }
   ]
 }

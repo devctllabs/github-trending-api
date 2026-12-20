@@ -4,13 +4,13 @@
     <title>GitHub Trending — daily — rust</title>
     <link>https://github.com/trending/rust</link>
     <description>GitHub Trending — daily — rust</description>
-    <lastBuildDate>Sun, 20 Dec 2026 12:11:55 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 17:19:40 GMT</lastBuildDate>
     <ght:schemaVersion>1</ght:schemaVersion>
     <ght:kind>daily-rollup</ght:kind>
     <ght:date>2026-12-20</ght:date>
     <ght:period>daily</ght:period>
     <ght:language>rust</ght:language>
-    <ght:updatedAt>2026-12-20T12:11:55Z</ght:updatedAt>
+    <ght:updatedAt>2026-12-20T17:19:40Z</ght:updatedAt>
     <ght:latestStatus>complete</ght:latestStatus>
     <ght:latestIssues />
     <item>
@@ -20,14 +20,30 @@
       <guid isPermaLink="true">https://github.com/fastrepl/anarlog</guid>
       <pubDate>Sun, 20 Dec 2026 04:57:19 GMT</pubDate>
       <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>11345</ght:stars>
-      <ght:forks>914</ght:forks>
+      <ght:stars>11503</ght:stars>
+      <ght:forks>920</ght:forks>
       <ght:starsInPeriod>532</ght:starsInPeriod>
       <ght:bestRank>1</ght:bestRank>
-      <ght:latestRank>1</ght:latestRank>
+      <ght:latestRank>2</ght:latestRank>
       <ght:firstSeenAt>2026-12-20T04:57:19Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-20T12:11:55Z</ght:lastSeenAt>
-      <ght:appearances>2</ght:appearances>
+      <ght:lastSeenAt>2026-12-20T17:19:40Z</ght:lastSeenAt>
+      <ght:appearances>3</ght:appearances>
+    </item>
+    <item>
+      <title>1jehuang/jcode</title>
+      <link>https://github.com/1jehuang/jcode</link>
+      <description>High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</description>
+      <guid isPermaLink="true">https://github.com/1jehuang/jcode</guid>
+      <pubDate>Sun, 20 Dec 2026 17:19:40 GMT</pubDate>
+      <ght:programmingLanguage>Rust</ght:programmingLanguage>
+      <ght:stars>22943</ght:stars>
+      <ght:forks>2712</ght:forks>
+      <ght:starsInPeriod>180</ght:starsInPeriod>
+      <ght:bestRank>1</ght:bestRank>
+      <ght:latestRank>1</ght:latestRank>
+      <ght:firstSeenAt>2026-12-20T17:19:40Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-20T17:19:40Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
     </item>
     <item>
       <title>anomalyco/opencode</title>
@@ -46,36 +62,52 @@
       <ght:appearances>2</ght:appearances>
     </item>
     <item>
-      <title>cube-js/cube</title>
-      <link>https://github.com/cube-js/cube</link>
-      <description>📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics</description>
-      <guid isPermaLink="true">https://github.com/cube-js/cube</guid>
-      <pubDate>Sun, 20 Dec 2026 04:57:19 GMT</pubDate>
-      <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>21645</ght:stars>
-      <ght:forks>2262</ght:forks>
-      <ght:starsInPeriod>144</ght:starsInPeriod>
-      <ght:bestRank>3</ght:bestRank>
-      <ght:latestRank>3</ght:latestRank>
-      <ght:firstSeenAt>2026-12-20T04:57:19Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-20T12:11:55Z</ght:lastSeenAt>
-      <ght:appearances>2</ght:appearances>
-    </item>
-    <item>
       <title>ardia-browser/ardia</title>
       <link>https://github.com/ardia-browser/ardia</link>
       <description>Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS &amp; Android.</description>
       <guid isPermaLink="true">https://github.com/ardia-browser/ardia</guid>
       <pubDate>Sun, 20 Dec 2026 04:57:19 GMT</pubDate>
       <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>4989</ght:stars>
-      <ght:forks>649</ght:forks>
-      <ght:starsInPeriod>130</ght:starsInPeriod>
+      <ght:stars>5051</ght:stars>
+      <ght:forks>659</ght:forks>
+      <ght:starsInPeriod>177</ght:starsInPeriod>
+      <ght:bestRank>3</ght:bestRank>
+      <ght:latestRank>3</ght:latestRank>
+      <ght:firstSeenAt>2026-12-20T04:57:19Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-20T17:19:40Z</ght:lastSeenAt>
+      <ght:appearances>3</ght:appearances>
+    </item>
+    <item>
+      <title>cube-js/cube</title>
+      <link>https://github.com/cube-js/cube</link>
+      <description>📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics</description>
+      <guid isPermaLink="true">https://github.com/cube-js/cube</guid>
+      <pubDate>Sun, 20 Dec 2026 04:57:19 GMT</pubDate>
+      <ght:programmingLanguage>Rust</ght:programmingLanguage>
+      <ght:stars>21655</ght:stars>
+      <ght:forks>2262</ght:forks>
+      <ght:starsInPeriod>61</ght:starsInPeriod>
+      <ght:bestRank>3</ght:bestRank>
+      <ght:latestRank>5</ght:latestRank>
+      <ght:firstSeenAt>2026-12-20T04:57:19Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-20T17:19:40Z</ght:lastSeenAt>
+      <ght:appearances>3</ght:appearances>
+    </item>
+    <item>
+      <title>oven-sh/bun</title>
+      <link>https://github.com/oven-sh/bun</link>
+      <description>Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one</description>
+      <guid isPermaLink="true">https://github.com/oven-sh/bun</guid>
+      <pubDate>Sun, 20 Dec 2026 17:19:40 GMT</pubDate>
+      <ght:programmingLanguage>Rust</ght:programmingLanguage>
+      <ght:stars>97460</ght:stars>
+      <ght:forks>5257</ght:forks>
+      <ght:starsInPeriod>62</ght:starsInPeriod>
       <ght:bestRank>4</ght:bestRank>
       <ght:latestRank>4</ght:latestRank>
-      <ght:firstSeenAt>2026-12-20T04:57:19Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-20T12:11:55Z</ght:lastSeenAt>
-      <ght:appearances>2</ght:appearances>
+      <ght:firstSeenAt>2026-12-20T17:19:40Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-20T17:19:40Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
     </item>
     <item>
       <title>longbridge/nsh</title>
@@ -100,14 +132,30 @@
       <guid isPermaLink="true">https://github.com/degenview/degenview</guid>
       <pubDate>Sun, 20 Dec 2026 04:57:19 GMT</pubDate>
       <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>578</ght:stars>
+      <ght:stars>596</ght:stars>
       <ght:forks>145</ght:forks>
+      <ght:starsInPeriod>38</ght:starsInPeriod>
+      <ght:bestRank>6</ght:bestRank>
+      <ght:latestRank>9</ght:latestRank>
+      <ght:firstSeenAt>2026-12-20T04:57:19Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-20T17:19:40Z</ght:lastSeenAt>
+      <ght:appearances>3</ght:appearances>
+    </item>
+    <item>
+      <title>PrimeIntellect-ai/prime-agent</title>
+      <link>https://github.com/PrimeIntellect-ai/prime-agent</link>
+      <description>A self-improving RLM agent for coding workflows and long-running autonomous tasks.</description>
+      <guid isPermaLink="true">https://github.com/PrimeIntellect-ai/prime-agent</guid>
+      <pubDate>Sun, 20 Dec 2026 17:19:40 GMT</pubDate>
+      <ght:programmingLanguage>Rust</ght:programmingLanguage>
+      <ght:stars>23232</ght:stars>
+      <ght:forks>2547</ght:forks>
       <ght:starsInPeriod>44</ght:starsInPeriod>
       <ght:bestRank>6</ght:bestRank>
       <ght:latestRank>6</ght:latestRank>
-      <ght:firstSeenAt>2026-12-20T04:57:19Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-20T12:11:55Z</ght:lastSeenAt>
-      <ght:appearances>2</ght:appearances>
+      <ght:firstSeenAt>2026-12-20T17:19:40Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-20T17:19:40Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
     </item>
     <item>
       <title>FortoGraphy/prism-download-manager</title>
@@ -126,6 +174,22 @@
       <ght:appearances>2</ght:appearances>
     </item>
     <item>
+      <title>shadijhade/glint</title>
+      <link>https://github.com/shadijhade/glint</link>
+      <description>A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.</description>
+      <guid isPermaLink="true">https://github.com/shadijhade/glint</guid>
+      <pubDate>Sun, 20 Dec 2026 17:19:40 GMT</pubDate>
+      <ght:programmingLanguage>Rust</ght:programmingLanguage>
+      <ght:stars>355</ght:stars>
+      <ght:forks>28</ght:forks>
+      <ght:starsInPeriod>73</ght:starsInPeriod>
+      <ght:bestRank>7</ght:bestRank>
+      <ght:latestRank>7</ght:latestRank>
+      <ght:firstSeenAt>2026-12-20T17:19:40Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-20T17:19:40Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
       <title>huggingface/tokenizers</title>
       <link>https://github.com/huggingface/tokenizers</link>
       <description>💥 Fast State-of-the-Art Tokenizers optimized for Research and Production</description>
@@ -140,6 +204,22 @@
       <ght:firstSeenAt>2026-12-20T04:57:19Z</ght:firstSeenAt>
       <ght:lastSeenAt>2026-12-20T12:11:55Z</ght:lastSeenAt>
       <ght:appearances>2</ght:appearances>
+    </item>
+    <item>
+      <title>DayuanJiang/PecoFence</title>
+      <link>https://github.com/DayuanJiang/PecoFence</link>
+      <description>A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.</description>
+      <guid isPermaLink="true">https://github.com/DayuanJiang/PecoFence</guid>
+      <pubDate>Sun, 20 Dec 2026 17:19:40 GMT</pubDate>
+      <ght:programmingLanguage>Rust</ght:programmingLanguage>
+      <ght:stars>1625</ght:stars>
+      <ght:forks>111</ght:forks>
+      <ght:starsInPeriod>36</ght:starsInPeriod>
+      <ght:bestRank>8</ght:bestRank>
+      <ght:latestRank>8</ght:latestRank>
+      <ght:firstSeenAt>2026-12-20T17:19:40Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-20T17:19:40Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
     </item>
     <item>
       <title>GyulyVGC/sniffnet</title>

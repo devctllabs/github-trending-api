@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "javascript",
   "sourceUrl": "https://github.com/trending/javascript",
-  "observedAt": "2026-12-20T12:12:15Z",
+  "observedAt": "2026-12-20T17:19:59Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,69 +14,69 @@
       "url": "https://github.com/HiveForensics-AI/knolo-core",
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "programmingLanguage": "JavaScript",
-      "stars": 600,
-      "forks": 297,
+      "stars": 682,
+      "forks": 302,
       "starsInPeriod": 326
     },
     {
       "rank": 2,
-      "fullName": "Leonxlnx/taste-skill",
-      "url": "https://github.com/Leonxlnx/taste-skill",
-      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "fullName": "maillab/cloud-mail",
+      "url": "https://github.com/maillab/cloud-mail",
+      "description": "An all-in-one email service platform powered by Cloudflare | 基于 Cloudflare 的一站式邮箱服务平台 | Cloudflare Email 邮箱 Mail",
       "programmingLanguage": "JavaScript",
-      "stars": 131499,
-      "forks": 8938,
-      "starsInPeriod": 386
+      "stars": 17123,
+      "forks": 25326,
+      "starsInPeriod": 40
     },
     {
       "rank": 3,
-      "fullName": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "programmingLanguage": "JavaScript",
-      "stars": 12352,
-      "forks": 1452,
-      "starsInPeriod": 355
-    },
-    {
-      "rank": 4,
-      "fullName": "nodejs/node",
-      "url": "https://github.com/nodejs/node",
-      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-      "programmingLanguage": "JavaScript",
-      "stars": 122631,
-      "forks": 37547,
-      "starsInPeriod": 45
-    },
-    {
-      "rank": 5,
-      "fullName": "Neet-Nestor/Telegram-Media-Downloader",
-      "url": "https://github.com/Neet-Nestor/Telegram-Media-Downloader",
-      "description": "A script allowing you to download images and videos from Telegram web even if the group restricts downloading.",
-      "programmingLanguage": "JavaScript",
-      "stars": 7126,
-      "forks": 692,
-      "starsInPeriod": 17
-    },
-    {
-      "rank": 6,
       "fullName": "Javis603/token-monitor",
       "url": "https://github.com/Javis603/token-monitor",
       "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 57+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
       "programmingLanguage": "JavaScript",
-      "stars": 4778,
-      "forks": 455,
+      "stars": 4792,
+      "forks": 456,
       "starsInPeriod": 79
     },
     {
-      "rank": 7,
-      "fullName": "chinese-poetry/chinese-poetry",
-      "url": "https://github.com/chinese-poetry/chinese-poetry",
-      "description": "The most comprehensive database of Chinese poetry 🧶最全中华古诗词数据库, 唐宋两朝近一万四千古诗人, 接近5.5万首唐诗加26万宋诗. 两宋时期1564位词人，21050首词。",
+      "rank": 4,
+      "fullName": "twbs/bootstrap",
+      "url": "https://github.com/twbs/bootstrap",
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "programmingLanguage": "JavaScript",
-      "stars": 54889,
-      "forks": 11054,
-      "starsInPeriod": 20
+      "stars": 175220,
+      "forks": 78684,
+      "starsInPeriod": 12
+    },
+    {
+      "rank": 5,
+      "fullName": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "programmingLanguage": "JavaScript",
+      "stars": 325600,
+      "forks": 47600,
+      "starsInPeriod": 586
+    },
+    {
+      "rank": 6,
+      "fullName": "node-red/node-red",
+      "url": "https://github.com/node-red/node-red",
+      "description": "Low-code programming for event-driven applications",
+      "programmingLanguage": "JavaScript",
+      "stars": 23997,
+      "forks": 4008,
+      "starsInPeriod": 6
+    },
+    {
+      "rank": 7,
+      "fullName": "aston314/hongguo-tv-releases",
+      "url": "https://github.com/aston314/hongguo-tv-releases",
+      "description": "红果短剧 Android TV 及webOS、Mac、Windows 、Linux正式安装包、版本信息与更新说明 Android TV,webOS,Mac,Windows,Linux app for Hongguo short dramas.",
+      "programmingLanguage": "JavaScript",
+      "stars": 2185,
+      "forks": 152,
+      "starsInPeriod": 23
     },
     {
       "rank": 8,
@@ -84,19 +84,9 @@
       "url": "https://github.com/helloyanis/age-verification-bypass",
       "description": "Extension to bypass age verification on some websites",
       "programmingLanguage": "JavaScript",
-      "stars": 1818,
-      "forks": 61,
+      "stars": 1822,
+      "forks": 62,
       "starsInPeriod": 87
-    },
-    {
-      "rank": 9,
-      "fullName": "asgeirtj/system_prompts_leaks",
-      "url": "https://github.com/asgeirtj/system_prompts_leaks",
-      "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
-      "programmingLanguage": "Python",
-      "stars": 74941,
-      "forks": 12217,
-      "starsInPeriod": 47
     }
   ]
 }
