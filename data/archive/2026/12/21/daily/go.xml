@@ -1,0 +1,369 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:ght="urn:github-trending:v1" version="2.0">
+  <channel>
+    <title>GitHub Trending — daily — go</title>
+    <link>https://github.com/trending/go</link>
+    <description>GitHub Trending — daily — go</description>
+    <lastBuildDate>Mon, 21 Dec 2026 05:37:18 GMT</lastBuildDate>
+    <ght:schemaVersion>1</ght:schemaVersion>
+    <ght:kind>daily-rollup</ght:kind>
+    <ght:date>2026-12-21</ght:date>
+    <ght:period>daily</ght:period>
+    <ght:language>go</ght:language>
+    <ght:updatedAt>2026-12-21T05:37:18Z</ght:updatedAt>
+    <ght:latestStatus>complete</ght:latestStatus>
+    <ght:latestIssues />
+    <item>
+      <title>google-gemini/gemini-api-cli</title>
+      <link>https://github.com/google-gemini/gemini-api-cli</link>
+      <description>An (experimental) CLI for the Gemini API</description>
+      <guid isPermaLink="true">https://github.com/google-gemini/gemini-api-cli</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>5548</ght:stars>
+      <ght:forks>400</ght:forks>
+      <ght:starsInPeriod>120</ght:starsInPeriod>
+      <ght:bestRank>1</ght:bestRank>
+      <ght:latestRank>1</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>MHSanaei/3x-ui</title>
+      <link>https://github.com/MHSanaei/3x-ui</link>
+      <description>Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)</description>
+      <guid isPermaLink="true">https://github.com/MHSanaei/3x-ui</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>51967</ght:stars>
+      <ght:forks>13131</ght:forks>
+      <ght:starsInPeriod>66</ght:starsInPeriod>
+      <ght:bestRank>2</ght:bestRank>
+      <ght:latestRank>2</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>meshery/meshery</title>
+      <link>https://github.com/meshery/meshery</link>
+      <description>Meshery, the cloud native manager</description>
+      <guid isPermaLink="true">https://github.com/meshery/meshery</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>12600</ght:stars>
+      <ght:forks>4582</ght:forks>
+      <ght:starsInPeriod>20</ght:starsInPeriod>
+      <ght:bestRank>3</ght:bestRank>
+      <ght:latestRank>3</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>Armur-Ai/Pentest-Swarm-AI</title>
+      <link>https://github.com/Armur-Ai/Pentest-Swarm-AI</link>
+      <description>Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.</description>
+      <guid isPermaLink="true">https://github.com/Armur-Ai/Pentest-Swarm-AI</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>3770</ght:stars>
+      <ght:forks>746</ght:forks>
+      <ght:starsInPeriod>22</ght:starsInPeriod>
+      <ght:bestRank>4</ght:bestRank>
+      <ght:latestRank>4</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>zzet/gortex</title>
+      <link>https://github.com/zzet/gortex</link>
+      <description>Fast code graph for AI coding agents in one signed binary. One local daemon serves Claude Code, Codex, Cursor and 18 more agents at once, across every repo and worktree: exact source, callers and blast radius in one call, 27–94× fewer tokens than grep + read. 258 languages. MCP + CLI. 100% local.</description>
+      <guid isPermaLink="true">https://github.com/zzet/gortex</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>2996</ght:stars>
+      <ght:forks>357</ght:forks>
+      <ght:starsInPeriod>13</ght:starsInPeriod>
+      <ght:bestRank>5</ght:bestRank>
+      <ght:latestRank>5</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>aldinokemal/go-whatsapp-web-multidevice</title>
+      <link>https://github.com/aldinokemal/go-whatsapp-web-multidevice</link>
+      <description>GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.</description>
+      <guid isPermaLink="true">https://github.com/aldinokemal/go-whatsapp-web-multidevice</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>5305</ght:stars>
+      <ght:forks>1298</ght:forks>
+      <ght:starsInPeriod>17</ght:starsInPeriod>
+      <ght:bestRank>6</ght:bestRank>
+      <ght:latestRank>6</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>betterleaks/betterleaks</title>
+      <link>https://github.com/betterleaks/betterleaks</link>
+      <description>Find leaked secrets everywhere.</description>
+      <guid isPermaLink="true">https://github.com/betterleaks/betterleaks</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>3625</ght:stars>
+      <ght:forks>277</ght:forks>
+      <ght:starsInPeriod>40</ght:starsInPeriod>
+      <ght:bestRank>7</ght:bestRank>
+      <ght:latestRank>7</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>dagucloud/dagu</title>
+      <link>https://github.com/dagucloud/dagu</link>
+      <description>Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.</description>
+      <guid isPermaLink="true">https://github.com/dagucloud/dagu</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>4879</ght:stars>
+      <ght:forks>487</ght:forks>
+      <ght:starsInPeriod>10</ght:starsInPeriod>
+      <ght:bestRank>8</ght:bestRank>
+      <ght:latestRank>8</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>strelov1/freehire</title>
+      <link>https://github.com/strelov1/freehire</link>
+      <description>Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.</description>
+      <guid isPermaLink="true">https://github.com/strelov1/freehire</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>4075</ght:stars>
+      <ght:forks>436</ght:forks>
+      <ght:starsInPeriod>12</ght:starsInPeriod>
+      <ght:bestRank>9</ght:bestRank>
+      <ght:latestRank>9</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>cockroachdb/cockroach</title>
+      <link>https://github.com/cockroachdb/cockroach</link>
+      <description>CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.</description>
+      <guid isPermaLink="true">https://github.com/cockroachdb/cockroach</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>32692</ght:stars>
+      <ght:forks>4202</ght:forks>
+      <ght:starsInPeriod>9</ght:starsInPeriod>
+      <ght:bestRank>10</ght:bestRank>
+      <ght:latestRank>10</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>NoFxAiOS/nofx</title>
+      <link>https://github.com/NoFxAiOS/nofx</link>
+      <description>Your AI trading terminal assistant for US stocks, commodities, forex, and crypto.</description>
+      <guid isPermaLink="true">https://github.com/NoFxAiOS/nofx</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>13455</ght:stars>
+      <ght:forks>3085</ght:forks>
+      <ght:starsInPeriod>6</ght:starsInPeriod>
+      <ght:bestRank>11</ght:bestRank>
+      <ght:latestRank>11</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>Silo-Server/silo-server</title>
+      <link>https://github.com/Silo-Server/silo-server</link>
+      <description>Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.</description>
+      <guid isPermaLink="true">https://github.com/Silo-Server/silo-server</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>1492</ght:stars>
+      <ght:forks>148</ght:forks>
+      <ght:starsInPeriod>17</ght:starsInPeriod>
+      <ght:bestRank>12</ght:bestRank>
+      <ght:latestRank>12</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>ollama/ollama</title>
+      <link>https://github.com/ollama/ollama</link>
+      <description>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</description>
+      <guid isPermaLink="true">https://github.com/ollama/ollama</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>190902</ght:stars>
+      <ght:forks>19757</ght:forks>
+      <ght:starsInPeriod>140</ght:starsInPeriod>
+      <ght:bestRank>13</ght:bestRank>
+      <ght:latestRank>13</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>milvus-io/milvus</title>
+      <link>https://github.com/milvus-io/milvus</link>
+      <description>Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search</description>
+      <guid isPermaLink="true">https://github.com/milvus-io/milvus</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>46921</ght:stars>
+      <ght:forks>4382</ght:forks>
+      <ght:starsInPeriod>7</ght:starsInPeriod>
+      <ght:bestRank>14</ght:bestRank>
+      <ght:latestRank>14</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>SagerNet/sing-box</title>
+      <link>https://github.com/SagerNet/sing-box</link>
+      <description>The universal proxy platform</description>
+      <guid isPermaLink="true">https://github.com/SagerNet/sing-box</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>41134</ght:stars>
+      <ght:forks>5127</ght:forks>
+      <ght:starsInPeriod>40</ght:starsInPeriod>
+      <ght:bestRank>15</ght:bestRank>
+      <ght:latestRank>15</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>micro-editor/micro</title>
+      <link>https://github.com/micro-editor/micro</link>
+      <description>A modern and intuitive terminal-based text editor</description>
+      <guid isPermaLink="true">https://github.com/micro-editor/micro</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>30137</ght:stars>
+      <ght:forks>1426</ght:forks>
+      <ght:starsInPeriod>3</ght:starsInPeriod>
+      <ght:bestRank>16</ght:bestRank>
+      <ght:latestRank>16</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>qier222/YesPlayMusic</title>
+      <link>https://github.com/qier222/YesPlayMusic</link>
+      <description>All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.</description>
+      <guid isPermaLink="true">https://github.com/qier222/YesPlayMusic</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>34127</ght:stars>
+      <ght:forks>4686</ght:forks>
+      <ght:starsInPeriod>19</ght:starsInPeriod>
+      <ght:bestRank>17</ght:bestRank>
+      <ght:latestRank>17</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>Azure/AgentBaker</title>
+      <link>https://github.com/Azure/AgentBaker</link>
+      <description>Agent Baker is aiming to provide a centralized, portable k8s agent node provisioning lib as well as rich support on different OS image with optimized k8s binaries.</description>
+      <guid isPermaLink="true">https://github.com/Azure/AgentBaker</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>165</ght:stars>
+      <ght:forks>285</ght:forks>
+      <ght:starsInPeriod>0</ght:starsInPeriod>
+      <ght:bestRank>18</ght:bestRank>
+      <ght:latestRank>18</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>navidrome/navidrome</title>
+      <link>https://github.com/navidrome/navidrome</link>
+      <description>🎧 Your Personal Streaming Service</description>
+      <guid isPermaLink="true">https://github.com/navidrome/navidrome</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>25454</ght:stars>
+      <ght:forks>1912</ght:forks>
+      <ght:starsInPeriod>20</ght:starsInPeriod>
+      <ght:bestRank>19</ght:bestRank>
+      <ght:latestRank>19</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>Azure/azure-dev</title>
+      <link>https://github.com/Azure/azure-dev</link>
+      <description>A developer CLI for working with Azure resources to build and deploy AI applications. Commands map to key workflow stages: code, build, deploy, and monitor.</description>
+      <guid isPermaLink="true">https://github.com/Azure/azure-dev</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>581</ght:stars>
+      <ght:forks>404</ght:forks>
+      <ght:starsInPeriod>0</ght:starsInPeriod>
+      <ght:bestRank>20</ght:bestRank>
+      <ght:latestRank>20</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>gohugoio/hugo</title>
+      <link>https://github.com/gohugoio/hugo</link>
+      <description>The world’s fastest framework for building websites.</description>
+      <guid isPermaLink="true">https://github.com/gohugoio/hugo</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>90794</ght:stars>
+      <ght:forks>8538</ght:forks>
+      <ght:starsInPeriod>11</ght:starsInPeriod>
+      <ght:bestRank>21</ght:bestRank>
+      <ght:latestRank>21</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>erigontech/erigon</title>
+      <link>https://github.com/erigontech/erigon</link>
+      <description>Ethereum implementation on the efficiency frontier</description>
+      <guid isPermaLink="true">https://github.com/erigontech/erigon</guid>
+      <pubDate>Mon, 21 Dec 2026 05:37:18 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>3631</ght:stars>
+      <ght:forks>1612</ght:forks>
+      <ght:starsInPeriod>3</ght:starsInPeriod>
+      <ght:bestRank>22</ght:bestRank>
+      <ght:latestRank>22</ght:latestRank>
+      <ght:firstSeenAt>2026-12-21T05:37:18Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-21T05:37:18Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+  </channel>
+</rss>

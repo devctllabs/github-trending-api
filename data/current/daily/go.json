@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go",
-  "observedAt": "2026-12-20T21:35:31Z",
+  "observedAt": "2026-12-21T05:37:18Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/google-gemini/gemini-api-cli",
       "description": "An (experimental) CLI for the Gemini API",
       "programmingLanguage": "Go",
-      "stars": 5520,
-      "forks": 398,
-      "starsInPeriod": 129
+      "stars": 5548,
+      "forks": 400,
+      "starsInPeriod": 120
     },
     {
       "rank": 2,
@@ -24,9 +24,9 @@
       "url": "https://github.com/MHSanaei/3x-ui",
       "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
       "programmingLanguage": "Go",
-      "stars": 51957,
+      "stars": 51967,
       "forks": 13131,
-      "starsInPeriod": 68
+      "starsInPeriod": 66
     },
     {
       "rank": 3,
@@ -34,8 +34,8 @@
       "url": "https://github.com/meshery/meshery",
       "description": "Meshery, the cloud native manager",
       "programmingLanguage": "Go",
-      "stars": 12588,
-      "forks": 4579,
+      "stars": 12600,
+      "forks": 4582,
       "starsInPeriod": 20
     },
     {
@@ -44,9 +44,9 @@
       "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
       "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
       "programmingLanguage": "Go",
-      "stars": 3767,
-      "forks": 744,
-      "starsInPeriod": 23
+      "stars": 3770,
+      "forks": 746,
+      "starsInPeriod": 22
     },
     {
       "rank": 5,
@@ -54,9 +54,9 @@
       "url": "https://github.com/zzet/gortex",
       "description": "Fast code graph for AI coding agents in one signed binary. One local daemon serves Claude Code, Codex, Cursor and 18 more agents at once, across every repo and worktree: exact source, callers and blast radius in one call, 27–94× fewer tokens than grep + read. 258 languages. MCP + CLI. 100% local.",
       "programmingLanguage": "Go",
-      "stars": 2990,
+      "stars": 2996,
       "forks": 357,
-      "starsInPeriod": 12
+      "starsInPeriod": 13
     },
     {
       "rank": 6,
@@ -64,9 +64,9 @@
       "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
       "description": "GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
       "programmingLanguage": "Go",
-      "stars": 5296,
-      "forks": 1296,
-      "starsInPeriod": 19
+      "stars": 5305,
+      "forks": 1298,
+      "starsInPeriod": 17
     },
     {
       "rank": 7,
@@ -74,9 +74,9 @@
       "url": "https://github.com/betterleaks/betterleaks",
       "description": "Find leaked secrets everywhere.",
       "programmingLanguage": "Go",
-      "stars": 3609,
-      "forks": 276,
-      "starsInPeriod": 41
+      "stars": 3625,
+      "forks": 277,
+      "starsInPeriod": 40
     },
     {
       "rank": 8,
@@ -84,9 +84,9 @@
       "url": "https://github.com/dagucloud/dagu",
       "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
       "programmingLanguage": "Go",
-      "stars": 4874,
-      "forks": 485,
-      "starsInPeriod": 8
+      "stars": 4879,
+      "forks": 487,
+      "starsInPeriod": 10
     },
     {
       "rank": 9,
@@ -94,7 +94,7 @@
       "url": "https://github.com/strelov1/freehire",
       "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
       "programmingLanguage": "Go",
-      "stars": 4070,
+      "stars": 4075,
       "forks": 436,
       "starsInPeriod": 12
     },
@@ -104,9 +104,9 @@
       "url": "https://github.com/cockroachdb/cockroach",
       "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
       "programmingLanguage": "Go",
-      "stars": 32693,
+      "stars": 32692,
       "forks": 4202,
-      "starsInPeriod": 8
+      "starsInPeriod": 9
     },
     {
       "rank": 11,
@@ -114,9 +114,9 @@
       "url": "https://github.com/NoFxAiOS/nofx",
       "description": "Your AI trading terminal assistant for US stocks, commodities, forex, and crypto.",
       "programmingLanguage": "Go",
-      "stars": 13452,
-      "forks": 3084,
-      "starsInPeriod": 9
+      "stars": 13455,
+      "forks": 3085,
+      "starsInPeriod": 6
     },
     {
       "rank": 12,
@@ -124,9 +124,9 @@
       "url": "https://github.com/Silo-Server/silo-server",
       "description": "Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.",
       "programmingLanguage": "Go",
-      "stars": 1480,
-      "forks": 149,
-      "starsInPeriod": 19
+      "stars": 1492,
+      "forks": 148,
+      "starsInPeriod": 17
     },
     {
       "rank": 13,
@@ -134,9 +134,9 @@
       "url": "https://github.com/ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "programmingLanguage": "Go",
-      "stars": 190866,
-      "forks": 19744,
-      "starsInPeriod": 147
+      "stars": 190902,
+      "forks": 19757,
+      "starsInPeriod": 140
     },
     {
       "rank": 14,
@@ -144,9 +144,9 @@
       "url": "https://github.com/milvus-io/milvus",
       "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
       "programmingLanguage": "Go",
-      "stars": 46917,
-      "forks": 4381,
-      "starsInPeriod": 8
+      "stars": 46921,
+      "forks": 4382,
+      "starsInPeriod": 7
     },
     {
       "rank": 15,
@@ -154,9 +154,9 @@
       "url": "https://github.com/SagerNet/sing-box",
       "description": "The universal proxy platform",
       "programmingLanguage": "Go",
-      "stars": 41127,
-      "forks": 5125,
-      "starsInPeriod": 51
+      "stars": 41134,
+      "forks": 5127,
+      "starsInPeriod": 40
     },
     {
       "rank": 16,
@@ -174,9 +174,9 @@
       "url": "https://github.com/qier222/YesPlayMusic",
       "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
       "programmingLanguage": "Go",
-      "stars": 34122,
+      "stars": 34127,
       "forks": 4686,
-      "starsInPeriod": 17
+      "starsInPeriod": 19
     },
     {
       "rank": 18,
@@ -184,7 +184,7 @@
       "url": "https://github.com/Azure/AgentBaker",
       "description": "Agent Baker is aiming to provide a centralized, portable k8s agent node provisioning lib as well as rich support on different OS image with optimized k8s binaries.",
       "programmingLanguage": "Go",
-      "stars": 164,
+      "stars": 165,
       "forks": 285,
       "starsInPeriod": 0
     },
@@ -194,7 +194,7 @@
       "url": "https://github.com/navidrome/navidrome",
       "description": "🎧 Your Personal Streaming Service",
       "programmingLanguage": "Go",
-      "stars": 25442,
+      "stars": 25454,
       "forks": 1912,
       "starsInPeriod": 20
     },
@@ -204,7 +204,7 @@
       "url": "https://github.com/Azure/azure-dev",
       "description": "A developer CLI for working with Azure resources to build and deploy AI applications. Commands map to key workflow stages: code, build, deploy, and monitor.",
       "programmingLanguage": "Go",
-      "stars": 578,
+      "stars": 581,
       "forks": 404,
       "starsInPeriod": 0
     },
@@ -214,8 +214,8 @@
       "url": "https://github.com/gohugoio/hugo",
       "description": "The world’s fastest framework for building websites.",
       "programmingLanguage": "Go",
-      "stars": 90789,
-      "forks": 8537,
+      "stars": 90794,
+      "forks": 8538,
       "starsInPeriod": 11
     },
     {
@@ -225,8 +225,8 @@
       "description": "Ethereum implementation on the efficiency frontier",
       "programmingLanguage": "Go",
       "stars": 3631,
-      "forks": 1610,
-      "starsInPeriod": 2
+      "forks": 1612,
+      "starsInPeriod": 3
     }
   ]
 }
