@@ -4,7 +4,7 @@
   "period": "monthly",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust?since=monthly",
-  "observedAt": "2026-12-21T05:37:15Z",
+  "observedAt": "2026-12-21T15:14:29Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,7 +14,7 @@
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "programmingLanguage": "Rust",
-      "stars": 72502,
+      "stars": 72551,
       "forks": 3498,
       "starsInPeriod": 5531
     },
@@ -24,8 +24,8 @@
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "programmingLanguage": "Rust",
-      "stars": 136633,
-      "forks": 22570,
+      "stars": 136725,
+      "forks": 22593,
       "starsInPeriod": 6462
     },
     {
@@ -34,59 +34,59 @@
       "url": "https://github.com/longbridge/nsh",
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "programmingLanguage": "Rust",
-      "stars": 5318,
-      "forks": 455,
+      "stars": 5344,
+      "forks": 460,
       "starsInPeriod": 2164
     },
     {
       "rank": 4,
-      "fullName": "anomalyco/hex",
-      "url": "https://github.com/anomalyco/hex",
-      "description": "Local voice dictation for mac, windows and linux",
-      "programmingLanguage": "Rust",
-      "stars": 11300,
-      "forks": 885,
-      "starsInPeriod": 3659
-    },
-    {
-      "rank": 5,
       "fullName": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 23486,
-      "forks": 1977,
+      "stars": 23676,
+      "forks": 1992,
       "starsInPeriod": 15408
     },
     {
-      "rank": 6,
+      "rank": 5,
       "fullName": "Ray-lea/Argus",
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "programmingLanguage": "Rust",
-      "stars": 29698,
-      "forks": 992,
+      "stars": 30560,
+      "forks": 1016,
       "starsInPeriod": 26573
     },
     {
-      "rank": 7,
+      "rank": 6,
       "fullName": "FortoGraphy/prism-download-manager",
       "url": "https://github.com/FortoGraphy/prism-download-manager",
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "programmingLanguage": "Rust",
-      "stars": 6130,
-      "forks": 337,
+      "stars": 6209,
+      "forks": 344,
       "starsInPeriod": 5086
     },
     {
-      "rank": 8,
+      "rank": 7,
       "fullName": "andrewyng/openworker",
       "url": "https://github.com/andrewyng/openworker",
       "description": null,
       "programmingLanguage": "Rust",
-      "stars": 24053,
-      "forks": 3405,
+      "stars": 24087,
+      "forks": 3407,
       "starsInPeriod": 4635
+    },
+    {
+      "rank": 8,
+      "fullName": "CapSoftware/Cap",
+      "url": "https://github.com/CapSoftware/Cap",
+      "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
+      "programmingLanguage": "Rust",
+      "stars": 26924,
+      "forks": 2690,
+      "starsInPeriod": 1596
     },
     {
       "rank": 9,
@@ -94,69 +94,79 @@
       "url": "https://github.com/herdrdev/herdr-core",
       "description": "herdr-core: terminals for coding agents",
       "programmingLanguage": "Rust",
-      "stars": 1344,
-      "forks": 399,
+      "stars": 1355,
+      "forks": 401,
       "starsInPeriod": 501
     },
     {
       "rank": 10,
-      "fullName": "lbjlaq/Antigravity-Manager",
-      "url": "https://github.com/lbjlaq/Antigravity-Manager",
-      "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
-      "programmingLanguage": "Rust",
-      "stars": 35782,
-      "forks": 3714,
-      "starsInPeriod": 2494
-    },
-    {
-      "rank": 11,
-      "fullName": "CapSoftware/Cap",
-      "url": "https://github.com/CapSoftware/Cap",
-      "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
-      "programmingLanguage": "Rust",
-      "stars": 26903,
-      "forks": 2688,
-      "starsInPeriod": 1596
-    },
-    {
-      "rank": 12,
       "fullName": "bevyengine/bevy",
       "url": "https://github.com/bevyengine/bevy",
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "programmingLanguage": "Rust",
-      "stars": 50655,
-      "forks": 5220,
+      "stars": 50668,
+      "forks": 5221,
       "starsInPeriod": 864
     },
     {
-      "rank": 13,
-      "fullName": "ardia-browser/ardia",
-      "url": "https://github.com/ardia-browser/ardia",
-      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+      "rank": 11,
+      "fullName": "lbjlaq/Antigravity-Manager",
+      "url": "https://github.com/lbjlaq/Antigravity-Manager",
+      "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "programmingLanguage": "Rust",
-      "stars": 5158,
-      "forks": 672,
-      "starsInPeriod": 2402
+      "stars": 35792,
+      "forks": 3715,
+      "starsInPeriod": 2494
     },
     {
-      "rank": 14,
+      "rank": 12,
       "fullName": "jub0t/Concat",
       "url": "https://github.com/jub0t/Concat",
       "description": "The open-source CapCut alternative (with MCP).",
       "programmingLanguage": "Rust",
-      "stars": 28781,
-      "forks": 3519,
+      "stars": 28898,
+      "forks": 3523,
       "starsInPeriod": 9754
     },
     {
-      "rank": 15,
+      "rank": 13,
       "fullName": "dmtrKovalenko/fframes",
       "url": "https://github.com/dmtrKovalenko/fframes",
       "description": "programmatic video rendering framework that is actually fast",
       "programmingLanguage": "Rust",
-      "stars": 7382,
+      "stars": 7405,
       "forks": 285,
       "starsInPeriod": 4474
+    },
+    {
+      "rank": 14,
+      "fullName": "anomalyco/hex",
+      "url": "https://github.com/anomalyco/hex",
+      "description": "Local voice dictation for mac, windows and linux",
+      "programmingLanguage": "Rust",
+      "stars": 11356,
+      "forks": 890,
+      "starsInPeriod": 3659
+    },
+    {
+      "rank": 15,
+      "fullName": "whovian64/pocket-native",
+      "url": "https://github.com/whovian64/pocket-native",
+      "description": "Nintendo 3DS games recompiled for the R36S and other Linux handhelds. A fork of Zakuro.",
+      "programmingLanguage": "Rust",
+      "stars": 463,
+      "forks": 67,
+      "starsInPeriod": 329
+    },
+    {
+      "rank": 16,
+      "fullName": "clash-verge-rev/clash-verge-rev",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+      "programmingLanguage": "Rust",
+      "stars": 166467,
+      "forks": 11898,
+      "starsInPeriod": 7217
     }
   ]
 }

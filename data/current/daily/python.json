@@ -4,159 +4,179 @@
   "period": "daily",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python",
-  "observedAt": "2026-12-21T05:36:59Z",
+  "observedAt": "2026-12-21T15:14:13Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
+      "fullName": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "programmingLanguage": "Python",
+      "stars": 53319,
+      "forks": 7684,
+      "starsInPeriod": 752
+    },
+    {
+      "rank": 2,
       "fullName": "google/GNM",
       "url": "https://github.com/google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "programmingLanguage": "Python",
-      "stars": 4683,
-      "forks": 413,
-      "starsInPeriod": 1240
-    },
-    {
-      "rank": 2,
-      "fullName": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "programmingLanguage": "Python",
-      "stars": 52956,
-      "forks": 7651,
-      "starsInPeriod": 613
+      "stars": 5905,
+      "forks": 522,
+      "starsInPeriod": 1826
     },
     {
       "rank": 3,
-      "fullName": "google-research/harness2",
-      "url": "https://github.com/google-research/harness2",
-      "description": null,
-      "programmingLanguage": "Python",
-      "stars": 31152,
-      "forks": 3091,
-      "starsInPeriod": 352
-    },
-    {
-      "rank": 4,
-      "fullName": "SnailSploit/Claude-Red",
-      "url": "https://github.com/SnailSploit/Claude-Red",
-      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-      "programmingLanguage": "Python",
-      "stars": 13084,
-      "forks": 1851,
-      "starsInPeriod": 188
-    },
-    {
-      "rank": 5,
       "fullName": "debpalash/VoiceStudio",
       "url": "https://github.com/debpalash/VoiceStudio",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "programmingLanguage": "Python",
-      "stars": 131842,
-      "forks": 14839,
-      "starsInPeriod": 659
+      "stars": 132611,
+      "forks": 14911,
+      "starsInPeriod": 1738
     },
     {
-      "rank": 6,
-      "fullName": "NVIDIA/physicsnemo",
-      "url": "https://github.com/NVIDIA/physicsnemo",
-      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "programmingLanguage": "Python",
-      "stars": 4341,
-      "forks": 921,
-      "starsInPeriod": 325
-    },
-    {
-      "rank": 7,
-      "fullName": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "programmingLanguage": "Python",
-      "stars": 6488,
-      "forks": 667,
-      "starsInPeriod": 277
-    },
-    {
-      "rank": 8,
-      "fullName": "livekit/agents",
-      "url": "https://github.com/livekit/agents",
-      "description": "A framework for building realtime voice AI agents 🤖🎙️📹",
-      "programmingLanguage": "Python",
-      "stars": 15914,
-      "forks": 4401,
-      "starsInPeriod": 81
-    },
-    {
-      "rank": 9,
+      "rank": 4,
       "fullName": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "programmingLanguage": "Python",
-      "stars": 41115,
-      "forks": 6631,
-      "starsInPeriod": 659
+      "stars": 41411,
+      "forks": 6669,
+      "starsInPeriod": 302
+    },
+    {
+      "rank": 5,
+      "fullName": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "programmingLanguage": "Python",
+      "stars": 11453,
+      "forks": 1789,
+      "starsInPeriod": 647
+    },
+    {
+      "rank": 6,
+      "fullName": "scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "programmingLanguage": "Python",
+      "stars": 5461,
+      "forks": 539,
+      "starsInPeriod": 102
+    },
+    {
+      "rank": 7,
+      "fullName": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "programmingLanguage": "Python",
+      "stars": 77950,
+      "forks": 60279,
+      "starsInPeriod": 110
+    },
+    {
+      "rank": 8,
+      "fullName": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "programmingLanguage": "Python",
+      "stars": 6621,
+      "forks": 678,
+      "starsInPeriod": 277
+    },
+    {
+      "rank": 9,
+      "fullName": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": null,
+      "programmingLanguage": "Python",
+      "stars": 31579,
+      "forks": 3130,
+      "starsInPeriod": 935
     },
     {
       "rank": 10,
-      "fullName": "pytest-dev/pytest",
-      "url": "https://github.com/pytest-dev/pytest",
-      "description": "The pytest framework makes it easy to write small tests, yet scales to support complex functional testing",
+      "fullName": "lcy362/agnes-video-generator",
+      "url": "https://github.com/lcy362/agnes-video-generator",
+      "description": "Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.",
       "programmingLanguage": "Python",
-      "stars": 14961,
-      "forks": 3913,
-      "starsInPeriod": 28
+      "stars": 1227,
+      "forks": 416,
+      "starsInPeriod": 75
     },
     {
       "rank": 11,
-      "fullName": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "fullName": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "programmingLanguage": "Python",
-      "stars": 7491,
-      "forks": 742,
-      "starsInPeriod": 564
+      "stars": 49307,
+      "forks": 11017,
+      "starsInPeriod": 912
     },
     {
       "rank": 12,
-      "fullName": "0x4m4/hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "fullName": "wilsonfreitas/awesome-quant",
+      "url": "https://github.com/wilsonfreitas/awesome-quant",
+      "description": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
       "programmingLanguage": "Python",
-      "stars": 16177,
-      "forks": 3319,
-      "starsInPeriod": 636
+      "stars": 31581,
+      "forks": 4621,
+      "starsInPeriod": 165
     },
     {
       "rank": 13,
-      "fullName": "mistralai/mistral-vibe",
-      "url": "https://github.com/mistralai/mistral-vibe",
-      "description": "Minimal CLI coding agent by Mistral",
+      "fullName": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "programmingLanguage": "Python",
-      "stars": 5686,
-      "forks": 857,
-      "starsInPeriod": 10
+      "stars": 5231,
+      "forks": 509,
+      "starsInPeriod": 3053
     },
     {
       "rank": 14,
-      "fullName": "Anil-matcha/open-skydive",
-      "url": "https://github.com/Anil-matcha/open-skydive",
-      "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
+      "fullName": "microsoft/agent-governance-toolkit",
+      "url": "https://github.com/microsoft/agent-governance-toolkit",
+      "description": "AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.",
       "programmingLanguage": "Python",
-      "stars": 4505,
-      "forks": 729,
-      "starsInPeriod": 190
+      "stars": 6813,
+      "forks": 1111,
+      "starsInPeriod": 128
     },
     {
       "rank": 15,
-      "fullName": "shy3130/tick-stock-panel",
-      "url": "https://github.com/shy3130/tick-stock-panel",
-      "description": "TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发",
+      "fullName": "jamiepine/voicebox",
+      "url": "https://github.com/jamiepine/voicebox",
+      "description": "The open-source AI voice studio. Clone, dictate, create.",
       "programmingLanguage": "Python",
-      "stars": 9240,
-      "forks": 2269,
-      "starsInPeriod": 69
+      "stars": 63375,
+      "forks": 8064,
+      "starsInPeriod": 116
+    },
+    {
+      "rank": 16,
+      "fullName": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "programmingLanguage": "Python",
+      "stars": 14424,
+      "forks": 1192,
+      "starsInPeriod": 438
+    },
+    {
+      "rank": 17,
+      "fullName": "Zie619/n8n-workflows",
+      "url": "https://github.com/Zie619/n8n-workflows",
+      "description": "all of the workflows of n8n i could find (also from the site itself)",
+      "programmingLanguage": "Python",
+      "stars": 57665,
+      "forks": 7765,
+      "starsInPeriod": 31
     }
   ]
 }

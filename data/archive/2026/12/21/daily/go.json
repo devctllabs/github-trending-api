@@ -5,7 +5,7 @@
   "period": "daily",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go",
-  "updatedAt": "2026-12-21T05:37:18Z",
+  "updatedAt": "2026-12-21T15:14:32Z",
   "latestStatus": "complete",
   "latestIssues": [],
   "items": [
@@ -14,27 +14,27 @@
       "url": "https://github.com/google-gemini/gemini-api-cli",
       "description": "An (experimental) CLI for the Gemini API",
       "programmingLanguage": "Go",
-      "stars": 5548,
-      "forks": 400,
+      "stars": 5571,
+      "forks": 403,
       "starsInPeriod": 120,
       "bestRank": 1,
-      "latestRank": 1,
+      "latestRank": 5,
       "firstSeenAt": "2026-12-21T05:37:18Z",
-      "lastSeenAt": "2026-12-21T05:37:18Z",
-      "appearances": 1
+      "lastSeenAt": "2026-12-21T15:14:32Z",
+      "appearances": 2
     },
     {
-      "fullName": "MHSanaei/3x-ui",
-      "url": "https://github.com/MHSanaei/3x-ui",
-      "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
+      "fullName": "HuskerMinion/techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
       "programmingLanguage": "Go",
-      "stars": 51967,
-      "forks": 13131,
-      "starsInPeriod": 66,
-      "bestRank": 2,
-      "latestRank": 2,
-      "firstSeenAt": "2026-12-21T05:37:18Z",
-      "lastSeenAt": "2026-12-21T05:37:18Z",
+      "stars": 1582,
+      "forks": 220,
+      "starsInPeriod": 158,
+      "bestRank": 1,
+      "latestRank": 1,
+      "firstSeenAt": "2026-12-21T15:14:32Z",
+      "lastSeenAt": "2026-12-21T15:14:32Z",
       "appearances": 1
     },
     {
@@ -42,14 +42,42 @@
       "url": "https://github.com/meshery/meshery",
       "description": "Meshery, the cloud native manager",
       "programmingLanguage": "Go",
-      "stars": 12600,
-      "forks": 4582,
-      "starsInPeriod": 20,
+      "stars": 12608,
+      "forks": 4584,
+      "starsInPeriod": 40,
+      "bestRank": 2,
+      "latestRank": 2,
+      "firstSeenAt": "2026-12-21T05:37:18Z",
+      "lastSeenAt": "2026-12-21T15:14:32Z",
+      "appearances": 2
+    },
+    {
+      "fullName": "MHSanaei/3x-ui",
+      "url": "https://github.com/MHSanaei/3x-ui",
+      "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
+      "programmingLanguage": "Go",
+      "stars": 51996,
+      "forks": 13136,
+      "starsInPeriod": 66,
+      "bestRank": 2,
+      "latestRank": 6,
+      "firstSeenAt": "2026-12-21T05:37:18Z",
+      "lastSeenAt": "2026-12-21T15:14:32Z",
+      "appearances": 2
+    },
+    {
+      "fullName": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "programmingLanguage": "Go",
+      "stars": 190938,
+      "forks": 19773,
+      "starsInPeriod": 140,
       "bestRank": 3,
       "latestRank": 3,
       "firstSeenAt": "2026-12-21T05:37:18Z",
-      "lastSeenAt": "2026-12-21T05:37:18Z",
-      "appearances": 1
+      "lastSeenAt": "2026-12-21T15:14:32Z",
+      "appearances": 2
     },
     {
       "fullName": "Armur-Ai/Pentest-Swarm-AI",
@@ -63,6 +91,20 @@
       "latestRank": 4,
       "firstSeenAt": "2026-12-21T05:37:18Z",
       "lastSeenAt": "2026-12-21T05:37:18Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "misakano7545/workbuddy2api-panel",
+      "url": "https://github.com/misakano7545/workbuddy2api-panel",
+      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+      "programmingLanguage": "Go",
+      "stars": 2165,
+      "forks": 523,
+      "starsInPeriod": 60,
+      "bestRank": 4,
+      "latestRank": 4,
+      "firstSeenAt": "2026-12-21T15:14:32Z",
+      "lastSeenAt": "2026-12-21T15:14:32Z",
       "appearances": 1
     },
     {
@@ -108,6 +150,20 @@
       "appearances": 1
     },
     {
+      "fullName": "Christ9038/Ydisks-Xianyu-Helper",
+      "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
+      "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
+      "programmingLanguage": "Go",
+      "stars": 2852,
+      "forks": 736,
+      "starsInPeriod": 72,
+      "bestRank": 7,
+      "latestRank": 7,
+      "firstSeenAt": "2026-12-21T15:14:32Z",
+      "lastSeenAt": "2026-12-21T15:14:32Z",
+      "appearances": 1
+    },
+    {
       "fullName": "dagucloud/dagu",
       "url": "https://github.com/dagucloud/dagu",
       "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
@@ -119,6 +175,20 @@
       "latestRank": 8,
       "firstSeenAt": "2026-12-21T05:37:18Z",
       "lastSeenAt": "2026-12-21T05:37:18Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "mudler/LocalAI",
+      "url": "https://github.com/mudler/LocalAI",
+      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+      "programmingLanguage": "Go",
+      "stars": 51040,
+      "forks": 4720,
+      "starsInPeriod": 50,
+      "bestRank": 8,
+      "latestRank": 8,
+      "firstSeenAt": "2026-12-21T15:14:32Z",
+      "lastSeenAt": "2026-12-21T15:14:32Z",
       "appearances": 1
     },
     {
@@ -136,6 +206,20 @@
       "appearances": 1
     },
     {
+      "fullName": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "description": "The Prometheus monitoring system and time series database.",
+      "programmingLanguage": "Go",
+      "stars": 68479,
+      "forks": 11166,
+      "starsInPeriod": 24,
+      "bestRank": 9,
+      "latestRank": 9,
+      "firstSeenAt": "2026-12-21T15:14:32Z",
+      "lastSeenAt": "2026-12-21T15:14:32Z",
+      "appearances": 1
+    },
+    {
       "fullName": "cockroachdb/cockroach",
       "url": "https://github.com/cockroachdb/cockroach",
       "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
@@ -147,6 +231,20 @@
       "latestRank": 10,
       "firstSeenAt": "2026-12-21T05:37:18Z",
       "lastSeenAt": "2026-12-21T05:37:18Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "github/github-mcp-server",
+      "url": "https://github.com/github/github-mcp-server",
+      "description": "GitHub's official MCP Server",
+      "programmingLanguage": "Go",
+      "stars": 35448,
+      "forks": 5596,
+      "starsInPeriod": 30,
+      "bestRank": 10,
+      "latestRank": 10,
+      "firstSeenAt": "2026-12-21T15:14:32Z",
+      "lastSeenAt": "2026-12-21T15:14:32Z",
       "appearances": 1
     },
     {
@@ -164,6 +262,20 @@
       "appearances": 1
     },
     {
+      "fullName": "etcd-io/etcd",
+      "url": "https://github.com/etcd-io/etcd",
+      "description": "Distributed reliable key-value store for the most critical data of a distributed system",
+      "programmingLanguage": "Go",
+      "stars": 52789,
+      "forks": 10681,
+      "starsInPeriod": 17,
+      "bestRank": 11,
+      "latestRank": 11,
+      "firstSeenAt": "2026-12-21T15:14:32Z",
+      "lastSeenAt": "2026-12-21T15:14:32Z",
+      "appearances": 1
+    },
+    {
       "fullName": "Silo-Server/silo-server",
       "url": "https://github.com/Silo-Server/silo-server",
       "description": "Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.",
@@ -178,17 +290,31 @@
       "appearances": 1
     },
     {
-      "fullName": "ollama/ollama",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "fullName": "getarcaneapp/arcane",
+      "url": "https://github.com/getarcaneapp/arcane",
+      "description": "Modern Docker Management, Designed for Everyone",
       "programmingLanguage": "Go",
-      "stars": 190902,
-      "forks": 19757,
-      "starsInPeriod": 140,
+      "stars": 11180,
+      "forks": 536,
+      "starsInPeriod": 31,
+      "bestRank": 12,
+      "latestRank": 12,
+      "firstSeenAt": "2026-12-21T15:14:32Z",
+      "lastSeenAt": "2026-12-21T15:14:32Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "programmingLanguage": "Go",
+      "stars": 128008,
+      "forks": 7505,
+      "starsInPeriod": 233,
       "bestRank": 13,
       "latestRank": 13,
-      "firstSeenAt": "2026-12-21T05:37:18Z",
-      "lastSeenAt": "2026-12-21T05:37:18Z",
+      "firstSeenAt": "2026-12-21T15:14:32Z",
+      "lastSeenAt": "2026-12-21T15:14:32Z",
       "appearances": 1
     },
     {
@@ -206,6 +332,20 @@
       "appearances": 1
     },
     {
+      "fullName": "syncthing/syncthing",
+      "url": "https://github.com/syncthing/syncthing",
+      "description": "Open Source Continuous File Synchronization",
+      "programmingLanguage": "Go",
+      "stars": 91945,
+      "forks": 5705,
+      "starsInPeriod": 57,
+      "bestRank": 14,
+      "latestRank": 14,
+      "firstSeenAt": "2026-12-21T15:14:32Z",
+      "lastSeenAt": "2026-12-21T15:14:32Z",
+      "appearances": 1
+    },
+    {
       "fullName": "SagerNet/sing-box",
       "url": "https://github.com/SagerNet/sing-box",
       "description": "The universal proxy platform",
@@ -217,6 +357,20 @@
       "latestRank": 15,
       "firstSeenAt": "2026-12-21T05:37:18Z",
       "lastSeenAt": "2026-12-21T05:37:18Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "benbjohnson/litestream",
+      "url": "https://github.com/benbjohnson/litestream",
+      "description": "Streaming replication for SQLite.",
+      "programmingLanguage": "Go",
+      "stars": 14834,
+      "forks": 479,
+      "starsInPeriod": 5,
+      "bestRank": 15,
+      "latestRank": 15,
+      "firstSeenAt": "2026-12-21T15:14:32Z",
+      "lastSeenAt": "2026-12-21T15:14:32Z",
       "appearances": 1
     },
     {
