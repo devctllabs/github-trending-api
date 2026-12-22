@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go",
-  "observedAt": "2026-12-21T15:14:32Z",
+  "observedAt": "2026-12-22T00:33:04Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/HuskerMinion/techo5",
       "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
       "programmingLanguage": "Go",
-      "stars": 1582,
-      "forks": 220,
-      "starsInPeriod": 158
+      "stars": 1714,
+      "forks": 226,
+      "starsInPeriod": 159
     },
     {
       "rank": 2,
@@ -24,8 +24,8 @@
       "url": "https://github.com/meshery/meshery",
       "description": "Meshery, the cloud native manager",
       "programmingLanguage": "Go",
-      "stars": 12608,
-      "forks": 4584,
+      "stars": 12616,
+      "forks": 4591,
       "starsInPeriod": 40
     },
     {
@@ -34,9 +34,9 @@
       "url": "https://github.com/ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "programmingLanguage": "Go",
-      "stars": 190938,
-      "forks": 19773,
-      "starsInPeriod": 140
+      "stars": 190976,
+      "forks": 19783,
+      "starsInPeriod": 114
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
       "url": "https://github.com/misakano7545/workbuddy2api-panel",
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "programmingLanguage": "Go",
-      "stars": 2165,
-      "forks": 523,
-      "starsInPeriod": 60
+      "stars": 2172,
+      "forks": 525,
+      "starsInPeriod": 45
     },
     {
       "rank": 5,
@@ -54,9 +54,9 @@
       "url": "https://github.com/google-gemini/gemini-api-cli",
       "description": "An (experimental) CLI for the Gemini API",
       "programmingLanguage": "Go",
-      "stars": 5571,
+      "stars": 5582,
       "forks": 403,
-      "starsInPeriod": 120
+      "starsInPeriod": 73
     },
     {
       "rank": 6,
@@ -64,99 +64,89 @@
       "url": "https://github.com/MHSanaei/3x-ui",
       "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
       "programmingLanguage": "Go",
-      "stars": 51996,
-      "forks": 13136,
-      "starsInPeriod": 66
+      "stars": 52010,
+      "forks": 13137,
+      "starsInPeriod": 59
     },
     {
       "rank": 7,
-      "fullName": "Christ9038/Ydisks-Xianyu-Helper",
-      "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
-      "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
-      "programmingLanguage": "Go",
-      "stars": 2852,
-      "forks": 736,
-      "starsInPeriod": 72
-    },
-    {
-      "rank": 8,
       "fullName": "mudler/LocalAI",
       "url": "https://github.com/mudler/LocalAI",
       "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
       "programmingLanguage": "Go",
-      "stars": 51040,
-      "forks": 4720,
-      "starsInPeriod": 50
+      "stars": 51054,
+      "forks": 4722,
+      "starsInPeriod": 46
     },
     {
-      "rank": 9,
+      "rank": 8,
       "fullName": "prometheus/prometheus",
       "url": "https://github.com/prometheus/prometheus",
       "description": "The Prometheus monitoring system and time series database.",
       "programmingLanguage": "Go",
-      "stars": 68479,
-      "forks": 11166,
-      "starsInPeriod": 24
+      "stars": 68473,
+      "forks": 11167,
+      "starsInPeriod": 21
     },
     {
-      "rank": 10,
+      "rank": 9,
       "fullName": "github/github-mcp-server",
       "url": "https://github.com/github/github-mcp-server",
       "description": "GitHub's official MCP Server",
       "programmingLanguage": "Go",
-      "stars": 35448,
-      "forks": 5596,
-      "starsInPeriod": 30
+      "stars": 35455,
+      "forks": 5600,
+      "starsInPeriod": 23
     },
     {
-      "rank": 11,
+      "rank": 10,
       "fullName": "etcd-io/etcd",
       "url": "https://github.com/etcd-io/etcd",
       "description": "Distributed reliable key-value store for the most critical data of a distributed system",
       "programmingLanguage": "Go",
-      "stars": 52789,
-      "forks": 10681,
+      "stars": 52802,
+      "forks": 10685,
       "starsInPeriod": 17
     },
     {
-      "rank": 12,
+      "rank": 11,
       "fullName": "getarcaneapp/arcane",
       "url": "https://github.com/getarcaneapp/arcane",
       "description": "Modern Docker Management, Designed for Everyone",
       "programmingLanguage": "Go",
-      "stars": 11180,
-      "forks": 536,
-      "starsInPeriod": 31
+      "stars": 11195,
+      "forks": 502,
+      "starsInPeriod": 28
     },
     {
-      "rank": 13,
+      "rank": 12,
       "fullName": "JuliusBrussee/caveman",
       "url": "https://github.com/JuliusBrussee/caveman",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "programmingLanguage": "Go",
-      "stars": 128008,
-      "forks": 7505,
-      "starsInPeriod": 233
+      "stars": 128063,
+      "forks": 7510,
+      "starsInPeriod": 234
     },
     {
-      "rank": 14,
+      "rank": 13,
       "fullName": "syncthing/syncthing",
       "url": "https://github.com/syncthing/syncthing",
       "description": "Open Source Continuous File Synchronization",
       "programmingLanguage": "Go",
-      "stars": 91945,
-      "forks": 5705,
-      "starsInPeriod": 57
+      "stars": 91967,
+      "forks": 5709,
+      "starsInPeriod": 51
     },
     {
-      "rank": 15,
+      "rank": 14,
       "fullName": "benbjohnson/litestream",
       "url": "https://github.com/benbjohnson/litestream",
       "description": "Streaming replication for SQLite.",
       "programmingLanguage": "Go",
-      "stars": 14834,
+      "stars": 14836,
       "forks": 479,
-      "starsInPeriod": 5
+      "starsInPeriod": 7
     }
   ]
 }

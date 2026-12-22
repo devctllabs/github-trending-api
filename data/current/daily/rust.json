@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "observedAt": "2026-12-21T15:14:23Z",
+  "observedAt": "2026-12-22T00:32:55Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "programmingLanguage": "Rust",
-      "stars": 12262,
-      "forks": 955,
-      "starsInPeriod": 791
+      "stars": 12533,
+      "forks": 969,
+      "starsInPeriod": 793
     },
     {
       "rank": 2,
@@ -24,9 +24,9 @@
       "url": "https://github.com/1jehuang/jcode",
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "programmingLanguage": "Rust",
-      "stars": 23330,
-      "forks": 2749,
-      "starsInPeriod": 454
+      "stars": 23431,
+      "forks": 2759,
+      "starsInPeriod": 442
     },
     {
       "rank": 3,
@@ -34,8 +34,8 @@
       "url": "https://github.com/ardia-browser/ardia",
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "programmingLanguage": "Rust",
-      "stars": 5247,
-      "forks": 686,
+      "stars": 5360,
+      "forks": 660,
       "starsInPeriod": 225
     },
     {
@@ -44,9 +44,9 @@
       "url": "https://github.com/apache/maka",
       "description": "Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.",
       "programmingLanguage": "Rust",
-      "stars": 6105,
+      "stars": 6116,
       "forks": 608,
-      "starsInPeriod": 8
+      "starsInPeriod": 13
     },
     {
       "rank": 5,
@@ -54,8 +54,8 @@
       "url": "https://github.com/DayuanJiang/PecoFence",
       "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
       "programmingLanguage": "Rust",
-      "stars": 1765,
-      "forks": 118,
+      "stars": 1786,
+      "forks": 122,
       "starsInPeriod": 183
     },
     {
@@ -64,9 +64,9 @@
       "url": "https://github.com/tokio-rs/tokio",
       "description": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...",
       "programmingLanguage": "Rust",
-      "stars": 34098,
-      "forks": 3547,
-      "starsInPeriod": 35
+      "stars": 34120,
+      "forks": 3548,
+      "starsInPeriod": 27
     },
     {
       "rank": 7,
@@ -74,9 +74,9 @@
       "url": "https://github.com/pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "programmingLanguage": "Rust",
-      "stars": 129138,
-      "forks": 7909,
-      "starsInPeriod": 386
+      "stars": 129287,
+      "forks": 7917,
+      "starsInPeriod": 400
     },
     {
       "rank": 8,
@@ -84,9 +84,9 @@
       "url": "https://github.com/zeroclaw-labs/zeroclaw",
       "description": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
       "programmingLanguage": "Rust",
-      "stars": 33860,
+      "stars": 33868,
       "forks": 5105,
-      "starsInPeriod": 27
+      "starsInPeriod": 25
     },
     {
       "rank": 9,
@@ -94,9 +94,9 @@
       "url": "https://github.com/fabio-rovai/open-ontologies",
       "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
       "programmingLanguage": "Rust",
-      "stars": 3415,
-      "forks": 385,
-      "starsInPeriod": 81
+      "stars": 3467,
+      "forks": 392,
+      "starsInPeriod": 125
     },
     {
       "rank": 10,
@@ -104,9 +104,9 @@
       "url": "https://github.com/henjicc/say-it",
       "description": "开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dictation, polishing, voice rewrite, screen assistant & subtitles",
       "programmingLanguage": "Rust",
-      "stars": 538,
+      "stars": 551,
       "forks": 34,
-      "starsInPeriod": 86
+      "starsInPeriod": 68
     },
     {
       "rank": 11,
@@ -114,9 +114,9 @@
       "url": "https://github.com/shadijhade/glint",
       "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
       "programmingLanguage": "Rust",
-      "stars": 464,
-      "forks": 36,
-      "starsInPeriod": 125
+      "stars": 488,
+      "forks": 37,
+      "starsInPeriod": 124
     }
   ]
 }

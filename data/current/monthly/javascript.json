@@ -4,7 +4,7 @@
   "period": "monthly",
   "language": "javascript",
   "sourceUrl": "https://github.com/trending/javascript?since=monthly",
-  "observedAt": "2026-12-21T15:14:49Z",
+  "observedAt": "2026-12-22T00:33:20Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "programmingLanguage": "JavaScript",
-      "stars": 12570,
-      "forks": 1472,
-      "starsInPeriod": 4445
+      "stars": 12624,
+      "forks": 1478,
+      "starsInPeriod": 4655
     },
     {
       "rank": 2,
@@ -24,109 +24,119 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "programmingLanguage": "JavaScript",
-      "stars": 43580,
-      "forks": 2871,
-      "starsInPeriod": 8968
+      "stars": 43674,
+      "forks": 2879,
+      "starsInPeriod": 9475
     },
     {
       "rank": 3,
+      "fullName": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "programmingLanguage": "JavaScript",
+      "stars": 31674,
+      "forks": 4239,
+      "starsInPeriod": 12331
+    },
+    {
+      "rank": 4,
       "fullName": "mrdoob/three.js",
       "url": "https://github.com/mrdoob/three.js",
       "description": "JavaScript 3D Library.",
       "programmingLanguage": "JavaScript",
-      "stars": 121893,
-      "forks": 37400,
-      "starsInPeriod": 2986
+      "stars": 121963,
+      "forks": 37410,
+      "starsInPeriod": 3039
     },
     {
-      "rank": 4,
+      "rank": 5,
       "fullName": "coreyhaines31/marketingskills",
       "url": "https://github.com/coreyhaines31/marketingskills",
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "programmingLanguage": "JavaScript",
-      "stars": 67553,
-      "forks": 10125,
-      "starsInPeriod": 5910
+      "stars": 67631,
+      "forks": 10144,
+      "starsInPeriod": 5940
     },
     {
-      "rank": 5,
+      "rank": 6,
       "fullName": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "programmingLanguage": "JavaScript",
-      "stars": 217608,
-      "forks": 12827,
-      "starsInPeriod": 22408
+      "stars": 217789,
+      "forks": 12849,
+      "starsInPeriod": 22292
     },
     {
-      "rank": 6,
+      "rank": 7,
       "fullName": "tt-a1i/archify",
       "url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "programmingLanguage": "JavaScript",
-      "stars": 112940,
-      "forks": 7776,
-      "starsInPeriod": 14814
+      "stars": 113026,
+      "forks": 7775,
+      "starsInPeriod": 14867
     },
     {
-      "rank": 7,
+      "rank": 8,
       "fullName": "Anil-matcha/Open-Generative-AI",
       "url": "https://github.com/Anil-matcha/Open-Generative-AI",
       "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
       "programmingLanguage": "JavaScript",
-      "stars": 39657,
-      "forks": 7631,
-      "starsInPeriod": 4193
+      "stars": 39698,
+      "forks": 7637,
+      "starsInPeriod": 4187
     },
     {
-      "rank": 8,
+      "rank": 9,
       "fullName": "citrolabs/ego-lite",
       "url": "https://github.com/citrolabs/ego-lite",
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "programmingLanguage": "JavaScript",
-      "stars": 29064,
-      "forks": 1645,
-      "starsInPeriod": 5142
+      "stars": 29103,
+      "forks": 1647,
+      "starsInPeriod": 5276
     },
     {
-      "rank": 9,
+      "rank": 10,
       "fullName": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "programmingLanguage": "JavaScript",
-      "stars": 326089,
-      "forks": 47655,
-      "starsInPeriod": 19132
+      "stars": 326307,
+      "forks": 47658,
+      "starsInPeriod": 19144
     },
     {
-      "rank": 10,
+      "rank": 11,
       "fullName": "jackwener/OpenCLI",
       "url": "https://github.com/jackwener/OpenCLI",
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "programmingLanguage": "JavaScript",
-      "stars": 33692,
-      "forks": 3277,
-      "starsInPeriod": 2563
+      "stars": 33697,
+      "forks": 3276,
+      "starsInPeriod": 2591
     },
     {
-      "rank": 11,
+      "rank": 12,
       "fullName": "zarazhangrui/frontend-slides",
       "url": "https://github.com/zarazhangrui/frontend-slides",
       "description": "Create beautiful slides on the web using a coding agent's frontend skills",
       "programmingLanguage": "JavaScript",
-      "stars": 34866,
-      "forks": 2628,
-      "starsInPeriod": 2225
+      "stars": 34876,
+      "forks": 2632,
+      "starsInPeriod": 2244
     },
     {
-      "rank": 12,
+      "rank": 13,
       "fullName": "serhii-londar/open-source-mac-os-apps",
       "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
       "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
       "programmingLanguage": "JavaScript",
-      "stars": 52458,
-      "forks": 3868,
-      "starsInPeriod": 1069
+      "stars": 52462,
+      "forks": 3873,
+      "starsInPeriod": 1068
     }
   ]
 }
