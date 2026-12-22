@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go",
-  "observedAt": "2026-12-22T13:58:21Z",
+  "observedAt": "2026-12-22T23:04:09Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "programmingLanguage": "Go",
-      "stars": 59840,
-      "forks": 4641,
+      "stars": 59966,
+      "forks": 4651,
       "starsInPeriod": 55
     },
     {
@@ -24,7 +24,7 @@
       "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
       "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
       "programmingLanguage": "Go",
-      "stars": 10199,
+      "stars": 10210,
       "forks": 1500,
       "starsInPeriod": 51
     },
@@ -34,8 +34,8 @@
       "url": "https://github.com/HuskerMinion/techo5",
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "programmingLanguage": "Go",
-      "stars": 1883,
-      "forks": 232,
+      "stars": 1901,
+      "forks": 233,
       "starsInPeriod": 355
     },
     {
@@ -44,8 +44,8 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "programmingLanguage": "Go",
-      "stars": 49399,
-      "forks": 17794,
+      "stars": 49775,
+      "forks": 17941,
       "starsInPeriod": 1064
     },
     {
@@ -54,8 +54,8 @@
       "url": "https://github.com/Tencent/WeKnora",
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "programmingLanguage": "Go",
-      "stars": 39836,
-      "forks": 5726,
+      "stars": 39844,
+      "forks": 5728,
       "starsInPeriod": 61
     },
     {
@@ -64,107 +64,117 @@
       "url": "https://github.com/QuantumNous/new-api",
       "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
       "programmingLanguage": "Go",
-      "stars": 53997,
-      "forks": 13229,
+      "stars": 54018,
+      "forks": 13237,
       "starsInPeriod": 84
     },
     {
       "rank": 7,
+      "fullName": "Christ9038/Ydisks-Xianyu-Helper",
+      "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
+      "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
+      "programmingLanguage": "Go",
+      "stars": 2922,
+      "forks": 744,
+      "starsInPeriod": 59
+    },
+    {
+      "rank": 8,
       "fullName": "aoci-spec/aoci-code",
       "url": "https://github.com/aoci-spec/aoci-code",
       "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
       "programmingLanguage": "Go",
-      "stars": 3393,
+      "stars": 3399,
       "forks": 303,
       "starsInPeriod": 17
     },
     {
-      "rank": 8,
+      "rank": 9,
       "fullName": "router-for-me/CLIProxyAPI",
       "url": "https://github.com/router-for-me/CLIProxyAPI",
       "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
       "programmingLanguage": "Go",
-      "stars": 61129,
-      "forks": 9365,
+      "stars": 61146,
+      "forks": 9364,
       "starsInPeriod": 57
     },
     {
-      "rank": 9,
+      "rank": 10,
       "fullName": "semaphoreui/semaphore",
       "url": "https://github.com/semaphoreui/semaphore",
       "description": "Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.",
       "programmingLanguage": "Go",
-      "stars": 14605,
+      "stars": 14608,
       "forks": 1370,
       "starsInPeriod": 14
     },
     {
-      "rank": 10,
+      "rank": 11,
       "fullName": "juanfont/headscale",
       "url": "https://github.com/juanfont/headscale",
       "description": "An open source, self-hosted implementation of the Tailscale control server",
       "programmingLanguage": "Go",
-      "stars": 47190,
-      "forks": 2701,
+      "stars": 47208,
+      "forks": 2702,
       "starsInPeriod": 57
     },
     {
-      "rank": 11,
+      "rank": 12,
       "fullName": "armanlife/arman-vpn-client",
       "url": "https://github.com/armanlife/arman-vpn-client",
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "programmingLanguage": "Go",
-      "stars": 1693,
-      "forks": 140,
+      "stars": 1706,
+      "forks": 141,
       "starsInPeriod": 63
     },
     {
-      "rank": 12,
+      "rank": 13,
       "fullName": "dagucloud/dagu",
       "url": "https://github.com/dagucloud/dagu",
       "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
       "programmingLanguage": "Go",
-      "stars": 4893,
-      "forks": 495,
+      "stars": 4899,
+      "forks": 497,
       "starsInPeriod": 10
     },
     {
-      "rank": 13,
+      "rank": 14,
       "fullName": "crowdsecurity/crowdsec",
       "url": "https://github.com/crowdsecurity/crowdsec",
       "description": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
       "programmingLanguage": "Go",
-      "stars": 16238,
-      "forks": 818,
+      "stars": 16260,
+      "forks": 819,
       "starsInPeriod": 20
     },
     {
-      "rank": 14,
+      "rank": 15,
       "fullName": "Wei-Shaw/sub2api",
       "url": "https://github.com/Wei-Shaw/sub2api",
       "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
       "programmingLanguage": "Go",
-      "stars": 47944,
-      "forks": 10461,
+      "stars": 47960,
+      "forks": 10466,
       "starsInPeriod": 88
     },
     {
-      "rank": 15,
+      "rank": 16,
       "fullName": "avelino/awesome-go",
       "url": "https://github.com/avelino/awesome-go",
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "programmingLanguage": "Go",
-      "stars": 201133,
-      "forks": 13898,
+      "stars": 201211,
+      "forks": 13897,
       "starsInPeriod": 235
     },
     {
-      "rank": 16,
+      "rank": 17,
       "fullName": "bitxeno/atvloadly",
       "url": "https://github.com/bitxeno/atvloadly",
       "description": "Easily sideload the IPA to AppleTV",
       "programmingLanguage": "Go",
-      "stars": 1948,
+      "stars": 1950,
       "forks": 126,
       "starsInPeriod": 8
     }
