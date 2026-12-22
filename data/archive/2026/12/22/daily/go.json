@@ -5,22 +5,36 @@
   "period": "daily",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go",
-  "updatedAt": "2026-12-22T00:33:04Z",
+  "updatedAt": "2026-12-22T13:58:21Z",
   "latestStatus": "complete",
   "latestIssues": [],
   "items": [
     {
       "fullName": "HuskerMinion/techo5",
       "url": "https://github.com/HuskerMinion/techo5",
-      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "programmingLanguage": "Go",
-      "stars": 1714,
-      "forks": 226,
-      "starsInPeriod": 159,
+      "stars": 1883,
+      "forks": 232,
+      "starsInPeriod": 355,
+      "bestRank": 1,
+      "latestRank": 3,
+      "firstSeenAt": "2026-12-22T00:33:04Z",
+      "lastSeenAt": "2026-12-22T13:58:21Z",
+      "appearances": 2
+    },
+    {
+      "fullName": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "programmingLanguage": "Go",
+      "stars": 59840,
+      "forks": 4641,
+      "starsInPeriod": 55,
       "bestRank": 1,
       "latestRank": 1,
-      "firstSeenAt": "2026-12-22T00:33:04Z",
-      "lastSeenAt": "2026-12-22T00:33:04Z",
+      "firstSeenAt": "2026-12-22T13:58:21Z",
+      "lastSeenAt": "2026-12-22T13:58:21Z",
       "appearances": 1
     },
     {
@@ -35,6 +49,20 @@
       "latestRank": 2,
       "firstSeenAt": "2026-12-22T00:33:04Z",
       "lastSeenAt": "2026-12-22T00:33:04Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "CarterPerez-dev/Cybersecurity-Projects",
+      "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
+      "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
+      "programmingLanguage": "Go",
+      "stars": 10199,
+      "forks": 1500,
+      "starsInPeriod": 51,
+      "bestRank": 2,
+      "latestRank": 2,
+      "firstSeenAt": "2026-12-22T13:58:21Z",
+      "lastSeenAt": "2026-12-22T13:58:21Z",
       "appearances": 1
     },
     {
@@ -66,6 +94,20 @@
       "appearances": 1
     },
     {
+      "fullName": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "programmingLanguage": "Go",
+      "stars": 49399,
+      "forks": 17794,
+      "starsInPeriod": 1064,
+      "bestRank": 4,
+      "latestRank": 4,
+      "firstSeenAt": "2026-12-22T13:58:21Z",
+      "lastSeenAt": "2026-12-22T13:58:21Z",
+      "appearances": 1
+    },
+    {
       "fullName": "google-gemini/gemini-api-cli",
       "url": "https://github.com/google-gemini/gemini-api-cli",
       "description": "An (experimental) CLI for the Gemini API",
@@ -77,6 +119,20 @@
       "latestRank": 5,
       "firstSeenAt": "2026-12-22T00:33:04Z",
       "lastSeenAt": "2026-12-22T00:33:04Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "Tencent/WeKnora",
+      "url": "https://github.com/Tencent/WeKnora",
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "programmingLanguage": "Go",
+      "stars": 39836,
+      "forks": 5726,
+      "starsInPeriod": 61,
+      "bestRank": 5,
+      "latestRank": 5,
+      "firstSeenAt": "2026-12-22T13:58:21Z",
+      "lastSeenAt": "2026-12-22T13:58:21Z",
       "appearances": 1
     },
     {
@@ -94,6 +150,20 @@
       "appearances": 1
     },
     {
+      "fullName": "QuantumNous/new-api",
+      "url": "https://github.com/QuantumNous/new-api",
+      "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+      "programmingLanguage": "Go",
+      "stars": 53997,
+      "forks": 13229,
+      "starsInPeriod": 84,
+      "bestRank": 6,
+      "latestRank": 6,
+      "firstSeenAt": "2026-12-22T13:58:21Z",
+      "lastSeenAt": "2026-12-22T13:58:21Z",
+      "appearances": 1
+    },
+    {
       "fullName": "mudler/LocalAI",
       "url": "https://github.com/mudler/LocalAI",
       "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
@@ -105,6 +175,20 @@
       "latestRank": 7,
       "firstSeenAt": "2026-12-22T00:33:04Z",
       "lastSeenAt": "2026-12-22T00:33:04Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "aoci-spec/aoci-code",
+      "url": "https://github.com/aoci-spec/aoci-code",
+      "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
+      "programmingLanguage": "Go",
+      "stars": 3393,
+      "forks": 303,
+      "starsInPeriod": 17,
+      "bestRank": 7,
+      "latestRank": 7,
+      "firstSeenAt": "2026-12-22T13:58:21Z",
+      "lastSeenAt": "2026-12-22T13:58:21Z",
       "appearances": 1
     },
     {
@@ -122,6 +206,20 @@
       "appearances": 1
     },
     {
+      "fullName": "router-for-me/CLIProxyAPI",
+      "url": "https://github.com/router-for-me/CLIProxyAPI",
+      "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
+      "programmingLanguage": "Go",
+      "stars": 61129,
+      "forks": 9365,
+      "starsInPeriod": 57,
+      "bestRank": 8,
+      "latestRank": 8,
+      "firstSeenAt": "2026-12-22T13:58:21Z",
+      "lastSeenAt": "2026-12-22T13:58:21Z",
+      "appearances": 1
+    },
+    {
       "fullName": "github/github-mcp-server",
       "url": "https://github.com/github/github-mcp-server",
       "description": "GitHub's official MCP Server",
@@ -133,6 +231,20 @@
       "latestRank": 9,
       "firstSeenAt": "2026-12-22T00:33:04Z",
       "lastSeenAt": "2026-12-22T00:33:04Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "semaphoreui/semaphore",
+      "url": "https://github.com/semaphoreui/semaphore",
+      "description": "Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.",
+      "programmingLanguage": "Go",
+      "stars": 14605,
+      "forks": 1370,
+      "starsInPeriod": 14,
+      "bestRank": 9,
+      "latestRank": 9,
+      "firstSeenAt": "2026-12-22T13:58:21Z",
+      "lastSeenAt": "2026-12-22T13:58:21Z",
       "appearances": 1
     },
     {
@@ -150,6 +262,20 @@
       "appearances": 1
     },
     {
+      "fullName": "juanfont/headscale",
+      "url": "https://github.com/juanfont/headscale",
+      "description": "An open source, self-hosted implementation of the Tailscale control server",
+      "programmingLanguage": "Go",
+      "stars": 47190,
+      "forks": 2701,
+      "starsInPeriod": 57,
+      "bestRank": 10,
+      "latestRank": 10,
+      "firstSeenAt": "2026-12-22T13:58:21Z",
+      "lastSeenAt": "2026-12-22T13:58:21Z",
+      "appearances": 1
+    },
+    {
       "fullName": "getarcaneapp/arcane",
       "url": "https://github.com/getarcaneapp/arcane",
       "description": "Modern Docker Management, Designed for Everyone",
@@ -161,6 +287,20 @@
       "latestRank": 11,
       "firstSeenAt": "2026-12-22T00:33:04Z",
       "lastSeenAt": "2026-12-22T00:33:04Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "armanlife/arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "programmingLanguage": "Go",
+      "stars": 1693,
+      "forks": 140,
+      "starsInPeriod": 63,
+      "bestRank": 11,
+      "latestRank": 11,
+      "firstSeenAt": "2026-12-22T13:58:21Z",
+      "lastSeenAt": "2026-12-22T13:58:21Z",
       "appearances": 1
     },
     {
@@ -178,6 +318,20 @@
       "appearances": 1
     },
     {
+      "fullName": "dagucloud/dagu",
+      "url": "https://github.com/dagucloud/dagu",
+      "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
+      "programmingLanguage": "Go",
+      "stars": 4893,
+      "forks": 495,
+      "starsInPeriod": 10,
+      "bestRank": 12,
+      "latestRank": 12,
+      "firstSeenAt": "2026-12-22T13:58:21Z",
+      "lastSeenAt": "2026-12-22T13:58:21Z",
+      "appearances": 1
+    },
+    {
       "fullName": "syncthing/syncthing",
       "url": "https://github.com/syncthing/syncthing",
       "description": "Open Source Continuous File Synchronization",
@@ -192,6 +346,20 @@
       "appearances": 1
     },
     {
+      "fullName": "crowdsecurity/crowdsec",
+      "url": "https://github.com/crowdsecurity/crowdsec",
+      "description": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
+      "programmingLanguage": "Go",
+      "stars": 16238,
+      "forks": 818,
+      "starsInPeriod": 20,
+      "bestRank": 13,
+      "latestRank": 13,
+      "firstSeenAt": "2026-12-22T13:58:21Z",
+      "lastSeenAt": "2026-12-22T13:58:21Z",
+      "appearances": 1
+    },
+    {
       "fullName": "benbjohnson/litestream",
       "url": "https://github.com/benbjohnson/litestream",
       "description": "Streaming replication for SQLite.",
@@ -203,6 +371,48 @@
       "latestRank": 14,
       "firstSeenAt": "2026-12-22T00:33:04Z",
       "lastSeenAt": "2026-12-22T00:33:04Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "Wei-Shaw/sub2api",
+      "url": "https://github.com/Wei-Shaw/sub2api",
+      "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+      "programmingLanguage": "Go",
+      "stars": 47944,
+      "forks": 10461,
+      "starsInPeriod": 88,
+      "bestRank": 14,
+      "latestRank": 14,
+      "firstSeenAt": "2026-12-22T13:58:21Z",
+      "lastSeenAt": "2026-12-22T13:58:21Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "programmingLanguage": "Go",
+      "stars": 201133,
+      "forks": 13898,
+      "starsInPeriod": 235,
+      "bestRank": 15,
+      "latestRank": 15,
+      "firstSeenAt": "2026-12-22T13:58:21Z",
+      "lastSeenAt": "2026-12-22T13:58:21Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "bitxeno/atvloadly",
+      "url": "https://github.com/bitxeno/atvloadly",
+      "description": "Easily sideload the IPA to AppleTV",
+      "programmingLanguage": "Go",
+      "stars": 1948,
+      "forks": 126,
+      "starsInPeriod": 8,
+      "bestRank": 16,
+      "latestRank": 16,
+      "firstSeenAt": "2026-12-22T13:58:21Z",
+      "lastSeenAt": "2026-12-22T13:58:21Z",
       "appearances": 1
     }
   ]

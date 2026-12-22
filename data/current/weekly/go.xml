@@ -4,265 +4,253 @@
     <title>GitHub Trending — weekly — go</title>
     <link>https://github.com/trending/go?since=weekly</link>
     <description>GitHub Trending — weekly — go</description>
-    <lastBuildDate>Tue, 22 Dec 2026 00:33:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:58:24 GMT</lastBuildDate>
     <ght:schemaVersion>1</ght:schemaVersion>
     <ght:kind>snapshot</ght:kind>
     <ght:period>weekly</ght:period>
     <ght:language>go</ght:language>
-    <ght:observedAt>2026-12-22T00:33:08Z</ght:observedAt>
+    <ght:observedAt>2026-12-22T13:58:24Z</ght:observedAt>
     <ght:status>complete</ght:status>
     <ght:issues />
-    <item>
-      <title>abhinavxd/libredesk</title>
-      <link>https://github.com/abhinavxd/libredesk</link>
-      <description>Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.</description>
-      <guid isPermaLink="true">https://github.com/abhinavxd/libredesk</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>1</ght:rank>
-      <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>5675</ght:stars>
-      <ght:forks>528</ght:forks>
-      <ght:starsInPeriod>1010</ght:starsInPeriod>
-    </item>
     <item>
       <title>aquasecurity/trivy</title>
       <link>https://github.com/aquasecurity/trivy</link>
       <description>Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
       <guid isPermaLink="true">https://github.com/aquasecurity/trivy</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>2</ght:rank>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>1</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>41265</ght:stars>
-      <ght:forks>1107</ght:forks>
+      <ght:stars>41284</ght:stars>
+      <ght:forks>1111</ght:forks>
       <ght:starsInPeriod>1086</ght:starsInPeriod>
     </item>
     <item>
-      <title>gofiber/fiber</title>
-      <link>https://github.com/gofiber/fiber</link>
-      <description>⚡️ Express inspired web framework written in Go</description>
-      <guid isPermaLink="true">https://github.com/gofiber/fiber</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>3</ght:rank>
+      <title>t8y2/motty</title>
+      <link>https://github.com/t8y2/motty</link>
+      <description>SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.</description>
+      <guid isPermaLink="true">https://github.com/t8y2/motty</guid>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>2</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>41134</ght:stars>
-      <ght:forks>2183</ght:forks>
-      <ght:starsInPeriod>752</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>HelixDB/helix-foundry</title>
-      <link>https://github.com/HelixDB/helix-foundry</link>
-      <description>Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.</description>
-      <guid isPermaLink="true">https://github.com/HelixDB/helix-foundry</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>4</ght:rank>
-      <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>2775</ght:stars>
-      <ght:forks>376</ght:forks>
-      <ght:starsInPeriod>182</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>sundowndev/phoneinfoga</title>
-      <link>https://github.com/sundowndev/phoneinfoga</link>
-      <description>Information gathering framework for phone numbers</description>
-      <guid isPermaLink="true">https://github.com/sundowndev/phoneinfoga</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>5</ght:rank>
-      <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>19062</ght:stars>
-      <ght:forks>6646</ght:forks>
-      <ght:starsInPeriod>183</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>betterleaks/betterleaks</title>
-      <link>https://github.com/betterleaks/betterleaks</link>
-      <description>Find leaked secrets everywhere.</description>
-      <guid isPermaLink="true">https://github.com/betterleaks/betterleaks</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>6</ght:rank>
-      <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>3641</ght:stars>
-      <ght:forks>280</ght:forks>
-      <ght:starsInPeriod>306</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>HuskerMinion/techo5</title>
-      <link>https://github.com/HuskerMinion/techo5</link>
-      <description>Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.</description>
-      <guid isPermaLink="true">https://github.com/HuskerMinion/techo5</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>7</ght:rank>
-      <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>1714</ght:stars>
-      <ght:forks>226</ght:forks>
-      <ght:starsInPeriod>454</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>milvus-io/milvus</title>
-      <link>https://github.com/milvus-io/milvus</link>
-      <description>Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search</description>
-      <guid isPermaLink="true">https://github.com/milvus-io/milvus</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>8</ght:rank>
-      <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>46924</ght:stars>
-      <ght:forks>4380</ght:forks>
-      <ght:starsInPeriod>66</ght:starsInPeriod>
+      <ght:stars>5237</ght:stars>
+      <ght:forks>483</ght:forks>
+      <ght:starsInPeriod>973</ght:starsInPeriod>
     </item>
     <item>
       <title>aldinokemal/go-whatsapp-web-multidevice</title>
       <link>https://github.com/aldinokemal/go-whatsapp-web-multidevice</link>
       <description>GOWA - WhatsApp REST API with support for UI, Voice &amp; Video Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.</description>
       <guid isPermaLink="true">https://github.com/aldinokemal/go-whatsapp-web-multidevice</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>9</ght:rank>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>3</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>5313</ght:stars>
-      <ght:forks>1299</ght:forks>
+      <ght:stars>5320</ght:stars>
+      <ght:forks>1302</ght:forks>
       <ght:starsInPeriod>116</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>sundowndev/phoneinfoga</title>
+      <link>https://github.com/sundowndev/phoneinfoga</link>
+      <description>Information gathering framework for phone numbers</description>
+      <guid isPermaLink="true">https://github.com/sundowndev/phoneinfoga</guid>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>4</ght:rank>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>19069</ght:stars>
+      <ght:forks>6653</ght:forks>
+      <ght:starsInPeriod>183</ght:starsInPeriod>
     </item>
     <item>
       <title>ollama/ollama</title>
       <link>https://github.com/ollama/ollama</link>
       <description>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</description>
       <guid isPermaLink="true">https://github.com/ollama/ollama</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>10</ght:rank>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>5</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>190976</ght:stars>
-      <ght:forks>19783</ght:forks>
+      <ght:stars>191047</ght:stars>
+      <ght:forks>19810</ght:forks>
       <ght:starsInPeriod>950</ght:starsInPeriod>
     </item>
     <item>
-      <title>siderolabs/talos</title>
-      <link>https://github.com/siderolabs/talos</link>
-      <description>Talos Linux is a modern Linux distribution built for Kubernetes.</description>
-      <guid isPermaLink="true">https://github.com/siderolabs/talos</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>11</ght:rank>
+      <title>HuskerMinion/techo5</title>
+      <link>https://github.com/HuskerMinion/techo5</link>
+      <description>Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.</description>
+      <guid isPermaLink="true">https://github.com/HuskerMinion/techo5</guid>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>6</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>11748</ght:stars>
-      <ght:forks>997</ght:forks>
-      <ght:starsInPeriod>67</ght:starsInPeriod>
+      <ght:stars>1883</ght:stars>
+      <ght:forks>232</ght:forks>
+      <ght:starsInPeriod>454</ght:starsInPeriod>
     </item>
     <item>
-      <title>dagucloud/dagu</title>
-      <link>https://github.com/dagucloud/dagu</link>
-      <description>Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.</description>
-      <guid isPermaLink="true">https://github.com/dagucloud/dagu</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>12</ght:rank>
+      <title>betterleaks/betterleaks</title>
+      <link>https://github.com/betterleaks/betterleaks</link>
+      <description>Find leaked secrets everywhere.</description>
+      <guid isPermaLink="true">https://github.com/betterleaks/betterleaks</guid>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>7</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>4890</ght:stars>
-      <ght:forks>494</ght:forks>
-      <ght:starsInPeriod>66</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>Armur-Ai/Pentest-Swarm-AI</title>
-      <link>https://github.com/Armur-Ai/Pentest-Swarm-AI</link>
-      <description>Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.</description>
-      <guid isPermaLink="true">https://github.com/Armur-Ai/Pentest-Swarm-AI</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>13</ght:rank>
-      <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>3781</ght:stars>
-      <ght:forks>749</ght:forks>
-      <ght:starsInPeriod>243</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>misakano7545/workbuddy2api-panel</title>
-      <link>https://github.com/misakano7545/workbuddy2api-panel</link>
-      <description>把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支</description>
-      <guid isPermaLink="true">https://github.com/misakano7545/workbuddy2api-panel</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>14</ght:rank>
-      <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>2172</ght:stars>
-      <ght:forks>525</ght:forks>
-      <ght:starsInPeriod>276</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>eugenioenko/ttt</title>
-      <link>https://github.com/eugenioenko/ttt</link>
-      <description>TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.</description>
-      <guid isPermaLink="true">https://github.com/eugenioenko/ttt</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>15</ght:rank>
-      <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>1456</ght:stars>
-      <ght:forks>181</ght:forks>
-      <ght:starsInPeriod>160</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>external-secrets/external-secrets</title>
-      <link>https://github.com/external-secrets/external-secrets</link>
-      <description>External Secrets Operator reads information from a third-party service like AWS Secrets Manager and automatically injects the values as Kubernetes Secrets.</description>
-      <guid isPermaLink="true">https://github.com/external-secrets/external-secrets</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>16</ght:rank>
-      <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>7016</ght:stars>
-      <ght:forks>1528</ght:forks>
-      <ght:starsInPeriod>17</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>superplanehq/superplane</title>
-      <link>https://github.com/superplanehq/superplane</link>
-      <description>Open Source workflow engine for building your own software factory.</description>
-      <guid isPermaLink="true">https://github.com/superplanehq/superplane</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>17</ght:rank>
-      <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>10622</ght:stars>
-      <ght:forks>763</ght:forks>
-      <ght:starsInPeriod>168</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>d2lang/d2</title>
-      <link>https://github.com/d2lang/d2</link>
-      <description>D2 is a modern diagram scripting language that turns text to diagrams.</description>
-      <guid isPermaLink="true">https://github.com/d2lang/d2</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>18</ght:rank>
-      <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>26281</ght:stars>
-      <ght:forks>821</ght:forks>
-      <ght:starsInPeriod>118</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>vshulcz/deja-vu</title>
-      <link>https://github.com/vshulcz/deja-vu</link>
-      <description>Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.</description>
-      <guid isPermaLink="true">https://github.com/vshulcz/deja-vu</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>19</ght:rank>
-      <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>1965</ght:stars>
-      <ght:forks>289</ght:forks>
-      <ght:starsInPeriod>99</ght:starsInPeriod>
+      <ght:stars>3651</ght:stars>
+      <ght:forks>282</ght:forks>
+      <ght:starsInPeriod>306</ght:starsInPeriod>
     </item>
     <item>
       <title>mudler/LocalAI</title>
       <link>https://github.com/mudler/LocalAI</link>
       <description>LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.</description>
       <guid isPermaLink="true">https://github.com/mudler/LocalAI</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>20</ght:rank>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>8</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>51054</ght:stars>
-      <ght:forks>4722</ght:forks>
+      <ght:stars>51078</ght:stars>
+      <ght:forks>4726</ght:forks>
       <ght:starsInPeriod>196</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>dagucloud/dagu</title>
+      <link>https://github.com/dagucloud/dagu</link>
+      <description>Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.</description>
+      <guid isPermaLink="true">https://github.com/dagucloud/dagu</guid>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>9</ght:rank>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>4893</ght:stars>
+      <ght:forks>495</ght:forks>
+      <ght:starsInPeriod>66</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>eugenioenko/ttt</title>
+      <link>https://github.com/eugenioenko/ttt</link>
+      <description>TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.</description>
+      <guid isPermaLink="true">https://github.com/eugenioenko/ttt</guid>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>10</ght:rank>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>1460</ght:stars>
+      <ght:forks>181</ght:forks>
+      <ght:starsInPeriod>160</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>HelixDB/helix-foundry</title>
+      <link>https://github.com/HelixDB/helix-foundry</link>
+      <description>Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.</description>
+      <guid isPermaLink="true">https://github.com/HelixDB/helix-foundry</guid>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>11</ght:rank>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>2800</ght:stars>
+      <ght:forks>382</ght:forks>
+      <ght:starsInPeriod>182</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>misakano7545/workbuddy2api-panel</title>
+      <link>https://github.com/misakano7545/workbuddy2api-panel</link>
+      <description>把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支</description>
+      <guid isPermaLink="true">https://github.com/misakano7545/workbuddy2api-panel</guid>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>12</ght:rank>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>2196</ght:stars>
+      <ght:forks>528</ght:forks>
+      <ght:starsInPeriod>276</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>Armur-Ai/Pentest-Swarm-AI</title>
+      <link>https://github.com/Armur-Ai/Pentest-Swarm-AI</link>
+      <description>Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.</description>
+      <guid isPermaLink="true">https://github.com/Armur-Ai/Pentest-Swarm-AI</guid>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>13</ght:rank>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>3794</ght:stars>
+      <ght:forks>750</ght:forks>
+      <ght:starsInPeriod>243</ght:starsInPeriod>
     </item>
     <item>
       <title>meshery/meshery</title>
       <link>https://github.com/meshery/meshery</link>
       <description>Meshery, the cloud native manager</description>
       <guid isPermaLink="true">https://github.com/meshery/meshery</guid>
-      <pubDate>Tue, 22 Dec 2026 00:33:08 GMT</pubDate>
-      <ght:rank>21</ght:rank>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>14</ght:rank>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>12616</ght:stars>
-      <ght:forks>4591</ght:forks>
+      <ght:stars>12629</ght:stars>
+      <ght:forks>4601</ght:forks>
       <ght:starsInPeriod>120</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>pocket-id/pocket-id</title>
+      <link>https://github.com/pocket-id/pocket-id</link>
+      <description>The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.</description>
+      <guid isPermaLink="true">https://github.com/pocket-id/pocket-id</guid>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>15</ght:rank>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>11133</ght:stars>
+      <ght:forks>387</ght:forks>
+      <ght:starsInPeriod>183</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>milvus-io/milvus</title>
+      <link>https://github.com/milvus-io/milvus</link>
+      <description>Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search</description>
+      <guid isPermaLink="true">https://github.com/milvus-io/milvus</guid>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>16</ght:rank>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>46931</ght:stars>
+      <ght:forks>4379</ght:forks>
+      <ght:starsInPeriod>66</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>traefik/traefik</title>
+      <link>https://github.com/traefik/traefik</link>
+      <description>The Cloud Native Application Proxy</description>
+      <guid isPermaLink="true">https://github.com/traefik/traefik</guid>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>17</ght:rank>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>66113</ght:stars>
+      <ght:forks>6407</ght:forks>
+      <ght:starsInPeriod>141</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>vllm-project/semantic-router</title>
+      <link>https://github.com/vllm-project/semantic-router</link>
+      <description>An open, programmable decision layer for models and compute.</description>
+      <guid isPermaLink="true">https://github.com/vllm-project/semantic-router</guid>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>18</ght:rank>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>6854</ght:stars>
+      <ght:forks>1265</ght:forks>
+      <ght:starsInPeriod>142</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>external-secrets/external-secrets</title>
+      <link>https://github.com/external-secrets/external-secrets</link>
+      <description>External Secrets Operator reads information from a third-party service like AWS Secrets Manager and automatically injects the values as Kubernetes Secrets.</description>
+      <guid isPermaLink="true">https://github.com/external-secrets/external-secrets</guid>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>19</ght:rank>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>7016</ght:stars>
+      <ght:forks>1530</ght:forks>
+      <ght:starsInPeriod>17</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>abhinavxd/libredesk</title>
+      <link>https://github.com/abhinavxd/libredesk</link>
+      <description>Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.</description>
+      <guid isPermaLink="true">https://github.com/abhinavxd/libredesk</guid>
+      <pubDate>Tue, 22 Dec 2026 13:58:24 GMT</pubDate>
+      <ght:rank>20</ght:rank>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>5694</ght:stars>
+      <ght:forks>531</ght:forks>
+      <ght:starsInPeriod>1010</ght:starsInPeriod>
     </item>
   </channel>
 </rss>
