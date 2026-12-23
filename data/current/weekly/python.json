@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python?since=weekly",
-  "observedAt": "2026-12-23T13:45:26Z",
+  "observedAt": "2026-12-23T22:54:52Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "programmingLanguage": "Python",
-      "stars": 22922,
-      "forks": 3897,
+      "stars": 23162,
+      "forks": 3931,
       "starsInPeriod": 7614
     },
     {
@@ -24,8 +24,8 @@
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "programmingLanguage": "Python",
-      "stars": 7837,
-      "forks": 776,
+      "stars": 7876,
+      "forks": 778,
       "starsInPeriod": 2379
     },
     {
@@ -34,18 +34,18 @@
       "url": "https://github.com/commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "programmingLanguage": "Python",
-      "stars": 66621,
-      "forks": 11696,
+      "stars": 66651,
+      "forks": 11700,
       "starsInPeriod": 2160
     },
     {
       "rank": 4,
       "fullName": "sickn33/agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "programmingLanguage": "Python",
-      "stars": 54554,
-      "forks": 7800,
+      "stars": 54678,
+      "forks": 7815,
       "starsInPeriod": 2515
     },
     {
@@ -54,8 +54,8 @@
       "url": "https://github.com/0x4m4/hexstrike-ai",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "programmingLanguage": "Python",
-      "stars": 16500,
-      "forks": 3368,
+      "stars": 16555,
+      "forks": 3373,
       "starsInPeriod": 1867
     },
     {
@@ -64,8 +64,8 @@
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "programmingLanguage": "Python",
-      "stars": 42863,
-      "forks": 6779,
+      "stars": 43117,
+      "forks": 6796,
       "starsInPeriod": 2103
     },
     {
@@ -74,108 +74,118 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "programmingLanguage": "Python",
-      "stars": 275642,
-      "forks": 63084,
+      "stars": 275736,
+      "forks": 63169,
       "starsInPeriod": 2988
     },
     {
       "rank": 8,
+      "fullName": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "programmingLanguage": "Python",
+      "stars": 8515,
+      "forks": 849,
+      "starsInPeriod": 1718
+    },
+    {
+      "rank": 9,
       "fullName": "Wan-Video/Wan2.2",
       "url": "https://github.com/Wan-Video/Wan2.2",
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "programmingLanguage": "Python",
-      "stars": 20608,
-      "forks": 2947,
+      "stars": 20646,
+      "forks": 2959,
       "starsInPeriod": 547
     },
     {
-      "rank": 9,
+      "rank": 10,
       "fullName": "mbillow/localthings",
       "url": "https://github.com/mbillow/localthings",
       "description": "Control your Samsung appliances from Home Assistant over your home network, with no cloud account.",
       "programmingLanguage": "Python",
-      "stars": 2003,
+      "stars": 2015,
       "forks": 221,
       "starsInPeriod": 282
     },
     {
-      "rank": 10,
+      "rank": 11,
       "fullName": "NVIDIA/garak",
       "url": "https://github.com/NVIDIA/garak",
       "description": "the LLM vulnerability scanner",
       "programmingLanguage": "Python",
-      "stars": 12766,
-      "forks": 1892,
+      "stars": 12906,
+      "forks": 1900,
       "starsInPeriod": 1924
     },
     {
-      "rank": 11,
+      "rank": 12,
       "fullName": "future-agi/future-agi",
       "url": "https://github.com/future-agi/future-agi",
       "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "programmingLanguage": "Python",
-      "stars": 3844,
-      "forks": 773,
+      "stars": 3853,
+      "forks": 775,
       "starsInPeriod": 1001
     },
     {
-      "rank": 12,
+      "rank": 13,
       "fullName": "shiyu-coder/Kronos",
       "url": "https://github.com/shiyu-coder/Kronos",
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "programmingLanguage": "Python",
-      "stars": 50557,
-      "forks": 8292,
+      "stars": 50585,
+      "forks": 8295,
       "starsInPeriod": 1188
     },
     {
-      "rank": 13,
+      "rank": 14,
       "fullName": "experientiallabs/experiential",
       "url": "https://github.com/experientiallabs/experiential",
       "description": "Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from your traffic to cut costs, recommend better models, and train a specialized model you own.",
       "programmingLanguage": "Python",
-      "stars": 25613,
-      "forks": 401,
+      "stars": 25714,
+      "forks": 402,
       "starsInPeriod": 2075
     },
     {
-      "rank": 14,
+      "rank": 15,
       "fullName": "wshobson/agents",
       "url": "https://github.com/wshobson/agents",
       "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
       "programmingLanguage": "Python",
-      "stars": 44056,
+      "stars": 44071,
       "forks": 4656,
       "starsInPeriod": 464
     },
     {
-      "rank": 15,
+      "rank": 16,
       "fullName": "livekit/agents",
       "url": "https://github.com/livekit/agents",
       "description": "A framework for building realtime voice AI agents 🤖🎙️📹",
       "programmingLanguage": "Python",
-      "stars": 16006,
-      "forks": 4428,
+      "stars": 16010,
+      "forks": 4433,
       "starsInPeriod": 388
     },
     {
-      "rank": 16,
+      "rank": 17,
       "fullName": "debpalash/VoiceStudio",
       "url": "https://github.com/debpalash/VoiceStudio",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "programmingLanguage": "Python",
-      "stars": 134507,
-      "forks": 15090,
+      "stars": 134702,
+      "forks": 15107,
       "starsInPeriod": 5854
     },
     {
-      "rank": 17,
+      "rank": 18,
       "fullName": "google-research/harness2",
       "url": "https://github.com/google-research/harness2",
       "description": null,
       "programmingLanguage": "Python",
-      "stars": 32824,
-      "forks": 3227,
+      "stars": 33031,
+      "forks": 3238,
       "starsInPeriod": 3192
     }
   ]
