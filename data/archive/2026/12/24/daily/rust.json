@@ -5,23 +5,37 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "updatedAt": "2026-12-24T06:00:31Z",
+  "updatedAt": "2026-12-24T13:50:24Z",
   "latestStatus": "complete",
   "latestIssues": [],
   "items": [
+    {
+      "fullName": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "programmingLanguage": "Rust",
+      "stars": 13950,
+      "forks": 1042,
+      "starsInPeriod": 378,
+      "bestRank": 1,
+      "latestRank": 1,
+      "firstSeenAt": "2026-12-24T06:00:31Z",
+      "lastSeenAt": "2026-12-24T13:50:24Z",
+      "appearances": 2
+    },
     {
       "fullName": "ruvnet/RuView",
       "url": "https://github.com/ruvnet/RuView",
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "programmingLanguage": "Rust",
-      "stars": 110186,
-      "forks": 14188,
-      "starsInPeriod": 649,
+      "stars": 110324,
+      "forks": 14204,
+      "starsInPeriod": 381,
       "bestRank": 1,
-      "latestRank": 1,
+      "latestRank": 11,
       "firstSeenAt": "2026-12-24T06:00:31Z",
-      "lastSeenAt": "2026-12-24T06:00:31Z",
-      "appearances": 1
+      "lastSeenAt": "2026-12-24T13:50:24Z",
+      "appearances": 2
     },
     {
       "fullName": "ardia-browser/ardia",
@@ -35,6 +49,20 @@
       "latestRank": 2,
       "firstSeenAt": "2026-12-24T06:00:31Z",
       "lastSeenAt": "2026-12-24T06:00:31Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "programmingLanguage": "Rust",
+      "stars": 9754,
+      "forks": 579,
+      "starsInPeriod": 124,
+      "bestRank": 2,
+      "latestRank": 2,
+      "firstSeenAt": "2026-12-24T13:50:24Z",
+      "lastSeenAt": "2026-12-24T13:50:24Z",
       "appearances": 1
     },
     {
@@ -52,6 +80,20 @@
       "appearances": 1
     },
     {
+      "fullName": "jazzenchen/agent-hud-open",
+      "url": "https://github.com/jazzenchen/agent-hud-open",
+      "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
+      "programmingLanguage": "Rust",
+      "stars": 1836,
+      "forks": 190,
+      "starsInPeriod": 167,
+      "bestRank": 3,
+      "latestRank": 3,
+      "firstSeenAt": "2026-12-24T13:50:24Z",
+      "lastSeenAt": "2026-12-24T13:50:24Z",
+      "appearances": 1
+    },
+    {
       "fullName": "dani-garcia/vaultwarden",
       "url": "https://github.com/dani-garcia/vaultwarden",
       "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
@@ -64,6 +106,34 @@
       "firstSeenAt": "2026-12-24T06:00:31Z",
       "lastSeenAt": "2026-12-24T06:00:31Z",
       "appearances": 1
+    },
+    {
+      "fullName": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "programmingLanguage": "Rust",
+      "stars": 130437,
+      "forks": 7979,
+      "starsInPeriod": 456,
+      "bestRank": 4,
+      "latestRank": 4,
+      "firstSeenAt": "2026-12-24T13:50:24Z",
+      "lastSeenAt": "2026-12-24T13:50:24Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "nautechsystems/nautilus_trader",
+      "url": "https://github.com/nautechsystems/nautilus_trader",
+      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
+      "programmingLanguage": "Rust",
+      "stars": 32745,
+      "forks": 4559,
+      "starsInPeriod": 142,
+      "bestRank": 5,
+      "latestRank": 5,
+      "firstSeenAt": "2026-12-24T06:00:31Z",
+      "lastSeenAt": "2026-12-24T13:50:24Z",
+      "appearances": 2
     },
     {
       "fullName": "rust-lang/rust",
@@ -80,17 +150,17 @@
       "appearances": 1
     },
     {
-      "fullName": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "fullName": "opengeos/RustGIS",
+      "url": "https://github.com/opengeos/RustGIS",
+      "description": "A fast, free and open-source GIS in pure Rust.",
       "programmingLanguage": "Rust",
-      "stars": 13849,
-      "forks": 1035,
-      "starsInPeriod": 640,
+      "stars": 3613,
+      "forks": 562,
+      "starsInPeriod": 81,
       "bestRank": 6,
       "latestRank": 6,
-      "firstSeenAt": "2026-12-24T06:00:31Z",
-      "lastSeenAt": "2026-12-24T06:00:31Z",
+      "firstSeenAt": "2026-12-24T13:50:24Z",
+      "lastSeenAt": "2026-12-24T13:50:24Z",
       "appearances": 1
     },
     {
@@ -108,6 +178,20 @@
       "appearances": 1
     },
     {
+      "fullName": "pola-rs/polars",
+      "url": "https://github.com/pola-rs/polars",
+      "description": "Extremely fast Query Engine for DataFrames, written in Rust",
+      "programmingLanguage": "Rust",
+      "stars": 40877,
+      "forks": 3345,
+      "starsInPeriod": 13,
+      "bestRank": 7,
+      "latestRank": 7,
+      "firstSeenAt": "2026-12-24T13:50:24Z",
+      "lastSeenAt": "2026-12-24T13:50:24Z",
+      "appearances": 1
+    },
+    {
       "fullName": "1jehuang/jcode",
       "url": "https://github.com/1jehuang/jcode",
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
@@ -119,6 +203,20 @@
       "latestRank": 8,
       "firstSeenAt": "2026-12-24T06:00:31Z",
       "lastSeenAt": "2026-12-24T06:00:31Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "storytold/effectcraft",
+      "url": "https://github.com/storytold/effectcraft",
+      "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
+      "programmingLanguage": "Rust",
+      "stars": 10145,
+      "forks": 4905,
+      "starsInPeriod": 29,
+      "bestRank": 8,
+      "latestRank": 8,
+      "firstSeenAt": "2026-12-24T13:50:24Z",
+      "lastSeenAt": "2026-12-24T13:50:24Z",
       "appearances": 1
     },
     {
@@ -136,6 +234,20 @@
       "appearances": 1
     },
     {
+      "fullName": "RamazanKara/nightjar",
+      "url": "https://github.com/RamazanKara/nightjar",
+      "description": "Play your PC games, or work on your PC, from your phone, handheld, TV or computer. Free and open source, no accounts, no ads: low latency, HDR, any controller, one library for all your stores. Works with Rubylight, Sunshine, Apollo, Vibepollo and other Moonlight hosts.",
+      "programmingLanguage": "Rust",
+      "stars": 449,
+      "forks": 40,
+      "starsInPeriod": 28,
+      "bestRank": 9,
+      "latestRank": 9,
+      "firstSeenAt": "2026-12-24T13:50:24Z",
+      "lastSeenAt": "2026-12-24T13:50:24Z",
+      "appearances": 1
+    },
+    {
       "fullName": "astral-sh/ruff",
       "url": "https://github.com/astral-sh/ruff",
       "description": "An extremely fast Python linter and code formatter, written in Rust.",
@@ -147,6 +259,20 @@
       "latestRank": 10,
       "firstSeenAt": "2026-12-24T06:00:31Z",
       "lastSeenAt": "2026-12-24T06:00:31Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "ZSeven-W/op-studio",
+      "url": "https://github.com/ZSeven-W/op-studio",
+      "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+      "programmingLanguage": "Rust",
+      "stars": 7982,
+      "forks": 688,
+      "starsInPeriod": 91,
+      "bestRank": 10,
+      "latestRank": 10,
+      "firstSeenAt": "2026-12-24T13:50:24Z",
+      "lastSeenAt": "2026-12-24T13:50:24Z",
       "appearances": 1
     },
     {
@@ -178,17 +304,31 @@
       "appearances": 1
     },
     {
-      "fullName": "nautechsystems/nautilus_trader",
-      "url": "https://github.com/nautechsystems/nautilus_trader",
-      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
+      "fullName": "farion1231/cc-switch",
+      "url": "https://github.com/farion1231/cc-switch",
+      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "programmingLanguage": "Rust",
-      "stars": 32723,
-      "forks": 4556,
-      "starsInPeriod": 142,
+      "stars": 163738,
+      "forks": 10608,
+      "starsInPeriod": 296,
+      "bestRank": 12,
+      "latestRank": 12,
+      "firstSeenAt": "2026-12-24T13:50:24Z",
+      "lastSeenAt": "2026-12-24T13:50:24Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "mozilla/sccache",
+      "url": "https://github.com/mozilla/sccache",
+      "description": "Sccache is a ccache-like tool. It is used as a compiler wrapper and avoids compilation when possible. Sccache has the capability to utilize caching in remote storage environments, including various cloud storage options, or alternatively, in local storage.",
+      "programmingLanguage": "Rust",
+      "stars": 8175,
+      "forks": 871,
+      "starsInPeriod": 10,
       "bestRank": 13,
       "latestRank": 13,
-      "firstSeenAt": "2026-12-24T06:00:31Z",
-      "lastSeenAt": "2026-12-24T06:00:31Z",
+      "firstSeenAt": "2026-12-24T13:50:24Z",
+      "lastSeenAt": "2026-12-24T13:50:24Z",
       "appearances": 1
     },
     {
@@ -206,6 +346,20 @@
       "appearances": 1
     },
     {
+      "fullName": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
+      "programmingLanguage": "Rust",
+      "stars": 7682,
+      "forks": 306,
+      "starsInPeriod": 152,
+      "bestRank": 14,
+      "latestRank": 14,
+      "firstSeenAt": "2026-12-24T13:50:24Z",
+      "lastSeenAt": "2026-12-24T13:50:24Z",
+      "appearances": 1
+    },
+    {
       "fullName": "rustdesk/rustdesk",
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
@@ -217,6 +371,20 @@
       "latestRank": 15,
       "firstSeenAt": "2026-12-24T06:00:31Z",
       "lastSeenAt": "2026-12-24T06:00:31Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "daijro/honeydew",
+      "url": "https://github.com/daijro/honeydew",
+      "description": "An open-source, clean-room reimplementation of FL Studio Mobile, rebuilt in pure Rust.",
+      "programmingLanguage": "Rust",
+      "stars": 284,
+      "forks": 84,
+      "starsInPeriod": 7,
+      "bestRank": 15,
+      "latestRank": 15,
+      "firstSeenAt": "2026-12-24T13:50:24Z",
+      "lastSeenAt": "2026-12-24T13:50:24Z",
       "appearances": 1
     },
     {

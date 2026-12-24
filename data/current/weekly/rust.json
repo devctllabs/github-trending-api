@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust?since=weekly",
-  "observedAt": "2026-12-24T06:00:34Z",
+  "observedAt": "2026-12-24T13:50:27Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "programmingLanguage": "Rust",
-      "stars": 13849,
-      "forks": 1035,
+      "stars": 13950,
+      "forks": 1042,
       "starsInPeriod": 3416
     },
     {
@@ -24,8 +24,8 @@
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "programmingLanguage": "Rust",
-      "stars": 35022,
-      "forks": 1145,
+      "stars": 35683,
+      "forks": 1163,
       "starsInPeriod": 11651
     },
     {
@@ -34,8 +34,8 @@
       "url": "https://github.com/anomalyco/rune",
       "description": "Rune: Native UI framework",
       "programmingLanguage": "Rust",
-      "stars": 14295,
-      "forks": 644,
+      "stars": 14365,
+      "forks": 649,
       "starsInPeriod": 3396
     },
     {
@@ -44,49 +44,49 @@
       "url": "https://github.com/1jehuang/jcode",
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "programmingLanguage": "Rust",
-      "stars": 23977,
-      "forks": 2792,
+      "stars": 23995,
+      "forks": 2794,
       "starsInPeriod": 1315
     },
     {
       "rank": 5,
-      "fullName": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "fullName": "fabio-rovai/open-ontologies",
+      "url": "https://github.com/fabio-rovai/open-ontologies",
+      "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
       "programmingLanguage": "Rust",
-      "stars": 24772,
-      "forks": 2093,
-      "starsInPeriod": 3718
+      "stars": 3570,
+      "forks": 404,
+      "starsInPeriod": 319
     },
     {
       "rank": 6,
-      "fullName": "ZSeven-W/op-studio",
-      "url": "https://github.com/ZSeven-W/op-studio",
-      "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+      "fullName": "oven-sh/bun",
+      "url": "https://github.com/oven-sh/bun",
+      "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "programmingLanguage": "Rust",
-      "stars": 7948,
-      "forks": 687,
-      "starsInPeriod": 301
+      "stars": 97503,
+      "forks": 5289,
+      "starsInPeriod": 341
     },
     {
       "rank": 7,
-      "fullName": "horizon-rust/horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "description": "Minecraft 26.4 rewritten in Rust.",
+      "fullName": "rust-lang/rust",
+      "url": "https://github.com/rust-lang/rust",
+      "description": "Empowering everyone to build reliable and efficient software.",
       "programmingLanguage": "Rust",
-      "stars": 15982,
-      "forks": 2657,
-      "starsInPeriod": 1456
+      "stars": 121989,
+      "forks": 16213,
+      "starsInPeriod": 670
     },
     {
       "rank": 8,
-      "fullName": "danieldaeschle/rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
+      "fullName": "influxdata/influxdb",
+      "url": "https://github.com/influxdata/influxdb",
+      "description": "Scalable datastore for metrics, events, and real-time analytics",
       "programmingLanguage": "Rust",
-      "stars": 3864,
-      "forks": 424,
-      "starsInPeriod": 1597
+      "stars": 31905,
+      "forks": 3778,
+      "starsInPeriod": 53
     },
     {
       "rank": 9,
@@ -94,39 +94,79 @@
       "url": "https://github.com/anomalyco/opencode",
       "description": "The open source coding agent.",
       "programmingLanguage": "Rust",
-      "stars": 235745,
-      "forks": 32549,
+      "stars": 235870,
+      "forks": 32583,
       "starsInPeriod": 2339
     },
     {
       "rank": 10,
-      "fullName": "trycua/cua",
-      "url": "https://github.com/trycua/cua",
-      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "fullName": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 36949,
-      "forks": 2806,
-      "starsInPeriod": 932
+      "stars": 24874,
+      "forks": 2104,
+      "starsInPeriod": 3718
     },
     {
       "rank": 11,
+      "fullName": "grapedjuice/ytm-rs",
+      "url": "https://github.com/grapedjuice/ytm-rs",
+      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+      "programmingLanguage": "Rust",
+      "stars": 6329,
+      "forks": 559,
+      "starsInPeriod": 1356
+    },
+    {
+      "rank": 12,
       "fullName": "ardia-browser/ardia",
       "url": "https://github.com/ardia-browser/ardia",
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "programmingLanguage": "Rust",
-      "stars": 5845,
-      "forks": 722,
+      "stars": 5897,
+      "forks": 727,
       "starsInPeriod": 1374
     },
     {
-      "rank": 12,
+      "rank": 13,
+      "fullName": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "programmingLanguage": "Rust",
+      "stars": 3879,
+      "forks": 430,
+      "starsInPeriod": 1597
+    },
+    {
+      "rank": 14,
       "fullName": "ruvnet/RuView",
       "url": "https://github.com/ruvnet/RuView",
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "programmingLanguage": "Rust",
-      "stars": 110186,
-      "forks": 14188,
+      "stars": 110324,
+      "forks": 14204,
       "starsInPeriod": 2572
+    },
+    {
+      "rank": 15,
+      "fullName": "opengeos/RustGIS",
+      "url": "https://github.com/opengeos/RustGIS",
+      "description": "A fast, free and open-source GIS in pure Rust.",
+      "programmingLanguage": "Rust",
+      "stars": 3613,
+      "forks": 562,
+      "starsInPeriod": 253
+    },
+    {
+      "rank": 16,
+      "fullName": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "programmingLanguage": "Rust",
+      "stars": 36986,
+      "forks": 2813,
+      "starsInPeriod": 932
     }
   ]
 }

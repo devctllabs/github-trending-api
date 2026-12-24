@@ -4,239 +4,179 @@
   "period": "daily",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python",
-  "observedAt": "2026-12-24T06:00:21Z",
+  "observedAt": "2026-12-24T13:50:14Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "mlflow/mlflow",
-      "url": "https://github.com/mlflow/mlflow",
-      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "programmingLanguage": "Python",
-      "stars": 29713,
-      "forks": 6811,
-      "starsInPeriod": 14
-    },
-    {
-      "rank": 2,
-      "fullName": "pydantic/pydantic",
-      "url": "https://github.com/pydantic/pydantic",
-      "description": "Data validation using Python type hints",
-      "programmingLanguage": "Python",
-      "stars": 30278,
-      "forks": 3412,
-      "starsInPeriod": 34
-    },
-    {
-      "rank": 3,
-      "fullName": "vllm-project/vllm",
-      "url": "https://github.com/vllm-project/vllm",
-      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "programmingLanguage": "Python",
-      "stars": 99461,
-      "forks": 26733,
-      "starsInPeriod": 55
-    },
-    {
-      "rank": 4,
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "programmingLanguage": "Python",
-      "stars": 168821,
-      "forks": 17624,
-      "starsInPeriod": 1249
+      "stars": 169297,
+      "forks": 17660,
+      "starsInPeriod": 1267
     },
     {
-      "rank": 5,
-      "fullName": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "programmingLanguage": "Python",
-      "stars": 8909,
-      "forks": 874,
-      "starsInPeriod": 851
-    },
-    {
-      "rank": 6,
-      "fullName": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "programmingLanguage": "Python",
-      "stars": 11415,
-      "forks": 942,
-      "starsInPeriod": 2957
-    },
-    {
-      "rank": 7,
-      "fullName": "huggingface/transformers",
-      "url": "https://github.com/huggingface/transformers",
-      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
-      "programmingLanguage": "Python",
-      "stars": 170182,
-      "forks": 35594,
-      "starsInPeriod": 59
-    },
-    {
-      "rank": 8,
-      "fullName": "streamlit/streamlit",
-      "url": "https://github.com/streamlit/streamlit",
-      "description": "Streamlit — The agent-native framework for data apps and dashboards.",
-      "programmingLanguage": "Python",
-      "stars": 46945,
-      "forks": 4506,
-      "starsInPeriod": 29
-    },
-    {
-      "rank": 9,
-      "fullName": "google/GNM",
-      "url": "https://github.com/google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "programmingLanguage": "Python",
-      "stars": 9105,
-      "forks": 811,
-      "starsInPeriod": 1035
-    },
-    {
-      "rank": 10,
-      "fullName": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "programmingLanguage": "Python",
-      "stars": 54751,
-      "forks": 7824,
-      "starsInPeriod": 546
-    },
-    {
-      "rank": 11,
-      "fullName": "numpy/numpy",
-      "url": "https://github.com/numpy/numpy",
-      "description": "The fundamental package for scientific computing with Python.",
-      "programmingLanguage": "Python",
-      "stars": 33743,
-      "forks": 13165,
-      "starsInPeriod": 10
-    },
-    {
-      "rank": 12,
-      "fullName": "Lightning-AI/pytorch-lightning",
-      "url": "https://github.com/Lightning-AI/pytorch-lightning",
-      "description": "Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes.",
-      "programmingLanguage": "Python",
-      "stars": 31563,
-      "forks": 3941,
-      "starsInPeriod": 5
-    },
-    {
-      "rank": 13,
-      "fullName": "deepspeedai/DeepSpeed",
-      "url": "https://github.com/deepspeedai/DeepSpeed",
-      "description": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
-      "programmingLanguage": "Python",
-      "stars": 43503,
-      "forks": 5152,
-      "starsInPeriod": 6
-    },
-    {
-      "rank": 14,
-      "fullName": "beenuar/AiSOC",
-      "url": "https://github.com/beenuar/AiSOC",
-      "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
-      "programmingLanguage": "Python",
-      "stars": 9483,
-      "forks": 1084,
-      "starsInPeriod": 64
-    },
-    {
-      "rank": 15,
-      "fullName": "ultralytics/ultralytics",
-      "url": "https://github.com/ultralytics/ultralytics",
-      "description": "Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking",
-      "programmingLanguage": "Python",
-      "stars": 64503,
-      "forks": 12153,
-      "starsInPeriod": 33
-    },
-    {
-      "rank": 16,
-      "fullName": "apache/airflow",
-      "url": "https://github.com/apache/airflow",
-      "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
-      "programmingLanguage": "Python",
-      "stars": 48060,
-      "forks": 18734,
-      "starsInPeriod": 19
-    },
-    {
-      "rank": 17,
+      "rank": 2,
       "fullName": "google/skills",
       "url": "https://github.com/google/skills",
       "description": "Agent Skills for Google products and technologies",
       "programmingLanguage": "Python",
-      "stars": 27180,
-      "forks": 2257,
-      "starsInPeriod": 441
+      "stars": 27249,
+      "forks": 2262,
+      "starsInPeriod": 265
     },
     {
-      "rank": 18,
-      "fullName": "apache/superset",
-      "url": "https://github.com/apache/superset",
-      "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
+      "rank": 3,
+      "fullName": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "programmingLanguage": "Python",
-      "stars": 76105,
-      "forks": 18751,
-      "starsInPeriod": 22
+      "stars": 11802,
+      "forks": 979,
+      "starsInPeriod": 1654
     },
     {
-      "rank": 19,
-      "fullName": "sirkirby/unifi-mcp",
-      "url": "https://github.com/sirkirby/unifi-mcp",
-      "description": "MCP servers & Graph API for the UniFi suite of applications, Network, Protect, and Access",
+      "rank": 4,
+      "fullName": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "programmingLanguage": "Python",
-      "stars": 1492,
-      "forks": 204,
-      "starsInPeriod": 34
+      "stars": 9394,
+      "forks": 898,
+      "starsInPeriod": 851
     },
     {
-      "rank": 20,
-      "fullName": "python-poetry/poetry",
-      "url": "https://github.com/python-poetry/poetry",
-      "description": "Python packaging and dependency management made easy",
+      "rank": 5,
+      "fullName": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
       "programmingLanguage": "Python",
-      "stars": 34372,
-      "forks": 2754,
-      "starsInPeriod": 9
+      "stars": 101634,
+      "forks": 14828,
+      "starsInPeriod": 447
     },
     {
-      "rank": 21,
-      "fullName": "python/cpython",
-      "url": "https://github.com/python/cpython",
-      "description": "The Python programming language",
+      "rank": 6,
+      "fullName": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "programmingLanguage": "Python",
-      "stars": 76815,
-      "forks": 36099,
-      "starsInPeriod": 32
+      "stars": 65690,
+      "forks": 14367,
+      "starsInPeriod": 80
     },
     {
-      "rank": 22,
-      "fullName": "langchain-ai/deepagents",
-      "url": "https://github.com/langchain-ai/deepagents",
-      "description": "The batteries-included agent harness.",
+      "rank": 7,
+      "fullName": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
       "programmingLanguage": "Python",
-      "stars": 32213,
-      "forks": 4590,
-      "starsInPeriod": 36
+      "stars": 211580,
+      "forks": 24682,
+      "starsInPeriod": 417
     },
     {
-      "rank": 23,
-      "fullName": "hugohe3/ppt-master",
-      "url": "https://github.com/hugohe3/ppt-master",
-      "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
+      "rank": 8,
+      "fullName": "x119/OpenIHU",
+      "url": "https://github.com/x119/OpenIHU",
+      "description": "Take control of your Volvo.",
       "programmingLanguage": "Python",
-      "stars": 86583,
-      "forks": 6656,
-      "starsInPeriod": 254
+      "stars": 183,
+      "forks": 49,
+      "starsInPeriod": 37
+    },
+    {
+      "rank": 9,
+      "fullName": "wanshuiyin/Auto-claude-code-research-in-sleep",
+      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "description": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.",
+      "programmingLanguage": "Python",
+      "stars": 21285,
+      "forks": 1683,
+      "starsInPeriod": 43
+    },
+    {
+      "rank": 10,
+      "fullName": "confident-ai/deepeval",
+      "url": "https://github.com/confident-ai/deepeval",
+      "description": "The LLM Evaluation Framework",
+      "programmingLanguage": "Python",
+      "stars": 20457,
+      "forks": 2536,
+      "starsInPeriod": 18
+    },
+    {
+      "rank": 11,
+      "fullName": "sgl-project/sglang-omni",
+      "url": "https://github.com/sgl-project/sglang-omni",
+      "description": "High Performance Serving Runtime For Interactive Super Intelligence System",
+      "programmingLanguage": "Python",
+      "stars": 2409,
+      "forks": 995,
+      "starsInPeriod": 37
+    },
+    {
+      "rank": 12,
+      "fullName": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "programmingLanguage": "Python",
+      "stars": 44601,
+      "forks": 5088,
+      "starsInPeriod": 104
+    },
+    {
+      "rank": 13,
+      "fullName": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "programmingLanguage": "Python",
+      "stars": 149231,
+      "forks": 22031,
+      "starsInPeriod": 171
+    },
+    {
+      "rank": 14,
+      "fullName": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "programmingLanguage": "Python",
+      "stars": 43311,
+      "forks": 6816,
+      "starsInPeriod": 485
+    },
+    {
+      "rank": 15,
+      "fullName": "sngyai/Sequoia-X",
+      "url": "https://github.com/sngyai/Sequoia-X",
+      "description": "A股自动选股系统 — 多种技术形态自动扫描，收盘后自动运行并推送飞书",
+      "programmingLanguage": "Python",
+      "stars": 9522,
+      "forks": 1831,
+      "starsInPeriod": 62
+    },
+    {
+      "rank": 16,
+      "fullName": "mitmproxy/mitmproxy",
+      "url": "https://github.com/mitmproxy/mitmproxy",
+      "description": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
+      "programmingLanguage": "Python",
+      "stars": 48011,
+      "forks": 5203,
+      "starsInPeriod": 130
+    },
+    {
+      "rank": 17,
+      "fullName": "docling-project/docling",
+      "url": "https://github.com/docling-project/docling",
+      "description": "Get your documents ready for gen AI",
+      "programmingLanguage": "Python",
+      "stars": 72394,
+      "forks": 5733,
+      "starsInPeriod": 47
     }
   ]
 }

@@ -5,10 +5,24 @@
   "period": "daily",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go",
-  "updatedAt": "2026-12-24T06:00:41Z",
+  "updatedAt": "2026-12-24T13:50:34Z",
   "latestStatus": "complete",
   "latestIssues": [],
   "items": [
+    {
+      "fullName": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "programmingLanguage": "Go",
+      "stars": 60662,
+      "forks": 4693,
+      "starsInPeriod": 440,
+      "bestRank": 1,
+      "latestRank": 1,
+      "firstSeenAt": "2026-12-24T06:00:41Z",
+      "lastSeenAt": "2026-12-24T13:50:34Z",
+      "appearances": 2
+    },
     {
       "fullName": "golang/go",
       "url": "https://github.com/golang/go",
@@ -38,17 +52,31 @@
       "appearances": 1
     },
     {
-      "fullName": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "fullName": "CarterPerez-dev/Cybersecurity-Projects",
+      "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
+      "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
       "programmingLanguage": "Go",
-      "stars": 60503,
-      "forks": 4683,
-      "starsInPeriod": 414,
+      "stars": 10365,
+      "forks": 1527,
+      "starsInPeriod": 91,
+      "bestRank": 2,
+      "latestRank": 2,
+      "firstSeenAt": "2026-12-24T13:50:34Z",
+      "lastSeenAt": "2026-12-24T13:50:34Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "multica-ai/multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+      "programmingLanguage": "Go",
+      "stars": 61636,
+      "forks": 8100,
+      "starsInPeriod": 152,
       "bestRank": 3,
       "latestRank": 3,
-      "firstSeenAt": "2026-12-24T06:00:41Z",
-      "lastSeenAt": "2026-12-24T06:00:41Z",
+      "firstSeenAt": "2026-12-24T13:50:34Z",
+      "lastSeenAt": "2026-12-24T13:50:34Z",
       "appearances": 1
     },
     {
@@ -66,6 +94,20 @@
       "appearances": 1
     },
     {
+      "fullName": "QuantumNous/new-api",
+      "url": "https://github.com/QuantumNous/new-api",
+      "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+      "programmingLanguage": "Go",
+      "stars": 54151,
+      "forks": 13265,
+      "starsInPeriod": 96,
+      "bestRank": 4,
+      "latestRank": 4,
+      "firstSeenAt": "2026-12-24T13:50:34Z",
+      "lastSeenAt": "2026-12-24T13:50:34Z",
+      "appearances": 1
+    },
+    {
       "fullName": "jaegertracing/jaeger",
       "url": "https://github.com/jaegertracing/jaeger",
       "description": "CNCF Jaeger, a Distributed Tracing Platform",
@@ -77,6 +119,20 @@
       "latestRank": 5,
       "firstSeenAt": "2026-12-24T06:00:41Z",
       "lastSeenAt": "2026-12-24T06:00:41Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "agent-substrate/substrate",
+      "url": "https://github.com/agent-substrate/substrate",
+      "description": "Agent Substrate: the core system",
+      "programmingLanguage": "Go",
+      "stars": 9302,
+      "forks": 1073,
+      "starsInPeriod": 57,
+      "bestRank": 5,
+      "latestRank": 5,
+      "firstSeenAt": "2026-12-24T13:50:34Z",
+      "lastSeenAt": "2026-12-24T13:50:34Z",
       "appearances": 1
     },
     {
@@ -94,6 +150,20 @@
       "appearances": 1
     },
     {
+      "fullName": "strelov1/freehire",
+      "url": "https://github.com/strelov1/freehire",
+      "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
+      "programmingLanguage": "Go",
+      "stars": 4142,
+      "forks": 444,
+      "starsInPeriod": 32,
+      "bestRank": 6,
+      "latestRank": 6,
+      "firstSeenAt": "2026-12-24T13:50:34Z",
+      "lastSeenAt": "2026-12-24T13:50:34Z",
+      "appearances": 1
+    },
+    {
       "fullName": "helm/helm",
       "url": "https://github.com/helm/helm",
       "description": "The Kubernetes Package Manager",
@@ -105,6 +175,20 @@
       "latestRank": 7,
       "firstSeenAt": "2026-12-24T06:00:41Z",
       "lastSeenAt": "2026-12-24T06:00:41Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "ethereum/go-ethereum",
+      "url": "https://github.com/ethereum/go-ethereum",
+      "description": "Go implementation of the Ethereum protocol",
+      "programmingLanguage": "Go",
+      "stars": 51510,
+      "forks": 22090,
+      "starsInPeriod": 8,
+      "bestRank": 7,
+      "latestRank": 7,
+      "firstSeenAt": "2026-12-24T13:50:34Z",
+      "lastSeenAt": "2026-12-24T13:50:34Z",
       "appearances": 1
     },
     {
@@ -122,6 +206,20 @@
       "appearances": 1
     },
     {
+      "fullName": "grpc-ecosystem/grpc-gateway",
+      "url": "https://github.com/grpc-ecosystem/grpc-gateway",
+      "description": "gRPC to JSON proxy generator following the gRPC HTTP spec",
+      "programmingLanguage": "Go",
+      "stars": 20023,
+      "forks": 2440,
+      "starsInPeriod": 3,
+      "bestRank": 8,
+      "latestRank": 8,
+      "firstSeenAt": "2026-12-24T13:50:34Z",
+      "lastSeenAt": "2026-12-24T13:50:34Z",
+      "appearances": 1
+    },
+    {
       "fullName": "moby/moby",
       "url": "https://github.com/moby/moby",
       "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
@@ -133,6 +231,20 @@
       "latestRank": 9,
       "firstSeenAt": "2026-12-24T06:00:41Z",
       "lastSeenAt": "2026-12-24T06:00:41Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "semaphoreui/semaphore",
+      "url": "https://github.com/semaphoreui/semaphore",
+      "description": "Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.",
+      "programmingLanguage": "Go",
+      "stars": 14626,
+      "forks": 1373,
+      "starsInPeriod": 6,
+      "bestRank": 9,
+      "latestRank": 9,
+      "firstSeenAt": "2026-12-24T13:50:34Z",
+      "lastSeenAt": "2026-12-24T13:50:34Z",
       "appearances": 1
     },
     {
@@ -150,6 +262,20 @@
       "appearances": 1
     },
     {
+      "fullName": "gastownhall/beads",
+      "url": "https://github.com/gastownhall/beads",
+      "description": "Beads - A memory upgrade for your coding agent",
+      "programmingLanguage": "Go",
+      "stars": 29828,
+      "forks": 2009,
+      "starsInPeriod": 25,
+      "bestRank": 10,
+      "latestRank": 10,
+      "firstSeenAt": "2026-12-24T13:50:34Z",
+      "lastSeenAt": "2026-12-24T13:50:34Z",
+      "appearances": 1
+    },
+    {
       "fullName": "mikefarah/yq",
       "url": "https://github.com/mikefarah/yq",
       "description": "yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties processor",
@@ -161,6 +287,20 @@
       "latestRank": 11,
       "firstSeenAt": "2026-12-24T06:00:41Z",
       "lastSeenAt": "2026-12-24T06:00:41Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "fleetdm/fleet",
+      "url": "https://github.com/fleetdm/fleet",
+      "description": "AI-native device management for every OS",
+      "programmingLanguage": "Go",
+      "stars": 7429,
+      "forks": 1262,
+      "starsInPeriod": 8,
+      "bestRank": 11,
+      "latestRank": 11,
+      "firstSeenAt": "2026-12-24T13:50:34Z",
+      "lastSeenAt": "2026-12-24T13:50:34Z",
       "appearances": 1
     },
     {
@@ -178,6 +318,20 @@
       "appearances": 1
     },
     {
+      "fullName": "binwiederhier/ntfy",
+      "url": "https://github.com/binwiederhier/ntfy",
+      "description": "Send push notifications to your phone or desktop using PUT/POST",
+      "programmingLanguage": "Go",
+      "stars": 36301,
+      "forks": 1830,
+      "starsInPeriod": 22,
+      "bestRank": 12,
+      "latestRank": 12,
+      "firstSeenAt": "2026-12-24T13:50:34Z",
+      "lastSeenAt": "2026-12-24T13:50:34Z",
+      "appearances": 1
+    },
+    {
       "fullName": "kubernetes/kubernetes",
       "url": "https://github.com/kubernetes/kubernetes",
       "description": "Production-Grade Container Scheduling and Management",
@@ -189,6 +343,20 @@
       "latestRank": 13,
       "firstSeenAt": "2026-12-24T06:00:41Z",
       "lastSeenAt": "2026-12-24T06:00:41Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "programmingLanguage": "Go",
+      "stars": 191264,
+      "forks": 19855,
+      "starsInPeriod": 145,
+      "bestRank": 13,
+      "latestRank": 13,
+      "firstSeenAt": "2026-12-24T13:50:34Z",
+      "lastSeenAt": "2026-12-24T13:50:34Z",
       "appearances": 1
     },
     {
@@ -206,6 +374,20 @@
       "appearances": 1
     },
     {
+      "fullName": "XTLS/Xray-core",
+      "url": "https://github.com/XTLS/Xray-core",
+      "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
+      "programmingLanguage": "Go",
+      "stars": 43675,
+      "forks": 6308,
+      "starsInPeriod": 28,
+      "bestRank": 14,
+      "latestRank": 14,
+      "firstSeenAt": "2026-12-24T13:50:34Z",
+      "lastSeenAt": "2026-12-24T13:50:34Z",
+      "appearances": 1
+    },
+    {
       "fullName": "containerd/containerd",
       "url": "https://github.com/containerd/containerd",
       "description": "An open and reliable container runtime",
@@ -217,6 +399,20 @@
       "latestRank": 15,
       "firstSeenAt": "2026-12-24T06:00:41Z",
       "lastSeenAt": "2026-12-24T06:00:41Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "gitleaks/gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "description": "Find secrets with Gitleaks 🔑",
+      "programmingLanguage": "Go",
+      "stars": 32092,
+      "forks": 2506,
+      "starsInPeriod": 39,
+      "bestRank": 15,
+      "latestRank": 15,
+      "firstSeenAt": "2026-12-24T13:50:34Z",
+      "lastSeenAt": "2026-12-24T13:50:34Z",
       "appearances": 1
     },
     {
@@ -234,6 +430,20 @@
       "appearances": 1
     },
     {
+      "fullName": "siderolabs/talos",
+      "url": "https://github.com/siderolabs/talos",
+      "description": "Talos Linux is a secure, immutable, minimal OS for Kubernetes, virtual machines, and containers.",
+      "programmingLanguage": "Go",
+      "stars": 11769,
+      "forks": 1000,
+      "starsInPeriod": 9,
+      "bestRank": 16,
+      "latestRank": 16,
+      "firstSeenAt": "2026-12-24T13:50:34Z",
+      "lastSeenAt": "2026-12-24T13:50:34Z",
+      "appearances": 1
+    },
+    {
       "fullName": "podman-container-tools/podman",
       "url": "https://github.com/podman-container-tools/podman",
       "description": "Podman: A tool for managing OCI containers and pods.",
@@ -245,6 +455,20 @@
       "latestRank": 17,
       "firstSeenAt": "2026-12-24T06:00:41Z",
       "lastSeenAt": "2026-12-24T06:00:41Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "RuoJi6/ARTEX",
+      "url": "https://github.com/RuoJi6/ARTEX",
+      "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
+      "programmingLanguage": "Go",
+      "stars": 4314,
+      "forks": 2472,
+      "starsInPeriod": 40,
+      "bestRank": 17,
+      "latestRank": 17,
+      "firstSeenAt": "2026-12-24T13:50:34Z",
+      "lastSeenAt": "2026-12-24T13:50:34Z",
       "appearances": 1
     },
     {
