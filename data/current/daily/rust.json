@@ -4,39 +4,39 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "observedAt": "2026-12-23T22:54:59Z",
+  "observedAt": "2026-12-24T06:00:31Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "programmingLanguage": "Rust",
-      "stars": 23953,
-      "forks": 2790,
-      "starsInPeriod": 269
-    },
-    {
-      "rank": 2,
-      "fullName": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "programmingLanguage": "Rust",
-      "stars": 13797,
-      "forks": 1031,
-      "starsInPeriod": 648
-    },
-    {
-      "rank": 3,
       "fullName": "ruvnet/RuView",
       "url": "https://github.com/ruvnet/RuView",
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "programmingLanguage": "Rust",
-      "stars": 110027,
-      "forks": 14176,
-      "starsInPeriod": 676
+      "stars": 110186,
+      "forks": 14188,
+      "starsInPeriod": 649
+    },
+    {
+      "rank": 2,
+      "fullName": "ardia-browser/ardia",
+      "url": "https://github.com/ardia-browser/ardia",
+      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+      "programmingLanguage": "Rust",
+      "stars": 5845,
+      "forks": 722,
+      "starsInPeriod": 246
+    },
+    {
+      "rank": 3,
+      "fullName": "tokio-rs/tokio",
+      "url": "https://github.com/tokio-rs/tokio",
+      "description": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...",
+      "programmingLanguage": "Rust",
+      "stars": 34199,
+      "forks": 3556,
+      "starsInPeriod": 36
     },
     {
       "rank": 4,
@@ -44,139 +44,179 @@
       "url": "https://github.com/dani-garcia/vaultwarden",
       "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
       "programmingLanguage": "Rust",
-      "stars": 73187,
-      "forks": 3686,
-      "starsInPeriod": 83
+      "stars": 73199,
+      "forks": 3685,
+      "starsInPeriod": 82
     },
     {
       "rank": 5,
-      "fullName": "ZSeven-W/op-studio",
-      "url": "https://github.com/ZSeven-W/op-studio",
-      "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+      "fullName": "rust-lang/rust",
+      "url": "https://github.com/rust-lang/rust",
+      "description": "Empowering everyone to build reliable and efficient software.",
       "programmingLanguage": "Rust",
-      "stars": 7918,
-      "forks": 686,
-      "starsInPeriod": 52
+      "stars": 121954,
+      "forks": 16214,
+      "starsInPeriod": 111
     },
     {
       "rank": 6,
-      "fullName": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "fullName": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "programmingLanguage": "Rust",
-      "stars": 130166,
-      "forks": 7976,
-      "starsInPeriod": 485
+      "stars": 13849,
+      "forks": 1035,
+      "starsInPeriod": 640
     },
     {
       "rank": 7,
-      "fullName": "trycua/cua",
-      "url": "https://github.com/trycua/cua",
-      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "fullName": "pnpm/pnpm",
+      "url": "https://github.com/pnpm/pnpm",
+      "description": "Fast, disk space efficient package manager",
       "programmingLanguage": "Rust",
-      "stars": 36924,
-      "forks": 2800,
-      "starsInPeriod": 116
+      "stars": 37348,
+      "forks": 2061,
+      "starsInPeriod": 11
     },
     {
       "rank": 8,
-      "fullName": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "fullName": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "programmingLanguage": "Rust",
-      "stars": 34556,
-      "forks": 1126,
-      "starsInPeriod": 1660
+      "stars": 23977,
+      "forks": 2792,
+      "starsInPeriod": 269
     },
     {
       "rank": 9,
-      "fullName": "ardia-browser/ardia",
-      "url": "https://github.com/ardia-browser/ardia",
-      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
-      "programmingLanguage": "Rust",
-      "stars": 5818,
-      "forks": 721,
-      "starsInPeriod": 254
-    },
-    {
-      "rank": 10,
-      "fullName": "grapedjuice/ytm-rs",
-      "url": "https://github.com/grapedjuice/ytm-rs",
-      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
-      "programmingLanguage": "Rust",
-      "stars": 6207,
-      "forks": 549,
-      "starsInPeriod": 177
-    },
-    {
-      "rank": 11,
-      "fullName": "DayuanJiang/PecoFence",
-      "url": "https://github.com/DayuanJiang/PecoFence",
-      "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
-      "programmingLanguage": "Rust",
-      "stars": 1955,
-      "forks": 130,
-      "starsInPeriod": 102
-    },
-    {
-      "rank": 12,
       "fullName": "oven-sh/bun",
       "url": "https://github.com/oven-sh/bun",
       "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "programmingLanguage": "Rust",
-      "stars": 97480,
+      "stars": 97492,
       "forks": 5296,
-      "starsInPeriod": 49
+      "starsInPeriod": 54
+    },
+    {
+      "rank": 10,
+      "fullName": "astral-sh/ruff",
+      "url": "https://github.com/astral-sh/ruff",
+      "description": "An extremely fast Python linter and code formatter, written in Rust.",
+      "programmingLanguage": "Rust",
+      "stars": 52084,
+      "forks": 2853,
+      "starsInPeriod": 37
+    },
+    {
+      "rank": 11,
+      "fullName": "vectordotdev/vector",
+      "url": "https://github.com/vectordotdev/vector",
+      "description": "A high-performance observability data pipeline.",
+      "programmingLanguage": "Rust",
+      "stars": 23203,
+      "forks": 2500,
+      "starsInPeriod": 5
+    },
+    {
+      "rank": 12,
+      "fullName": "rust-lang/cargo",
+      "url": "https://github.com/rust-lang/cargo",
+      "description": "The Rust package manager",
+      "programmingLanguage": "Rust",
+      "stars": 15994,
+      "forks": 3275,
+      "starsInPeriod": 5
     },
     {
       "rank": 13,
-      "fullName": "shadijhade/glint",
-      "url": "https://github.com/shadijhade/glint",
-      "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
+      "fullName": "nautechsystems/nautilus_trader",
+      "url": "https://github.com/nautechsystems/nautilus_trader",
+      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
       "programmingLanguage": "Rust",
-      "stars": 591,
-      "forks": 43,
-      "starsInPeriod": 52
+      "stars": 32723,
+      "forks": 4556,
+      "starsInPeriod": 142
     },
     {
       "rank": 14,
-      "fullName": "wezterm/wezterm",
-      "url": "https://github.com/wezterm/wezterm",
-      "description": "A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust",
+      "fullName": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "programmingLanguage": "Rust",
-      "stars": 30063,
-      "forks": 2042,
-      "starsInPeriod": 22
+      "stars": 35022,
+      "forks": 1145,
+      "starsInPeriod": 1659
     },
     {
       "rank": 15,
-      "fullName": "storytold/effectcraft",
-      "url": "https://github.com/storytold/effectcraft",
-      "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
+      "fullName": "rustdesk/rustdesk",
+      "url": "https://github.com/rustdesk/rustdesk",
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "programmingLanguage": "Rust",
-      "stars": 10133,
-      "forks": 4904,
-      "starsInPeriod": 51
+      "stars": 137289,
+      "forks": 22709,
+      "starsInPeriod": 274
     },
     {
       "rank": 16,
-      "fullName": "NVIDIA/hyperflare-inference",
-      "url": "https://github.com/NVIDIA/hyperflare-inference",
-      "description": null,
+      "fullName": "serde-rs/serde",
+      "url": "https://github.com/serde-rs/serde",
+      "description": "Serialization framework for Rust",
       "programmingLanguage": "Rust",
-      "stars": 1089,
-      "forks": 215,
-      "starsInPeriod": 20
+      "stars": 11263,
+      "forks": 1122,
+      "starsInPeriod": 10
     },
     {
       "rank": 17,
-      "fullName": "fabio-rovai/open-ontologies",
-      "url": "https://github.com/fabio-rovai/open-ontologies",
-      "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
+      "fullName": "clap-rs/clap",
+      "url": "https://github.com/clap-rs/clap",
+      "description": "A full featured, fast Command Line Argument Parser for Rust",
       "programmingLanguage": "Rust",
-      "stars": 3564,
-      "forks": 403,
-      "starsInPeriod": 38
+      "stars": 17079,
+      "forks": 1354,
+      "starsInPeriod": 2
+    },
+    {
+      "rank": 18,
+      "fullName": "biomejs/biome",
+      "url": "https://github.com/biomejs/biome",
+      "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
+      "programmingLanguage": "Rust",
+      "stars": 26520,
+      "forks": 1433,
+      "starsInPeriod": 15
+    },
+    {
+      "rank": 19,
+      "fullName": "servo/servo",
+      "url": "https://github.com/servo/servo",
+      "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
+      "programmingLanguage": "Rust",
+      "stars": 39132,
+      "forks": 3999,
+      "starsInPeriod": 44
+    },
+    {
+      "rank": 20,
+      "fullName": "alphaXiv/OpenResearch",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "description": "Turn your coding agents into research agents",
+      "programmingLanguage": "Rust",
+      "stars": 8989,
+      "forks": 658,
+      "starsInPeriod": 18
+    },
+    {
+      "rank": 21,
+      "fullName": "NVIDIA/cuda-rust",
+      "url": "https://github.com/NVIDIA/cuda-rust",
+      "description": "NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.",
+      "programmingLanguage": "Rust",
+      "stars": 4455,
+      "forks": 425,
+      "starsInPeriod": 29
     }
   ]
 }

@@ -4,209 +4,239 @@
   "period": "daily",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python",
-  "observedAt": "2026-12-23T22:54:48Z",
+  "observedAt": "2026-12-24T06:00:21Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "fullName": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "programmingLanguage": "Python",
-      "stars": 11087,
-      "forks": 916,
-      "starsInPeriod": 2976
+      "stars": 29713,
+      "forks": 6811,
+      "starsInPeriod": 14
     },
     {
       "rank": 2,
-      "fullName": "google/GNM",
-      "url": "https://github.com/google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "fullName": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "description": "Data validation using Python type hints",
       "programmingLanguage": "Python",
-      "stars": 8947,
-      "forks": 800,
-      "starsInPeriod": 1059
+      "stars": 30278,
+      "forks": 3412,
+      "starsInPeriod": 34
     },
     {
       "rank": 3,
-      "fullName": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "fullName": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "programmingLanguage": "Python",
-      "stars": 8515,
-      "forks": 849,
-      "starsInPeriod": 851
+      "stars": 99461,
+      "forks": 26733,
+      "starsInPeriod": 55
     },
     {
       "rank": 4,
-      "fullName": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "programmingLanguage": "Python",
-      "stars": 27145,
-      "forks": 2257,
-      "starsInPeriod": 430
-    },
-    {
-      "rank": 5,
-      "fullName": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "programmingLanguage": "Python",
-      "stars": 54678,
-      "forks": 7815,
-      "starsInPeriod": 539
-    },
-    {
-      "rank": 6,
-      "fullName": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "programmingLanguage": "Python",
-      "stars": 43117,
-      "forks": 6796,
-      "starsInPeriod": 744
-    },
-    {
-      "rank": 7,
-      "fullName": "NVIDIA/garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "description": "the LLM vulnerability scanner",
-      "programmingLanguage": "Python",
-      "stars": 12906,
-      "forks": 1900,
-      "starsInPeriod": 508
-    },
-    {
-      "rank": 8,
-      "fullName": "google-research/harness2",
-      "url": "https://github.com/google-research/harness2",
-      "description": null,
-      "programmingLanguage": "Python",
-      "stars": 33031,
-      "forks": 3238,
-      "starsInPeriod": 839
-    },
-    {
-      "rank": 9,
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "programmingLanguage": "Python",
-      "stars": 168465,
-      "forks": 17597,
-      "starsInPeriod": 1255
+      "stars": 168821,
+      "forks": 17624,
+      "starsInPeriod": 1249
+    },
+    {
+      "rank": 5,
+      "fullName": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "programmingLanguage": "Python",
+      "stars": 8909,
+      "forks": 874,
+      "starsInPeriod": 851
+    },
+    {
+      "rank": 6,
+      "fullName": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "programmingLanguage": "Python",
+      "stars": 11415,
+      "forks": 942,
+      "starsInPeriod": 2957
+    },
+    {
+      "rank": 7,
+      "fullName": "huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+      "programmingLanguage": "Python",
+      "stars": 170182,
+      "forks": 35594,
+      "starsInPeriod": 59
+    },
+    {
+      "rank": 8,
+      "fullName": "streamlit/streamlit",
+      "url": "https://github.com/streamlit/streamlit",
+      "description": "Streamlit — The agent-native framework for data apps and dashboards.",
+      "programmingLanguage": "Python",
+      "stars": 46945,
+      "forks": 4506,
+      "starsInPeriod": 29
+    },
+    {
+      "rank": 9,
+      "fullName": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "programmingLanguage": "Python",
+      "stars": 9105,
+      "forks": 811,
+      "starsInPeriod": 1035
     },
     {
       "rank": 10,
-      "fullName": "hacksider/Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
+      "fullName": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "programmingLanguage": "Python",
-      "stars": 101474,
-      "forks": 14810,
-      "starsInPeriod": 858
+      "stars": 54751,
+      "forks": 7824,
+      "starsInPeriod": 546
     },
     {
       "rank": 11,
+      "fullName": "numpy/numpy",
+      "url": "https://github.com/numpy/numpy",
+      "description": "The fundamental package for scientific computing with Python.",
+      "programmingLanguage": "Python",
+      "stars": 33743,
+      "forks": 13165,
+      "starsInPeriod": 10
+    },
+    {
+      "rank": 12,
+      "fullName": "Lightning-AI/pytorch-lightning",
+      "url": "https://github.com/Lightning-AI/pytorch-lightning",
+      "description": "Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes.",
+      "programmingLanguage": "Python",
+      "stars": 31563,
+      "forks": 3941,
+      "starsInPeriod": 5
+    },
+    {
+      "rank": 13,
+      "fullName": "deepspeedai/DeepSpeed",
+      "url": "https://github.com/deepspeedai/DeepSpeed",
+      "description": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
+      "programmingLanguage": "Python",
+      "stars": 43503,
+      "forks": 5152,
+      "starsInPeriod": 6
+    },
+    {
+      "rank": 14,
+      "fullName": "beenuar/AiSOC",
+      "url": "https://github.com/beenuar/AiSOC",
+      "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
+      "programmingLanguage": "Python",
+      "stars": 9483,
+      "forks": 1084,
+      "starsInPeriod": 64
+    },
+    {
+      "rank": 15,
+      "fullName": "ultralytics/ultralytics",
+      "url": "https://github.com/ultralytics/ultralytics",
+      "description": "Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking",
+      "programmingLanguage": "Python",
+      "stars": 64503,
+      "forks": 12153,
+      "starsInPeriod": 33
+    },
+    {
+      "rank": 16,
+      "fullName": "apache/airflow",
+      "url": "https://github.com/apache/airflow",
+      "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+      "programmingLanguage": "Python",
+      "stars": 48060,
+      "forks": 18734,
+      "starsInPeriod": 19
+    },
+    {
+      "rank": 17,
+      "fullName": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "programmingLanguage": "Python",
+      "stars": 27180,
+      "forks": 2257,
+      "starsInPeriod": 441
+    },
+    {
+      "rank": 18,
+      "fullName": "apache/superset",
+      "url": "https://github.com/apache/superset",
+      "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
+      "programmingLanguage": "Python",
+      "stars": 76105,
+      "forks": 18751,
+      "starsInPeriod": 22
+    },
+    {
+      "rank": 19,
       "fullName": "sirkirby/unifi-mcp",
       "url": "https://github.com/sirkirby/unifi-mcp",
       "description": "MCP servers & Graph API for the UniFi suite of applications, Network, Protect, and Access",
       "programmingLanguage": "Python",
-      "stars": 1483,
-      "forks": 202,
+      "stars": 1492,
+      "forks": 204,
       "starsInPeriod": 34
     },
     {
-      "rank": 12,
-      "fullName": "ZhuLinsen/daily_stock_analysis",
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "programmingLanguage": "Python",
-      "stars": 78639,
-      "forks": 60370,
-      "starsInPeriod": 108
-    },
-    {
-      "rank": 13,
-      "fullName": "NVIDIA/TensorRT-LLM",
-      "url": "https://github.com/NVIDIA/TensorRT-LLM",
-      "description": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.",
-      "programmingLanguage": "Python",
-      "stars": 15351,
-      "forks": 3071,
-      "starsInPeriod": 15
-    },
-    {
-      "rank": 14,
-      "fullName": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "programmingLanguage": "Python",
-      "stars": 134702,
-      "forks": 15107,
-      "starsInPeriod": 587
-    },
-    {
-      "rank": 15,
-      "fullName": "QwenLM/Qwen3-TTS",
-      "url": "https://github.com/QwenLM/Qwen3-TTS",
-      "description": "Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Group, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.",
-      "programmingLanguage": "Python",
-      "stars": 15426,
-      "forks": 1966,
-      "starsInPeriod": 57
-    },
-    {
-      "rank": 16,
-      "fullName": "lcy362/agnes-video-generator",
-      "url": "https://github.com/lcy362/agnes-video-generator",
-      "description": "Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.",
-      "programmingLanguage": "Python",
-      "stars": 1358,
-      "forks": 450,
-      "starsInPeriod": 44
-    },
-    {
-      "rank": 17,
-      "fullName": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "programmingLanguage": "Python",
-      "stars": 87090,
-      "forks": 7753,
-      "starsInPeriod": 332
-    },
-    {
-      "rank": 18,
-      "fullName": "MDX-Tom/gpt-instruct",
-      "url": "https://github.com/MDX-Tom/gpt-instruct",
-      "description": "A Codex jailbreak prompt and test pack for gpt. 针对 gpt 系列的 Codex 破甲提示词与测试包。",
-      "programmingLanguage": "Python",
-      "stars": 13126,
-      "forks": 1662,
-      "starsInPeriod": 79
-    },
-    {
-      "rank": 19,
-      "fullName": "usestrix/strix",
-      "url": "https://github.com/usestrix/strix",
-      "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
-      "programmingLanguage": "Python",
-      "stars": 81903,
-      "forks": 9614,
-      "starsInPeriod": 187
-    },
-    {
       "rank": 20,
-      "fullName": "K-Dense-AI/scientific-agent-skills",
-      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-      "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
+      "fullName": "python-poetry/poetry",
+      "url": "https://github.com/python-poetry/poetry",
+      "description": "Python packaging and dependency management made easy",
       "programmingLanguage": "Python",
-      "stars": 61518,
-      "forks": 5357,
-      "starsInPeriod": 153
+      "stars": 34372,
+      "forks": 2754,
+      "starsInPeriod": 9
+    },
+    {
+      "rank": 21,
+      "fullName": "python/cpython",
+      "url": "https://github.com/python/cpython",
+      "description": "The Python programming language",
+      "programmingLanguage": "Python",
+      "stars": 76815,
+      "forks": 36099,
+      "starsInPeriod": 32
+    },
+    {
+      "rank": 22,
+      "fullName": "langchain-ai/deepagents",
+      "url": "https://github.com/langchain-ai/deepagents",
+      "description": "The batteries-included agent harness.",
+      "programmingLanguage": "Python",
+      "stars": 32213,
+      "forks": 4590,
+      "starsInPeriod": 36
+    },
+    {
+      "rank": 23,
+      "fullName": "hugohe3/ppt-master",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
+      "programmingLanguage": "Python",
+      "stars": 86583,
+      "forks": 6656,
+      "starsInPeriod": 254
     }
   ]
 }
