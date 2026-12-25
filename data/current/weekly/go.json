@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go?since=weekly",
-  "observedAt": "2026-12-24T22:51:43Z",
+  "observedAt": "2026-12-25T05:57:55Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "programmingLanguage": "Go",
-      "stars": 41357,
+      "stars": 41361,
       "forks": 1129,
-      "starsInPeriod": 1025
+      "starsInPeriod": 711
     },
     {
       "rank": 2,
@@ -24,9 +24,9 @@
       "url": "https://github.com/ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "programmingLanguage": "Go",
-      "stars": 191292,
-      "forks": 19866,
-      "starsInPeriod": 950
+      "stars": 191323,
+      "forks": 19874,
+      "starsInPeriod": 949
     },
     {
       "rank": 3,
@@ -34,9 +34,9 @@
       "url": "https://github.com/kubernetes/kubernetes",
       "description": "Production-Grade Container Scheduling and Management",
       "programmingLanguage": "Go",
-      "stars": 127819,
-      "forks": 44604,
-      "starsInPeriod": 247
+      "stars": 127831,
+      "forks": 44605,
+      "starsInPeriod": 253
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
       "url": "https://github.com/go-gitea/gitea",
       "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
       "programmingLanguage": "Go",
-      "stars": 59828,
+      "stars": 59829,
       "forks": 7573,
-      "starsInPeriod": 170
+      "starsInPeriod": 173
     },
     {
       "rank": 5,
@@ -54,9 +54,9 @@
       "url": "https://github.com/skydive-project/skydive",
       "description": "An open source real-time network topology and protocols analyzer",
       "programmingLanguage": "Go",
-      "stars": 3300,
-      "forks": 495,
-      "starsInPeriod": 272
+      "stars": 3311,
+      "forks": 496,
+      "starsInPeriod": 270
     },
     {
       "rank": 6,
@@ -64,8 +64,8 @@
       "url": "https://github.com/containerd/containerd",
       "description": "An open and reliable container runtime",
       "programmingLanguage": "Go",
-      "stars": 21658,
-      "forks": 4304,
+      "stars": 21657,
+      "forks": 4307,
       "starsInPeriod": 65
     },
     {
@@ -74,9 +74,9 @@
       "url": "https://github.com/HuskerMinion/techo5",
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "programmingLanguage": "Go",
-      "stars": 2145,
-      "forks": 245,
-      "starsInPeriod": 815
+      "stars": 2168,
+      "forks": 246,
+      "starsInPeriod": 944
     },
     {
       "rank": 8,
@@ -86,7 +86,7 @@
       "programmingLanguage": "Go",
       "stars": 33604,
       "forks": 3541,
-      "starsInPeriod": 89
+      "starsInPeriod": 90
     },
     {
       "rank": 9,
@@ -94,9 +94,9 @@
       "url": "https://github.com/grafana/grafana",
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "programmingLanguage": "Go",
-      "stars": 78566,
-      "forks": 15120,
-      "starsInPeriod": 186
+      "stars": 78571,
+      "forks": 15121,
+      "starsInPeriod": 182
     },
     {
       "rank": 10,
@@ -106,7 +106,7 @@
       "programmingLanguage": "Go",
       "stars": 3822,
       "forks": 760,
-      "starsInPeriod": 249
+      "starsInPeriod": 246
     },
     {
       "rank": 11,
@@ -114,9 +114,9 @@
       "url": "https://github.com/gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
       "programmingLanguage": "Go",
-      "stars": 41190,
-      "forks": 2203,
-      "starsInPeriod": 551
+      "stars": 41193,
+      "forks": 2204,
+      "starsInPeriod": 353
     },
     {
       "rank": 12,
@@ -124,9 +124,9 @@
       "url": "https://github.com/cockroachdb/cockroach",
       "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
       "programmingLanguage": "Go",
-      "stars": 32748,
+      "stars": 32746,
       "forks": 4204,
-      "starsInPeriod": 82
+      "starsInPeriod": 81
     },
     {
       "rank": 13,
@@ -134,8 +134,8 @@
       "url": "https://github.com/hashicorp/terraform",
       "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
       "programmingLanguage": "Go",
-      "stars": 50607,
-      "forks": 10602,
+      "stars": 50606,
+      "forks": 10603,
       "starsInPeriod": 149
     },
     {
@@ -144,9 +144,9 @@
       "url": "https://github.com/rclone/rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
       "programmingLanguage": "Go",
-      "stars": 61929,
-      "forks": 5936,
-      "starsInPeriod": 199
+      "stars": 61937,
+      "forks": 5937,
+      "starsInPeriod": 190
     },
     {
       "rank": 15,
@@ -154,9 +154,9 @@
       "url": "https://github.com/t8y2/motty",
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "programmingLanguage": "Go",
-      "stars": 5504,
-      "forks": 517,
-      "starsInPeriod": 972
+      "stars": 5552,
+      "forks": 522,
+      "starsInPeriod": 861
     },
     {
       "rank": 16,
@@ -164,9 +164,9 @@
       "url": "https://github.com/traefik/traefik",
       "description": "The Cloud Native Application Proxy",
       "programmingLanguage": "Go",
-      "stars": 66167,
-      "forks": 6419,
-      "starsInPeriod": 184
+      "stars": 66169,
+      "forks": 6422,
+      "starsInPeriod": 195
     },
     {
       "rank": 17,
@@ -174,9 +174,9 @@
       "url": "https://github.com/golang/go",
       "description": "The Go programming language",
       "programmingLanguage": "Go",
-      "stars": 138519,
-      "forks": 19599,
-      "starsInPeriod": 407
+      "stars": 138528,
+      "forks": 19602,
+      "starsInPeriod": 413
     },
     {
       "rank": 18,
@@ -184,9 +184,9 @@
       "url": "https://github.com/istio/istio",
       "description": "Connect, secure, control, and observe services.",
       "programmingLanguage": "Go",
-      "stars": 38636,
-      "forks": 8523,
-      "starsInPeriod": 50
+      "stars": 38637,
+      "forks": 8520,
+      "starsInPeriod": 48
     },
     {
       "rank": 19,
@@ -196,7 +196,7 @@
       "programmingLanguage": "Go",
       "stars": 52852,
       "forks": 10707,
-      "starsInPeriod": 115
+      "starsInPeriod": 114
     },
     {
       "rank": 20,
@@ -204,9 +204,9 @@
       "url": "https://github.com/betterleaks/betterleaks",
       "description": "Find leaked secrets everywhere.",
       "programmingLanguage": "Go",
-      "stars": 3690,
+      "stars": 3696,
       "forks": 285,
-      "starsInPeriod": 324
+      "starsInPeriod": 321
     },
     {
       "rank": 21,
@@ -214,7 +214,7 @@
       "url": "https://github.com/pulumi/pulumi",
       "description": "Pulumi - Infrastructure as Code in any programming language 🚀",
       "programmingLanguage": "Go",
-      "stars": 26060,
+      "stars": 26059,
       "forks": 1556,
       "starsInPeriod": 58
     },
@@ -224,9 +224,9 @@
       "url": "https://github.com/mudler/LocalAI",
       "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
       "programmingLanguage": "Go",
-      "stars": 51124,
-      "forks": 4738,
-      "starsInPeriod": 230
+      "stars": 51133,
+      "forks": 4740,
+      "starsInPeriod": 237
     },
     {
       "rank": 23,
@@ -234,9 +234,9 @@
       "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
       "description": "GOWA - WhatsApp REST API with support for UI, Voice & Video Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
       "programmingLanguage": "Go",
-      "stars": 5347,
+      "stars": 5348,
       "forks": 1309,
-      "starsInPeriod": 116
+      "starsInPeriod": 125
     },
     {
       "rank": 24,
@@ -244,9 +244,9 @@
       "url": "https://github.com/jaegertracing/jaeger",
       "description": "CNCF Jaeger, a Distributed Tracing Platform",
       "programmingLanguage": "Go",
-      "stars": 23584,
+      "stars": 23585,
       "forks": 3406,
-      "starsInPeriod": 67
+      "starsInPeriod": 64
     }
   ]
 }
