@@ -4,7 +4,7 @@
   "period": "monthly",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go?since=monthly",
-  "observedAt": "2026-12-25T05:57:59Z",
+  "observedAt": "2026-12-25T13:44:04Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "programmingLanguage": "Go",
-      "stars": 51855,
-      "forks": 18704,
+      "stars": 52098,
+      "forks": 18807,
       "starsInPeriod": 33170
     },
     {
@@ -24,8 +24,8 @@
       "url": "https://github.com/grafana/grafana",
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "programmingLanguage": "Go",
-      "stars": 78571,
-      "forks": 15121,
+      "stars": 78577,
+      "forks": 15122,
       "starsInPeriod": 976
     },
     {
@@ -34,109 +34,109 @@
       "url": "https://github.com/cli/cli",
       "description": "GitHub’s official command line tool",
       "programmingLanguage": "Go",
-      "stars": 47784,
-      "forks": 9491,
+      "stars": 47793,
+      "forks": 9493,
       "starsInPeriod": 933
     },
     {
       "rank": 4,
-      "fullName": "multica-ai/multica",
-      "url": "https://github.com/multica-ai/multica",
-      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
-      "programmingLanguage": "Go",
-      "stars": 61711,
-      "forks": 8111,
-      "starsInPeriod": 4160
-    },
-    {
-      "rank": 5,
-      "fullName": "tailscale/tailscale",
-      "url": "https://github.com/tailscale/tailscale",
-      "description": "The easiest, most secure way to use WireGuard and 2FA.",
-      "programmingLanguage": "Go",
-      "stars": 41607,
-      "forks": 3745,
-      "starsInPeriod": 2338
-    },
-    {
-      "rank": 6,
       "fullName": "traefik/traefik",
       "url": "https://github.com/traefik/traefik",
       "description": "The Cloud Native Application Proxy",
       "programmingLanguage": "Go",
-      "stars": 66169,
-      "forks": 6422,
+      "stars": 66176,
+      "forks": 6425,
       "starsInPeriod": 787
     },
     {
+      "rank": 5,
+      "fullName": "multica-ai/multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+      "programmingLanguage": "Go",
+      "stars": 61772,
+      "forks": 8122,
+      "starsInPeriod": 4160
+    },
+    {
+      "rank": 6,
+      "fullName": "gohugoio/hugo",
+      "url": "https://github.com/gohugoio/hugo",
+      "description": "The world’s fastest framework for building websites.",
+      "programmingLanguage": "Go",
+      "stars": 91051,
+      "forks": 8499,
+      "starsInPeriod": 608
+    },
+    {
       "rank": 7,
-      "fullName": "google-gemini/gemini-api-cli",
-      "url": "https://github.com/google-gemini/gemini-api-cli",
-      "description": "An (experimental) CLI for the Gemini API",
-      "programmingLanguage": "Go",
-      "stars": 5726,
-      "forks": 418,
-      "starsInPeriod": 3631
-    },
-    {
-      "rank": 8,
-      "fullName": "syncthing/syncthing",
-      "url": "https://github.com/syncthing/syncthing",
-      "description": "Open Source Continuous File Synchronization",
-      "programmingLanguage": "Go",
-      "stars": 92101,
-      "forks": 5722,
-      "starsInPeriod": 1684
-    },
-    {
-      "rank": 9,
       "fullName": "gofiber/fiber",
       "url": "https://github.com/gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
       "programmingLanguage": "Go",
-      "stars": 41193,
-      "forks": 2204,
+      "stars": 41195,
+      "forks": 2211,
       "starsInPeriod": 1064
     },
     {
-      "rank": 10,
-      "fullName": "aquasecurity/trivy",
-      "url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "rank": 8,
+      "fullName": "tailscale/tailscale",
+      "url": "https://github.com/tailscale/tailscale",
+      "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "programmingLanguage": "Go",
-      "stars": 41361,
-      "forks": 1129,
-      "starsInPeriod": 1749
+      "stars": 41641,
+      "forks": 3748,
+      "starsInPeriod": 2338
     },
     {
-      "rank": 11,
+      "rank": 9,
+      "fullName": "syncthing/syncthing",
+      "url": "https://github.com/syncthing/syncthing",
+      "description": "Open Source Continuous File Synchronization",
+      "programmingLanguage": "Go",
+      "stars": 92121,
+      "forks": 5723,
+      "starsInPeriod": 1684
+    },
+    {
+      "rank": 10,
       "fullName": "k3s-io/k3s",
       "url": "https://github.com/k3s-io/k3s",
       "description": "Lightweight Kubernetes",
       "programmingLanguage": "Go",
-      "stars": 34803,
-      "forks": 2838,
+      "stars": 34804,
+      "forks": 2839,
       "starsInPeriod": 436
     },
     {
-      "rank": 12,
+      "rank": 11,
       "fullName": "avelino/awesome-go",
       "url": "https://github.com/avelino/awesome-go",
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "programmingLanguage": "Go",
-      "stars": 201652,
+      "stars": 201719,
       "forks": 13908,
       "starsInPeriod": 6371
     },
     {
-      "rank": 13,
+      "rank": 12,
       "fullName": "spf13/viper",
       "url": "https://github.com/spf13/viper",
       "description": "Go configuration with fangs",
       "programmingLanguage": "Go",
-      "stars": 30630,
+      "stars": 30629,
       "forks": 2176,
       "starsInPeriod": 237
+    },
+    {
+      "rank": 13,
+      "fullName": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "programmingLanguage": "Go",
+      "stars": 41363,
+      "forks": 1131,
+      "starsInPeriod": 1749
     },
     {
       "rank": 14,
@@ -144,19 +144,19 @@
       "url": "https://github.com/t8y2/motty",
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "programmingLanguage": "Go",
-      "stars": 5552,
-      "forks": 522,
+      "stars": 5581,
+      "forks": 526,
       "starsInPeriod": 3728
     },
     {
       "rank": 15,
-      "fullName": "gohugoio/hugo",
-      "url": "https://github.com/gohugoio/hugo",
-      "description": "The world’s fastest framework for building websites.",
+      "fullName": "GopeedLab/gopeed",
+      "url": "https://github.com/GopeedLab/gopeed",
+      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "programmingLanguage": "Go",
-      "stars": 91050,
-      "forks": 8498,
-      "starsInPeriod": 608
+      "stars": 30479,
+      "forks": 1999,
+      "starsInPeriod": 2618
     },
     {
       "rank": 16,
@@ -165,7 +165,7 @@
       "description": "Complete container management platform",
       "programmingLanguage": "Go",
       "stars": 26493,
-      "forks": 3273,
+      "forks": 3272,
       "starsInPeriod": 470
     },
     {
@@ -175,18 +175,18 @@
       "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
       "programmingLanguage": "Go",
       "stars": 8867,
-      "forks": 857,
+      "forks": 858,
       "starsInPeriod": 367
     },
     {
       "rank": 18,
-      "fullName": "juanfont/headscale",
-      "url": "https://github.com/juanfont/headscale",
-      "description": "An open source, self-hosted implementation of the Tailscale control server",
+      "fullName": "istio/istio",
+      "url": "https://github.com/istio/istio",
+      "description": "Connect, secure, control, and observe services.",
       "programmingLanguage": "Go",
-      "stars": 47319,
-      "forks": 2694,
-      "starsInPeriod": 1376
+      "stars": 38637,
+      "forks": 8521,
+      "starsInPeriod": 151
     },
     {
       "rank": 19,
@@ -194,59 +194,59 @@
       "url": "https://github.com/rclone/rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
       "programmingLanguage": "Go",
-      "stars": 61937,
-      "forks": 5937,
+      "stars": 61947,
+      "forks": 5939,
       "starsInPeriod": 869
     },
     {
       "rank": 20,
-      "fullName": "grafana/loki",
-      "url": "https://github.com/grafana/loki",
-      "description": "Like Prometheus, but for logs.",
+      "fullName": "tinygo-org/tinygo",
+      "url": "https://github.com/tinygo-org/tinygo",
+      "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
       "programmingLanguage": "Go",
-      "stars": 29678,
-      "forks": 4265,
-      "starsInPeriod": 576
+      "stars": 18273,
+      "forks": 1172,
+      "starsInPeriod": 357
     },
     {
       "rank": 21,
+      "fullName": "HuskerMinion/techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
+      "programmingLanguage": "Go",
+      "stars": 2193,
+      "forks": 247,
+      "starsInPeriod": 1333
+    },
+    {
+      "rank": 22,
       "fullName": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "programmingLanguage": "Go",
-      "stars": 191323,
-      "forks": 19874,
+      "stars": 191360,
+      "forks": 19882,
       "starsInPeriod": 4134
     },
     {
-      "rank": 22,
-      "fullName": "jaegertracing/jaeger",
-      "url": "https://github.com/jaegertracing/jaeger",
-      "description": "CNCF Jaeger, a Distributed Tracing Platform",
-      "programmingLanguage": "Go",
-      "stars": 23585,
-      "forks": 3406,
-      "starsInPeriod": 199
-    },
-    {
       "rank": 23,
-      "fullName": "goharbor/harbor",
-      "url": "https://github.com/goharbor/harbor",
-      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "fullName": "grafana/loki",
+      "url": "https://github.com/grafana/loki",
+      "description": "Like Prometheus, but for logs.",
       "programmingLanguage": "Go",
-      "stars": 30278,
-      "forks": 5527,
-      "starsInPeriod": 543
+      "stars": 29679,
+      "forks": 4265,
+      "starsInPeriod": 576
     },
     {
       "rank": 24,
-      "fullName": "istio/istio",
-      "url": "https://github.com/istio/istio",
-      "description": "Connect, secure, control, and observe services.",
+      "fullName": "juanfont/headscale",
+      "url": "https://github.com/juanfont/headscale",
+      "description": "An open source, self-hosted implementation of the Tailscale control server",
       "programmingLanguage": "Go",
-      "stars": 38637,
-      "forks": 8520,
-      "starsInPeriod": 151
+      "stars": 47344,
+      "forks": 2694,
+      "starsInPeriod": 1376
     }
   ]
 }

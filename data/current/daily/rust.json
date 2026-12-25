@@ -4,159 +4,119 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "observedAt": "2026-12-25T05:57:42Z",
+  "observedAt": "2026-12-25T13:43:48Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "programmingLanguage": "Rust",
-      "stars": 14284,
-      "forks": 1056,
-      "starsInPeriod": 373
-    },
-    {
-      "rank": 2,
       "fullName": "pydantic/monty",
       "url": "https://github.com/pydantic/monty",
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "programmingLanguage": "Rust",
-      "stars": 9931,
-      "forks": 587,
-      "starsInPeriod": 118
+      "stars": 10054,
+      "forks": 596,
+      "starsInPeriod": 281
+    },
+    {
+      "rank": 2,
+      "fullName": "uutils/coreutils",
+      "url": "https://github.com/uutils/coreutils",
+      "description": "Cross-platform Rust rewrite of the GNU coreutils",
+      "programmingLanguage": "Rust",
+      "stars": 24550,
+      "forks": 2309,
+      "starsInPeriod": 7
     },
     {
       "rank": 3,
-      "fullName": "jazzenchen/agent-hud-open",
-      "url": "https://github.com/jazzenchen/agent-hud-open",
-      "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
+      "fullName": "storytold/craft-libs",
+      "url": "https://github.com/storytold/craft-libs",
+      "description": "Rust libraries for the Craft Apps",
       "programmingLanguage": "Rust",
-      "stars": 1902,
-      "forks": 195,
-      "starsInPeriod": 153
+      "stars": 689,
+      "forks": 1515,
+      "starsInPeriod": 5
     },
     {
       "rank": 4,
-      "fullName": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "programmingLanguage": "Rust",
-      "stars": 130688,
-      "forks": 7995,
-      "starsInPeriod": 458
-    },
-    {
-      "rank": 5,
-      "fullName": "nautechsystems/nautilus_trader",
-      "url": "https://github.com/nautechsystems/nautilus_trader",
-      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
-      "programmingLanguage": "Rust",
-      "stars": 32782,
-      "forks": 4563,
-      "starsInPeriod": 87
-    },
-    {
-      "rank": 6,
-      "fullName": "opengeos/RustGIS",
-      "url": "https://github.com/opengeos/RustGIS",
-      "description": "A fast, free and open-source GIS in pure Rust.",
-      "programmingLanguage": "Rust",
-      "stars": 3652,
-      "forks": 567,
-      "starsInPeriod": 67
-    },
-    {
-      "rank": 7,
-      "fullName": "pola-rs/polars",
-      "url": "https://github.com/pola-rs/polars",
-      "description": "Extremely fast Query Engine for DataFrames, written in Rust",
-      "programmingLanguage": "Rust",
-      "stars": 40896,
-      "forks": 3345,
-      "starsInPeriod": 22
-    },
-    {
-      "rank": 8,
-      "fullName": "storytold/effectcraft",
-      "url": "https://github.com/storytold/effectcraft",
-      "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
-      "programmingLanguage": "Rust",
-      "stars": 10166,
-      "forks": 4907,
-      "starsInPeriod": 29
-    },
-    {
-      "rank": 9,
-      "fullName": "RamazanKara/nightjar",
-      "url": "https://github.com/RamazanKara/nightjar",
-      "description": "Play your PC games, or work on your PC, from your phone, handheld, TV or computer. Free and open source, no accounts, no ads: low latency, HDR, any controller, one library for all your stores. Works with Rubylight, Sunshine, Apollo, Vibepollo and other Moonlight hosts.",
-      "programmingLanguage": "Rust",
-      "stars": 486,
-      "forks": 40,
-      "starsInPeriod": 30
-    },
-    {
-      "rank": 10,
-      "fullName": "ZSeven-W/op-studio",
-      "url": "https://github.com/ZSeven-W/op-studio",
-      "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
-      "programmingLanguage": "Rust",
-      "stars": 8019,
-      "forks": 693,
-      "starsInPeriod": 89
-    },
-    {
-      "rank": 11,
-      "fullName": "ruvnet/RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "programmingLanguage": "Rust",
-      "stars": 110396,
-      "forks": 14213,
-      "starsInPeriod": 378
-    },
-    {
-      "rank": 12,
       "fullName": "farion1231/cc-switch",
       "url": "https://github.com/farion1231/cc-switch",
       "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "programmingLanguage": "Rust",
-      "stars": 163879,
-      "forks": 10615,
+      "stars": 164008,
+      "forks": 10621,
       "starsInPeriod": 309
     },
     {
-      "rank": 13,
-      "fullName": "mozilla/sccache",
-      "url": "https://github.com/mozilla/sccache",
-      "description": "Sccache is a ccache-like tool. It is used as a compiler wrapper and avoids compilation when possible. Sccache has the capability to utilize caching in remote storage environments, including various cloud storage options, or alternatively, in local storage.",
+      "rank": 5,
+      "fullName": "zalify/offdesk",
+      "url": "https://github.com/zalify/offdesk",
+      "description": "Run a team of AI Agents on your own computers. Self-hosted, with Claude Code, Codex and Antigravity.",
       "programmingLanguage": "Rust",
-      "stars": 8188,
-      "forks": 873,
-      "starsInPeriod": 11
+      "stars": 246,
+      "forks": 69,
+      "starsInPeriod": 101
     },
     {
-      "rank": 14,
+      "rank": 6,
+      "fullName": "ZSeven-W/op-studio",
+      "url": "https://github.com/ZSeven-W/op-studio",
+      "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+      "programmingLanguage": "Rust",
+      "stars": 8036,
+      "forks": 696,
+      "starsInPeriod": 89
+    },
+    {
+      "rank": 7,
+      "fullName": "zerodha/kite-cli",
+      "url": "https://github.com/zerodha/kite-cli",
+      "description": "The official command-line interface and terminal UI (TUI) for Zerodha Kite.",
+      "programmingLanguage": "Rust",
+      "stars": 203,
+      "forks": 61,
+      "starsInPeriod": 68
+    },
+    {
+      "rank": 8,
+      "fullName": "jazzenchen/agent-hud-open",
+      "url": "https://github.com/jazzenchen/agent-hud-open",
+      "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
+      "programmingLanguage": "Rust",
+      "stars": 1942,
+      "forks": 201,
+      "starsInPeriod": 153
+    },
+    {
+      "rank": 9,
+      "fullName": "SenseiIssei/Caruspex",
+      "url": "https://github.com/SenseiIssei/Caruspex",
+      "description": "Free, open source car diagnostics for every brand: OBD-II, every control unit over UDS, BMW ENET, DoIP, KKL, EV battery health. Works with ELM327 (USB, Bluetooth, Wi-Fi), OBDLink, J2534 and SocketCAN. 18 languages. Windows, Linux, macOS, Android; iPhone in beta.",
+      "programmingLanguage": "Rust",
+      "stars": 360,
+      "forks": 59,
+      "starsInPeriod": 46
+    },
+    {
+      "rank": 10,
+      "fullName": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "programmingLanguage": "Rust",
+      "stars": 696,
+      "forks": 284,
+      "starsInPeriod": 62
+    },
+    {
+      "rank": 11,
       "fullName": "dmtrKovalenko/fframes",
       "url": "https://github.com/dmtrKovalenko/fframes",
       "description": "programmatic video rendering framework that is actually fast",
       "programmingLanguage": "Rust",
-      "stars": 7748,
-      "forks": 311,
+      "stars": 7784,
+      "forks": 313,
       "starsInPeriod": 153
-    },
-    {
-      "rank": 15,
-      "fullName": "daijro/honeydew",
-      "url": "https://github.com/daijro/honeydew",
-      "description": "An open-source, clean-room reimplementation of FL Studio Mobile, rebuilt in pure Rust.",
-      "programmingLanguage": "Rust",
-      "stars": 297,
-      "forks": 83,
-      "starsInPeriod": 6
     }
   ]
 }

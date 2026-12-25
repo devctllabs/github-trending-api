@@ -4,29 +4,29 @@
   "period": "daily",
   "language": "typescript",
   "sourceUrl": "https://github.com/trending/typescript",
-  "observedAt": "2026-12-25T05:58:12Z",
+  "observedAt": "2026-12-25T13:44:18Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "earendil-works/pi",
-      "url": "https://github.com/earendil-works/pi",
-      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "fullName": "ccch1mneyyy/dsh-TUI",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
       "programmingLanguage": "TypeScript",
-      "stars": 129509,
-      "forks": 16826,
-      "starsInPeriod": 422
+      "stars": 9517,
+      "forks": 461,
+      "starsInPeriod": 55
     },
     {
       "rank": 2,
-      "fullName": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "fullName": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
       "programmingLanguage": "TypeScript",
-      "stars": 211607,
-      "forks": 13746,
-      "starsInPeriod": 3035
+      "stars": 25559,
+      "forks": 1681,
+      "starsInPeriod": 301
     },
     {
       "rank": 3,
@@ -34,169 +34,149 @@
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "programmingLanguage": "TypeScript",
-      "stars": 111263,
-      "forks": 18388,
-      "starsInPeriod": 1051
+      "stars": 111687,
+      "forks": 18439,
+      "starsInPeriod": 1283
     },
     {
       "rank": 4,
-      "fullName": "anthropics/sandbox-runtime",
-      "url": "https://github.com/anthropics/sandbox-runtime",
-      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-      "programmingLanguage": "TypeScript",
-      "stars": 8473,
-      "forks": 760,
-      "starsInPeriod": 435
-    },
-    {
-      "rank": 5,
-      "fullName": "onlook-dev/onlook",
-      "url": "https://github.com/onlook-dev/onlook",
-      "description": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.",
-      "programmingLanguage": "TypeScript",
-      "stars": 28654,
-      "forks": 2264,
-      "starsInPeriod": 66
-    },
-    {
-      "rank": 6,
-      "fullName": "makecindy/cindy",
-      "url": "https://github.com/makecindy/cindy",
-      "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
-      "programmingLanguage": "TypeScript",
-      "stars": 11532,
-      "forks": 1616,
-      "starsInPeriod": 74
-    },
-    {
-      "rank": 7,
-      "fullName": "l0ng-ai/openidea",
-      "url": "https://github.com/l0ng-ai/openidea",
-      "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
-      "programmingLanguage": "TypeScript",
-      "stars": 17068,
-      "forks": 1696,
-      "starsInPeriod": 310
-    },
-    {
-      "rank": 8,
-      "fullName": "anthropics/claude-code",
-      "url": "https://github.com/anthropics/claude-code",
-      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
-      "programmingLanguage": "TypeScript",
-      "stars": 160369,
-      "forks": 24853,
-      "starsInPeriod": 124
-    },
-    {
-      "rank": 9,
       "fullName": "awslabs/aidlc-workflows",
       "url": "https://github.com/awslabs/aidlc-workflows",
       "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
       "programmingLanguage": "TypeScript",
-      "stars": 7335,
-      "forks": 1283,
+      "stars": 7372,
+      "forks": 1290,
       "starsInPeriod": 415
     },
     {
-      "rank": 10,
-      "fullName": "Renhuai123/ziwei-doushu",
-      "url": "https://github.com/Renhuai123/ziwei-doushu",
-      "description": "紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据",
+      "rank": 5,
+      "fullName": "TanStack/table",
+      "url": "https://github.com/TanStack/table",
+      "description": "🤖 Headless UI for building powerful tables & datagrids for TS/JS - React-Table, Vue-Table, Solid-Table, Svelte-Table",
       "programmingLanguage": "TypeScript",
-      "stars": 21791,
-      "forks": 4229,
-      "starsInPeriod": 96
+      "stars": 28855,
+      "forks": 3635,
+      "starsInPeriod": 70
+    },
+    {
+      "rank": 6,
+      "fullName": "cheaper-inference/OmniRoute",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "programmingLanguage": "TypeScript",
+      "stars": 96295,
+      "forks": 15424,
+      "starsInPeriod": 267
+    },
+    {
+      "rank": 7,
+      "fullName": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "programmingLanguage": "TypeScript",
+      "stars": 9107,
+      "forks": 1390,
+      "starsInPeriod": 260
+    },
+    {
+      "rank": 8,
+      "fullName": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "programmingLanguage": "TypeScript",
+      "stars": 212736,
+      "forks": 13813,
+      "starsInPeriod": 2961
+    },
+    {
+      "rank": 9,
+      "fullName": "a2ui-project/a2ui",
+      "url": "https://github.com/a2ui-project/a2ui",
+      "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
+      "programmingLanguage": "TypeScript",
+      "stars": 20432,
+      "forks": 1617,
+      "starsInPeriod": 121
+    },
+    {
+      "rank": 10,
+      "fullName": "makecindy/cindy",
+      "url": "https://github.com/makecindy/cindy",
+      "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
+      "programmingLanguage": "TypeScript",
+      "stars": 11561,
+      "forks": 1622,
+      "starsInPeriod": 74
     },
     {
       "rank": 11,
-      "fullName": "melgarafael/DeskcommCRM",
-      "url": "https://github.com/melgarafael/DeskcommCRM",
-      "description": "Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk & Intercom for any business that sells by chat. MCP-ready, multi-tenant, LGPD.",
+      "fullName": "BabylonJS/Babylon.js",
+      "url": "https://github.com/BabylonJS/Babylon.js",
+      "description": "Babylon.js is a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.",
       "programmingLanguage": "TypeScript",
-      "stars": 5818,
-      "forks": 1799,
-      "starsInPeriod": 18
+      "stars": 26796,
+      "forks": 3801,
+      "starsInPeriod": 17
     },
     {
       "rank": 12,
-      "fullName": "karakeep-app/karakeep",
-      "url": "https://github.com/karakeep-app/karakeep",
-      "description": "A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search",
+      "fullName": "anthropics/sandbox-runtime",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
       "programmingLanguage": "TypeScript",
-      "stars": 31481,
-      "forks": 1768,
-      "starsInPeriod": 65
+      "stars": 8562,
+      "forks": 764,
+      "starsInPeriod": 473
     },
     {
       "rank": 13,
-      "fullName": "Effect-TS/effect",
-      "url": "https://github.com/Effect-TS/effect",
-      "description": "Build production-ready applications in TypeScript",
+      "fullName": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "programmingLanguage": "TypeScript",
-      "stars": 18041,
-      "forks": 1034,
-      "starsInPeriod": 13
+      "stars": 129615,
+      "forks": 16841,
+      "starsInPeriod": 460
     },
     {
       "rank": 14,
-      "fullName": "e2e-inc/e2e",
-      "url": "https://github.com/e2e-inc/e2e",
-      "description": "e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test.",
+      "fullName": "solidjs/solid",
+      "url": "https://github.com/solidjs/solid",
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
       "programmingLanguage": "TypeScript",
-      "stars": 15375,
-      "forks": 905,
-      "starsInPeriod": 43
+      "stars": 37283,
+      "forks": 1269,
+      "starsInPeriod": 11
     },
     {
       "rank": 15,
-      "fullName": "n8n-io/n8n",
-      "url": "https://github.com/n8n-io/n8n",
-      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "fullName": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
       "programmingLanguage": "TypeScript",
-      "stars": 215448,
-      "forks": 61987,
-      "starsInPeriod": 341
+      "stars": 37459,
+      "forks": 2840,
+      "starsInPeriod": 268
     },
     {
       "rank": 16,
-      "fullName": "better-auth/better-auth",
-      "url": "https://github.com/better-auth/better-auth",
-      "description": "The most comprehensive authentication framework",
+      "fullName": "clauderic/dnd-kit",
+      "url": "https://github.com/clauderic/dnd-kit",
+      "description": "The modern toolkit for building drag and drop interfaces",
       "programmingLanguage": "TypeScript",
-      "stars": 31213,
-      "forks": 3238,
-      "starsInPeriod": 14
+      "stars": 18082,
+      "forks": 982,
+      "starsInPeriod": 76
     },
     {
       "rank": 17,
-      "fullName": "Vincentwei1021/video-shotcraft",
-      "url": "https://github.com/Vincentwei1021/video-shotcraft",
-      "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
+      "fullName": "emilkowalski/sonner",
+      "url": "https://github.com/emilkowalski/sonner",
+      "description": "An opinionated toast component for React.",
       "programmingLanguage": "TypeScript",
-      "stars": 28888,
-      "forks": 2630,
-      "starsInPeriod": 200
-    },
-    {
-      "rank": 18,
-      "fullName": "kortix-ai/CompanyOS",
-      "url": "https://github.com/kortix-ai/CompanyOS",
-      "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
-      "programmingLanguage": "TypeScript",
-      "stars": 20968,
-      "forks": 3485,
-      "starsInPeriod": 12
-    },
-    {
-      "rank": 19,
-      "fullName": "microsoft/playwright",
-      "url": "https://github.com/microsoft/playwright",
-      "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
-      "programmingLanguage": "TypeScript",
-      "stars": 103373,
-      "forks": 7298,
-      "starsInPeriod": 85
+      "stars": 13747,
+      "forks": 537,
+      "starsInPeriod": 106
     }
   ]
 }

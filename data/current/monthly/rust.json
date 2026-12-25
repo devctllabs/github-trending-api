@@ -4,7 +4,7 @@
   "period": "monthly",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust?since=monthly",
-  "observedAt": "2026-12-25T05:57:48Z",
+  "observedAt": "2026-12-25T13:43:54Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/anomalyco/rune",
       "description": "Rune: Native UI framework",
       "programmingLanguage": "Rust",
-      "stars": 14518,
-      "forks": 667,
+      "stars": 14594,
+      "forks": 674,
       "starsInPeriod": 6549
     },
     {
@@ -24,8 +24,8 @@
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "programmingLanguage": "Rust",
-      "stars": 137459,
-      "forks": 22739,
+      "stars": 137525,
+      "forks": 22749,
       "starsInPeriod": 6578
     },
     {
@@ -34,8 +34,8 @@
       "url": "https://github.com/ruvnet/RuView",
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "programmingLanguage": "Rust",
-      "stars": 110396,
-      "forks": 14213,
+      "stars": 110430,
+      "forks": 14214,
       "starsInPeriod": 5642
     },
     {
@@ -44,8 +44,8 @@
       "url": "https://github.com/longbridge/nsh",
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "programmingLanguage": "Rust",
-      "stars": 5571,
-      "forks": 490,
+      "stars": 5588,
+      "forks": 493,
       "starsInPeriod": 2215
     },
     {
@@ -54,8 +54,8 @@
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "programmingLanguage": "Rust",
-      "stars": 72764,
-      "forks": 3512,
+      "stars": 72773,
+      "forks": 3514,
       "starsInPeriod": 4648
     },
     {
@@ -64,8 +64,8 @@
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "programmingLanguage": "Rust",
-      "stars": 36432,
-      "forks": 1183,
+      "stars": 36903,
+      "forks": 1200,
       "starsInPeriod": 33379
     },
     {
@@ -74,49 +74,49 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 25038,
-      "forks": 2122,
+      "stars": 25124,
+      "forks": 2130,
       "starsInPeriod": 16840
     },
     {
       "rank": 8,
-      "fullName": "FortoGraphy/prism-download-manager",
-      "url": "https://github.com/FortoGraphy/prism-download-manager",
-      "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+      "fullName": "grapedjuice/ytm-rs",
+      "url": "https://github.com/grapedjuice/ytm-rs",
+      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "programmingLanguage": "Rust",
-      "stars": 6803,
-      "forks": 375,
-      "starsInPeriod": 5410
+      "stars": 6477,
+      "forks": 575,
+      "starsInPeriod": 5901
     },
     {
       "rank": 9,
-      "fullName": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": null,
-      "programmingLanguage": "Rust",
-      "stars": 24199,
-      "forks": 3411,
-      "starsInPeriod": 4712
-    },
-    {
-      "rank": 10,
       "fullName": "bevyengine/bevy",
       "url": "https://github.com/bevyengine/bevy",
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "programmingLanguage": "Rust",
-      "stars": 50822,
-      "forks": 5255,
+      "stars": 50830,
+      "forks": 5256,
       "starsInPeriod": 942
     },
     {
-      "rank": 11,
-      "fullName": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "rank": 10,
+      "fullName": "FortoGraphy/prism-download-manager",
+      "url": "https://github.com/FortoGraphy/prism-download-manager",
+      "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "programmingLanguage": "Rust",
-      "stars": 24024,
-      "forks": 2800,
-      "starsInPeriod": 2138
+      "stars": 6882,
+      "forks": 376,
+      "starsInPeriod": 5410
+    },
+    {
+      "rank": 11,
+      "fullName": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": null,
+      "programmingLanguage": "Rust",
+      "stars": 24206,
+      "forks": 3412,
+      "starsInPeriod": 4712
     },
     {
       "rank": 12,
@@ -124,59 +124,69 @@
       "url": "https://github.com/CapSoftware/Cap",
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "programmingLanguage": "Rust",
-      "stars": 27086,
-      "forks": 2716,
+      "stars": 27097,
+      "forks": 2717,
       "starsInPeriod": 1602
     },
     {
       "rank": 13,
-      "fullName": "vectordotdev/vector",
-      "url": "https://github.com/vectordotdev/vector",
-      "description": "A high-performance observability data pipeline.",
+      "fullName": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "programmingLanguage": "Rust",
-      "stars": 23210,
-      "forks": 2499,
-      "starsInPeriod": 386
+      "stars": 14394,
+      "forks": 1059,
+      "starsInPeriod": 4468
     },
     {
       "rank": 14,
-      "fullName": "dani-garcia/vaultwarden",
-      "url": "https://github.com/dani-garcia/vaultwarden",
-      "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
-      "programmingLanguage": "Rust",
-      "stars": 73261,
-      "forks": 3689,
-      "starsInPeriod": 2107
-    },
-    {
-      "rank": 15,
-      "fullName": "hyperium/hyper",
-      "url": "https://github.com/hyperium/hyper",
-      "description": "An HTTP library for Rust",
-      "programmingLanguage": "Rust",
-      "stars": 16602,
-      "forks": 1889,
-      "starsInPeriod": 279
-    },
-    {
-      "rank": 16,
       "fullName": "dmtrKovalenko/fframes",
       "url": "https://github.com/dmtrKovalenko/fframes",
       "description": "programmatic video rendering framework that is actually fast",
       "programmingLanguage": "Rust",
-      "stars": 7748,
-      "forks": 311,
+      "stars": 7784,
+      "forks": 313,
       "starsInPeriod": 4786
     },
     {
-      "rank": 17,
-      "fullName": "windmill-labs/windmill",
-      "url": "https://github.com/windmill-labs/windmill",
-      "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.",
+      "rank": 15,
+      "fullName": "ardia-browser/ardia",
+      "url": "https://github.com/ardia-browser/ardia",
+      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "programmingLanguage": "Rust",
-      "stars": 19246,
-      "forks": 1214,
-      "starsInPeriod": 557
+      "stars": 5988,
+      "forks": 742,
+      "starsInPeriod": 3070
+    },
+    {
+      "rank": 16,
+      "fullName": "hyperium/hyper",
+      "url": "https://github.com/hyperium/hyper",
+      "description": "An HTTP library for Rust",
+      "programmingLanguage": "Rust",
+      "stars": 16603,
+      "forks": 1889,
+      "starsInPeriod": 279
+    },
+    {
+      "rank": 17,
+      "fullName": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "programmingLanguage": "Rust",
+      "stars": 24044,
+      "forks": 2803,
+      "starsInPeriod": 2138
+    },
+    {
+      "rank": 18,
+      "fullName": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "programmingLanguage": "Rust",
+      "stars": 10054,
+      "forks": 596,
+      "starsInPeriod": 1019
     }
   ]
 }

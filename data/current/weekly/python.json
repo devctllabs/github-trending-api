@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python?since=weekly",
-  "observedAt": "2026-12-25T05:57:35Z",
+  "observedAt": "2026-12-25T13:43:41Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,19 +14,19 @@
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "programmingLanguage": "Python",
-      "stars": 10382,
-      "forks": 964,
+      "stars": 10882,
+      "forks": 1012,
       "starsInPeriod": 3416
     },
     {
       "rank": 2,
-      "fullName": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "fullName": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
       "programmingLanguage": "Python",
-      "stars": 8089,
-      "forks": 799,
-      "starsInPeriod": 2406
+      "stars": 13149,
+      "forks": 1936,
+      "starsInPeriod": 2487
     },
     {
       "rank": 3,
@@ -34,8 +34,8 @@
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "programmingLanguage": "Python",
-      "stars": 43527,
-      "forks": 6849,
+      "stars": 43653,
+      "forks": 6861,
       "starsInPeriod": 3183
     },
     {
@@ -44,149 +44,179 @@
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "programmingLanguage": "Python",
-      "stars": 54951,
-      "forks": 7862,
+      "stars": 55010,
+      "forks": 7870,
       "starsInPeriod": 3231
     },
     {
       "rank": 5,
+      "fullName": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "programmingLanguage": "Python",
+      "stars": 8140,
+      "forks": 804,
+      "starsInPeriod": 2406
+    },
+    {
+      "rank": 6,
       "fullName": "0x4m4/hexstrike-ai",
       "url": "https://github.com/0x4m4/hexstrike-ai",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "programmingLanguage": "Python",
-      "stars": 16759,
-      "forks": 3398,
+      "stars": 16801,
+      "forks": 3405,
       "starsInPeriod": 2115
     },
     {
-      "rank": 6,
-      "fullName": "commaai/openpilot",
-      "url": "https://github.com/commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "programmingLanguage": "Python",
-      "stars": 66768,
-      "forks": 11712,
-      "starsInPeriod": 1845
-    },
-    {
       "rank": 7,
-      "fullName": "NVIDIA/garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "description": "the LLM vulnerability scanner",
-      "programmingLanguage": "Python",
-      "stars": 13055,
-      "forks": 1930,
-      "starsInPeriod": 2487
-    },
-    {
-      "rank": 8,
-      "fullName": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "programmingLanguage": "Python",
-      "stars": 23675,
-      "forks": 4033,
-      "starsInPeriod": 4863
-    },
-    {
-      "rank": 9,
       "fullName": "google-research/harness2",
       "url": "https://github.com/google-research/harness2",
       "description": null,
       "programmingLanguage": "Python",
-      "stars": 33249,
-      "forks": 3270,
+      "stars": 33309,
+      "forks": 3273,
       "starsInPeriod": 4010
     },
     {
-      "rank": 10,
-      "fullName": "MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks",
-      "url": "https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks",
-      "description": "DeepSeek-V4.1-Flash-1017 EXL3 on 2x DGX Sparks with TensorFold",
-      "programmingLanguage": "Python",
-      "stars": 803,
-      "forks": 157,
-      "starsInPeriod": 102
-    },
-    {
-      "rank": 11,
-      "fullName": "t3dotgg/tstack",
-      "url": "https://github.com/t3dotgg/tstack",
-      "description": "The agent skills I use every day. Works with Claude Code and Codex.",
-      "programmingLanguage": "Python",
-      "stars": 5436,
-      "forks": 439,
-      "starsInPeriod": 663
-    },
-    {
-      "rank": 12,
+      "rank": 8,
       "fullName": "hacksider/Deep-Live-Cam",
       "url": "https://github.com/hacksider/Deep-Live-Cam",
       "description": "real time face swap and one-click video deepfake with only a single image",
       "programmingLanguage": "Python",
-      "stars": 102086,
-      "forks": 14858,
+      "stars": 102282,
+      "forks": 14869,
       "starsInPeriod": 2093
     },
     {
-      "rank": 13,
-      "fullName": "mbillow/localthings",
-      "url": "https://github.com/mbillow/localthings",
-      "description": "Control your Samsung appliances from Home Assistant over your home network, with no cloud account.",
+      "rank": 9,
+      "fullName": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "programmingLanguage": "Python",
-      "stars": 2123,
-      "forks": 229,
-      "starsInPeriod": 232
+      "stars": 66790,
+      "forks": 11718,
+      "starsInPeriod": 1845
     },
     {
-      "rank": 14,
-      "fullName": "Wan-Video/Wan2.2",
-      "url": "https://github.com/Wan-Video/Wan2.2",
-      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "rank": 10,
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
       "programmingLanguage": "Python",
-      "stars": 20754,
-      "forks": 2980,
-      "starsInPeriod": 582
+      "stars": 23779,
+      "forks": 4051,
+      "starsInPeriod": 4863
     },
     {
-      "rank": 15,
-      "fullName": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "rank": 11,
+      "fullName": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "programmingLanguage": "Python",
-      "stars": 135332,
-      "forks": 15168,
-      "starsInPeriod": 5925
+      "stars": 30138,
+      "forks": 6834,
+      "starsInPeriod": 834
     },
     {
-      "rank": 16,
+      "rank": 12,
       "fullName": "google/skills",
       "url": "https://github.com/google/skills",
       "description": "Agent Skills for Google products and technologies",
       "programmingLanguage": "Python",
-      "stars": 27537,
-      "forks": 2275,
+      "stars": 27634,
+      "forks": 2285,
       "starsInPeriod": 1076
     },
     {
-      "rank": 17,
-      "fullName": "openai/openai-python",
-      "url": "https://github.com/openai/openai-python",
-      "description": "The official Python library for the OpenAI API",
+      "rank": 13,
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "programmingLanguage": "Python",
-      "stars": 32445,
-      "forks": 5237,
-      "starsInPeriod": 106
+      "stars": 171181,
+      "forks": 17817,
+      "starsInPeriod": 5998
+    },
+    {
+      "rank": 14,
+      "fullName": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "programmingLanguage": "Python",
+      "stars": 135478,
+      "forks": 15183,
+      "starsInPeriod": 5925
+    },
+    {
+      "rank": 15,
+      "fullName": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "description": "Data validation using Python type hints",
+      "programmingLanguage": "Python",
+      "stars": 30445,
+      "forks": 3418,
+      "starsInPeriod": 507
+    },
+    {
+      "rank": 16,
+      "fullName": "Wan-Video/Wan2.2",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "programmingLanguage": "Python",
+      "stars": 20782,
+      "forks": 2981,
+      "starsInPeriod": 582
+    },
+    {
+      "rank": 17,
+      "fullName": "ahujasid/mcp-for-blender",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+      "programmingLanguage": "Python",
+      "stars": 41292,
+      "forks": 3912,
+      "starsInPeriod": 1518
     },
     {
       "rank": 18,
-      "fullName": "lcy362/agnes-video-generator",
-      "url": "https://github.com/lcy362/agnes-video-generator",
-      "description": "Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.",
+      "fullName": "django/django",
+      "url": "https://github.com/django/django",
+      "description": "The Web framework for perfectionists with deadlines.",
       "programmingLanguage": "Python",
-      "stars": 1393,
-      "forks": 461,
-      "starsInPeriod": 455
+      "stars": 90271,
+      "forks": 34476,
+      "starsInPeriod": 292
+    },
+    {
+      "rank": 19,
+      "fullName": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "programmingLanguage": "Python",
+      "stars": 9683,
+      "forks": 863,
+      "starsInPeriod": 7757
+    },
+    {
+      "rank": 20,
+      "fullName": "t3dotgg/tstack",
+      "url": "https://github.com/t3dotgg/tstack",
+      "description": "The agent skills I use every day. Works with Claude Code and Codex.",
+      "programmingLanguage": "Python",
+      "stars": 5450,
+      "forks": 439,
+      "starsInPeriod": 663
+    },
+    {
+      "rank": 21,
+      "fullName": "pytorch/pytorch",
+      "url": "https://github.com/pytorch/pytorch",
+      "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+      "programmingLanguage": "Python",
+      "stars": 106354,
+      "forks": 30366,
+      "starsInPeriod": 323
     }
   ]
 }

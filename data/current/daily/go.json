@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go",
-  "observedAt": "2026-12-25T05:57:52Z",
+  "observedAt": "2026-12-25T13:43:57Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,19 +14,19 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "programmingLanguage": "Go",
-      "stars": 60941,
-      "forks": 4711,
-      "starsInPeriod": 444
+      "stars": 61111,
+      "forks": 4724,
+      "starsInPeriod": 455
     },
     {
       "rank": 2,
-      "fullName": "CarterPerez-dev/Cybersecurity-Projects",
-      "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
-      "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
+      "fullName": "armanlife/arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "programmingLanguage": "Go",
-      "stars": 10400,
-      "forks": 1530,
-      "starsInPeriod": 80
+      "stars": 2207,
+      "forks": 148,
+      "starsInPeriod": 396
     },
     {
       "rank": 3,
@@ -34,149 +34,149 @@
       "url": "https://github.com/multica-ai/multica",
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "programmingLanguage": "Go",
-      "stars": 61711,
-      "forks": 8111,
+      "stars": 61772,
+      "forks": 8122,
       "starsInPeriod": 151
     },
     {
       "rank": 4,
-      "fullName": "QuantumNous/new-api",
-      "url": "https://github.com/QuantumNous/new-api",
-      "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+      "fullName": "evanw/esbuild",
+      "url": "https://github.com/evanw/esbuild",
+      "description": "An extremely fast bundler for the web",
       "programmingLanguage": "Go",
-      "stars": 54178,
-      "forks": 13267,
-      "starsInPeriod": 76
+      "stars": 40393,
+      "forks": 1450,
+      "starsInPeriod": 11
     },
     {
       "rank": 5,
-      "fullName": "agent-substrate/substrate",
-      "url": "https://github.com/agent-substrate/substrate",
-      "description": "Agent Substrate: the core system",
+      "fullName": "wailsapp/wails",
+      "url": "https://github.com/wailsapp/wails",
+      "description": "Create beautiful applications using Go",
       "programmingLanguage": "Go",
-      "stars": 9318,
-      "forks": 1075,
-      "starsInPeriod": 57
+      "stars": 37436,
+      "forks": 1989,
+      "starsInPeriod": 22
     },
     {
       "rank": 6,
+      "fullName": "gohugoio/hugo",
+      "url": "https://github.com/gohugoio/hugo",
+      "description": "The world’s fastest framework for building websites.",
+      "programmingLanguage": "Go",
+      "stars": 91051,
+      "forks": 8499,
+      "starsInPeriod": 20
+    },
+    {
+      "rank": 7,
+      "fullName": "black-ant/Ant-Browser",
+      "url": "https://github.com/black-ant/Ant-Browser",
+      "description": "指纹浏览器",
+      "programmingLanguage": "Go",
+      "stars": 2508,
+      "forks": 415,
+      "starsInPeriod": 106
+    },
+    {
+      "rank": 8,
       "fullName": "strelov1/freehire",
       "url": "https://github.com/strelov1/freehire",
       "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
       "programmingLanguage": "Go",
-      "stars": 4157,
-      "forks": 446,
+      "stars": 4170,
+      "forks": 447,
       "starsInPeriod": 42
-    },
-    {
-      "rank": 7,
-      "fullName": "ethereum/go-ethereum",
-      "url": "https://github.com/ethereum/go-ethereum",
-      "description": "Go implementation of the Ethereum protocol",
-      "programmingLanguage": "Go",
-      "stars": 51518,
-      "forks": 22090,
-      "starsInPeriod": 8
-    },
-    {
-      "rank": 8,
-      "fullName": "grpc-ecosystem/grpc-gateway",
-      "url": "https://github.com/grpc-ecosystem/grpc-gateway",
-      "description": "gRPC to JSON proxy generator following the gRPC HTTP spec",
-      "programmingLanguage": "Go",
-      "stars": 20031,
-      "forks": 2440,
-      "starsInPeriod": 4
     },
     {
       "rank": 9,
-      "fullName": "semaphoreui/semaphore",
-      "url": "https://github.com/semaphoreui/semaphore",
-      "description": "Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.",
+      "fullName": "Tencent/LoopForge",
+      "url": "https://github.com/Tencent/LoopForge",
+      "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
       "programmingLanguage": "Go",
-      "stars": 14637,
-      "forks": 1374,
-      "starsInPeriod": 13
+      "stars": 7125,
+      "forks": 1027,
+      "starsInPeriod": 44
     },
     {
       "rank": 10,
-      "fullName": "gastownhall/beads",
-      "url": "https://github.com/gastownhall/beads",
-      "description": "Beads - A memory upgrade for your coding agent",
+      "fullName": "Tencent/WeKnora",
+      "url": "https://github.com/Tencent/WeKnora",
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "programmingLanguage": "Go",
-      "stars": 29846,
-      "forks": 2011,
-      "starsInPeriod": 24
+      "stars": 40028,
+      "forks": 5761,
+      "starsInPeriod": 57
     },
     {
       "rank": 11,
-      "fullName": "fleetdm/fleet",
-      "url": "https://github.com/fleetdm/fleet",
-      "description": "AI-native device management for every OS",
+      "fullName": "bex-co/bex",
+      "url": "https://github.com/bex-co/bex",
+      "description": "The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
       "programmingLanguage": "Go",
-      "stars": 7435,
-      "forks": 1264,
-      "starsInPeriod": 9
+      "stars": 2310,
+      "forks": 218,
+      "starsInPeriod": 127
     },
     {
       "rank": 12,
-      "fullName": "binwiederhier/ntfy",
-      "url": "https://github.com/binwiederhier/ntfy",
-      "description": "Send push notifications to your phone or desktop using PUT/POST",
+      "fullName": "miniflux/v2",
+      "url": "https://github.com/miniflux/v2",
+      "description": "Minimalist and opinionated feed reader",
       "programmingLanguage": "Go",
-      "stars": 36317,
-      "forks": 1834,
-      "starsInPeriod": 25
-    },
-    {
-      "rank": 13,
-      "fullName": "ollama/ollama",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "programmingLanguage": "Go",
-      "stars": 191323,
-      "forks": 19874,
-      "starsInPeriod": 140
-    },
-    {
-      "rank": 14,
-      "fullName": "XTLS/Xray-core",
-      "url": "https://github.com/XTLS/Xray-core",
-      "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
-      "programmingLanguage": "Go",
-      "stars": 43681,
-      "forks": 6310,
-      "starsInPeriod": 23
-    },
-    {
-      "rank": 15,
-      "fullName": "gitleaks/gitleaks",
-      "url": "https://github.com/gitleaks/gitleaks",
-      "description": "Find secrets with Gitleaks 🔑",
-      "programmingLanguage": "Go",
-      "stars": 32111,
-      "forks": 2510,
-      "starsInPeriod": 42
-    },
-    {
-      "rank": 16,
-      "fullName": "siderolabs/talos",
-      "url": "https://github.com/siderolabs/talos",
-      "description": "Talos Linux is a secure, immutable, minimal OS for Kubernetes, virtual machines, and containers.",
-      "programmingLanguage": "Go",
-      "stars": 11779,
-      "forks": 1001,
+      "stars": 10071,
+      "forks": 1013,
       "starsInPeriod": 9
     },
     {
-      "rank": 17,
-      "fullName": "RuoJi6/ARTEX",
-      "url": "https://github.com/RuoJi6/ARTEX",
-      "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
+      "rank": 13,
+      "fullName": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "programmingLanguage": "Go",
-      "stars": 4336,
-      "forks": 2490,
-      "starsInPeriod": 34
+      "stars": 52192,
+      "forks": 4984,
+      "starsInPeriod": 350
+    },
+    {
+      "rank": 14,
+      "fullName": "router-for-me/CLIProxyAPI",
+      "url": "https://github.com/router-for-me/CLIProxyAPI",
+      "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
+      "programmingLanguage": "Go",
+      "stars": 61288,
+      "forks": 9385,
+      "starsInPeriod": 65
+    },
+    {
+      "rank": 15,
+      "fullName": "danielmiessler/Fabric",
+      "url": "https://github.com/danielmiessler/Fabric",
+      "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
+      "programmingLanguage": "Go",
+      "stars": 45024,
+      "forks": 4444,
+      "starsInPeriod": 10
+    },
+    {
+      "rank": 16,
+      "fullName": "cilium/cilium",
+      "url": "https://github.com/cilium/cilium",
+      "description": "eBPF-based Networking, Security, and Observability",
+      "programmingLanguage": "Go",
+      "stars": 26064,
+      "forks": 4334,
+      "starsInPeriod": 6
+    },
+    {
+      "rank": 17,
+      "fullName": "Project-HAMi/HAMi",
+      "url": "https://github.com/Project-HAMi/HAMi",
+      "description": "Heterogeneous GPU Sharing on Kubernetes",
+      "programmingLanguage": "Go",
+      "stars": 5583,
+      "forks": 960,
+      "starsInPeriod": 63
     }
   ]
 }
