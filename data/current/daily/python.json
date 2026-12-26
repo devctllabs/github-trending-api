@@ -4,189 +4,179 @@
   "period": "daily",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python",
-  "observedAt": "2026-12-25T22:52:08Z",
+  "observedAt": "2026-12-26T05:50:34Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "programmingLanguage": "Python",
-      "stars": 17953,
-      "forks": 2549,
-      "starsInPeriod": 1026
-    },
-    {
-      "rank": 2,
       "fullName": "mlflow/mlflow",
       "url": "https://github.com/mlflow/mlflow",
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "programmingLanguage": "Python",
-      "stars": 30284,
-      "forks": 6844,
-      "starsInPeriod": 95
+      "stars": 30387,
+      "forks": 6851,
+      "starsInPeriod": 69
     },
     {
-      "rank": 3,
+      "rank": 2,
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "programmingLanguage": "Python",
-      "stars": 171681,
-      "forks": 17860,
-      "starsInPeriod": 1963
+      "stars": 171999,
+      "forks": 17888,
+      "starsInPeriod": 1962
     },
     {
-      "rank": 4,
+      "rank": 3,
       "fullName": "kalil0321/reverse-api-engineer",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "programmingLanguage": "Python",
-      "stars": 11432,
-      "forks": 1062,
-      "starsInPeriod": 1522
+      "stars": 11813,
+      "forks": 1093,
+      "starsInPeriod": 1504
     },
     {
-      "rank": 5,
+      "rank": 4,
       "fullName": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "programmingLanguage": "Python",
-      "stars": 66033,
-      "forks": 14419,
-      "starsInPeriod": 267
+      "stars": 66097,
+      "forks": 14427,
+      "starsInPeriod": 271
     },
     {
-      "rank": 6,
+      "rank": 5,
       "fullName": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "programmingLanguage": "Python",
-      "stars": 7377,
-      "forks": 729,
-      "starsInPeriod": 127
+      "stars": 7531,
+      "forks": 741,
+      "starsInPeriod": 142
     },
     {
-      "rank": 7,
+      "rank": 6,
       "fullName": "googlecolab/google-colab-cli",
       "url": "https://github.com/googlecolab/google-colab-cli",
       "description": "A CLI for interacting with Google Colab runtimes",
       "programmingLanguage": "Python",
-      "stars": 5130,
-      "forks": 584,
-      "starsInPeriod": 111
+      "stars": 5147,
+      "forks": 587,
+      "starsInPeriod": 91
     },
     {
-      "rank": 8,
+      "rank": 7,
       "fullName": "scipy/scipy",
       "url": "https://github.com/scipy/scipy",
       "description": "SciPy library main repository",
       "programmingLanguage": "Python",
-      "stars": 15351,
-      "forks": 6285,
-      "starsInPeriod": 8
+      "stars": 15355,
+      "forks": 6286,
+      "starsInPeriod": 7
     },
     {
-      "rank": 9,
+      "rank": 8,
       "fullName": "nv-tlabs/kimodo",
       "url": "https://github.com/nv-tlabs/kimodo",
       "description": "Official implementation of Kimodo, a kinematic motion diffusion model for high-quality human(oid) motion generation.",
       "programmingLanguage": "Python",
-      "stars": 4816,
-      "forks": 518,
-      "starsInPeriod": 30
+      "stars": 4825,
+      "forks": 521,
+      "starsInPeriod": 28
     },
     {
-      "rank": 10,
+      "rank": 9,
       "fullName": "vllm-project/vllm",
       "url": "https://github.com/vllm-project/vllm",
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "programmingLanguage": "Python",
-      "stars": 99593,
-      "forks": 26826,
-      "starsInPeriod": 62
+      "stars": 99610,
+      "forks": 26832,
+      "starsInPeriod": 58
     },
     {
-      "rank": 11,
+      "rank": 10,
       "fullName": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "programmingLanguage": "Python",
-      "stars": 276215,
-      "forks": 63396,
-      "starsInPeriod": 272
+      "stars": 276287,
+      "forks": 63418,
+      "starsInPeriod": 283
     },
     {
-      "rank": 12,
+      "rank": 11,
       "fullName": "sergebulaev/linkedin-skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "programmingLanguage": "Python",
-      "stars": 6841,
-      "forks": 1091,
-      "starsInPeriod": 42
+      "stars": 6859,
+      "forks": 1096,
+      "starsInPeriod": 33
     },
     {
-      "rank": 13,
+      "rank": 12,
       "fullName": "pydantic/pydantic",
       "url": "https://github.com/pydantic/pydantic",
       "description": "Data validation using Python type hints",
       "programmingLanguage": "Python",
-      "stars": 30457,
-      "forks": 3420,
-      "starsInPeriod": 28
+      "stars": 30463,
+      "forks": 3421,
+      "starsInPeriod": 25
     },
     {
-      "rank": 14,
+      "rank": 13,
       "fullName": "mitmproxy/mitmproxy",
       "url": "https://github.com/mitmproxy/mitmproxy",
       "description": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
       "programmingLanguage": "Python",
-      "stars": 48070,
-      "forks": 5215,
-      "starsInPeriod": 45
+      "stars": 48086,
+      "forks": 5214,
+      "starsInPeriod": 46
     },
     {
-      "rank": 15,
+      "rank": 14,
       "fullName": "apple-aiml-research/ml-sharp",
       "url": "https://github.com/apple-aiml-research/ml-sharp",
       "description": "Sharp Monocular View Synthesis in Less Than a Second",
       "programmingLanguage": "Python",
-      "stars": 9868,
-      "forks": 723,
-      "starsInPeriod": 264
+      "stars": 9877,
+      "forks": 724,
+      "starsInPeriod": 220
     },
     {
-      "rank": 16,
+      "rank": 15,
       "fullName": "google/skills",
       "url": "https://github.com/google/skills",
       "description": "Agent Skills for Google products and technologies",
       "programmingLanguage": "Python",
-      "stars": 27660,
-      "forks": 2287,
-      "starsInPeriod": 422
+      "stars": 27678,
+      "forks": 2290,
+      "starsInPeriod": 354
     },
     {
-      "rank": 17,
+      "rank": 16,
       "fullName": "TencentCloud/Octop",
       "url": "https://github.com/TencentCloud/Octop",
       "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
       "programmingLanguage": "Python",
-      "stars": 14019,
-      "forks": 1975,
-      "starsInPeriod": 72
+      "stars": 14030,
+      "forks": 1976,
+      "starsInPeriod": 48
     },
     {
-      "rank": 18,
+      "rank": 17,
       "fullName": "future-agi/future-agi",
       "url": "https://github.com/future-agi/future-agi",
       "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "programmingLanguage": "Python",
-      "stars": 5782,
-      "forks": 786,
-      "starsInPeriod": 1236
+      "stars": 5884,
+      "forks": 789,
+      "starsInPeriod": 1180
     }
   ]
 }
