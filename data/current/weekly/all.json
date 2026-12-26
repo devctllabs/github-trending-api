@@ -4,29 +4,29 @@
   "period": "weekly",
   "language": "all",
   "sourceUrl": "https://github.com/trending?since=weekly",
-  "observedAt": "2026-12-26T05:50:27Z",
+  "observedAt": "2026-12-26T12:58:56Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
+      "fullName": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "programmingLanguage": "Python",
+      "stars": 10024,
+      "forks": 922,
+      "starsInPeriod": 7767
+    },
+    {
+      "rank": 2,
       "fullName": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "programmingLanguage": "TypeScript",
-      "stars": 13109,
-      "forks": 815,
+      "stars": 13381,
+      "forks": 830,
       "starsInPeriod": 9306
-    },
-    {
-      "rank": 2,
-      "fullName": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "programmingLanguage": "C++",
-      "stars": 12823,
-      "forks": 1344,
-      "starsInPeriod": 2137
     },
     {
       "rank": 3,
@@ -34,29 +34,29 @@
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "programmingLanguage": "Python",
-      "stars": 11812,
-      "forks": 1093,
+      "stars": 12200,
+      "forks": 1123,
       "starsInPeriod": 4978
     },
     {
       "rank": 4,
+      "fullName": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "programmingLanguage": "C++",
+      "stars": 12847,
+      "forks": 1345,
+      "starsInPeriod": 2137
+    },
+    {
+      "rank": 5,
       "fullName": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "programmingLanguage": "Rust",
-      "stars": 14515,
-      "forks": 1068,
+      "stars": 14583,
+      "forks": 1072,
       "starsInPeriod": 4169
-    },
-    {
-      "rank": 5,
-      "fullName": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "programmingLanguage": "HTML",
-      "stars": 75952,
-      "forks": 7339,
-      "starsInPeriod": 2788
     },
     {
       "rank": 6,
@@ -64,8 +64,8 @@
       "url": "https://github.com/NVIDIA/garak",
       "description": "the LLM vulnerability scanner",
       "programmingLanguage": "Python",
-      "stars": 13269,
-      "forks": 1945,
+      "stars": 13303,
+      "forks": 1948,
       "starsInPeriod": 2675
     },
     {
@@ -74,8 +74,8 @@
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "programmingLanguage": "Python",
-      "stars": 43769,
-      "forks": 6870,
+      "stars": 43832,
+      "forks": 6884,
       "starsInPeriod": 3482
     },
     {
@@ -84,19 +84,19 @@
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "programmingLanguage": "Python",
-      "stars": 55088,
-      "forks": 7884,
+      "stars": 55139,
+      "forks": 7891,
       "starsInPeriod": 3351
     },
     {
       "rank": 9,
-      "fullName": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "programmingLanguage": "Rust",
-      "stars": 37633,
-      "forks": 1227,
-      "starsInPeriod": 11506
+      "fullName": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "programmingLanguage": "Python",
+      "stars": 18836,
+      "forks": 2643,
+      "starsInPeriod": 2685
     },
     {
       "rank": 10,
@@ -104,49 +104,49 @@
       "url": "https://github.com/immich-app/immich",
       "description": "High performance self-hosted photo and video management solution.",
       "programmingLanguage": "TypeScript",
-      "stars": 124144,
-      "forks": 8094,
+      "stars": 124197,
+      "forks": 8095,
       "starsInPeriod": 2295
     },
     {
       "rank": 11,
-      "fullName": "anomalyco/rune",
-      "url": "https://github.com/anomalyco/rune",
-      "description": "Rune: Native UI framework",
-      "programmingLanguage": "Rust",
-      "stars": 14718,
-      "forks": 685,
-      "starsInPeriod": 2885
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "programmingLanguage": "HTML",
+      "stars": 76018,
+      "forks": 7343,
+      "starsInPeriod": 2788
     },
     {
       "rank": 12,
-      "fullName": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "programmingLanguage": "Python",
-      "stars": 8241,
-      "forks": 812,
-      "starsInPeriod": 1810
+      "fullName": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "programmingLanguage": "Rust",
+      "stars": 38113,
+      "forks": 1242,
+      "starsInPeriod": 11506
     },
     {
       "rank": 13,
-      "fullName": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "programmingLanguage": "Rust",
-      "stars": 24110,
-      "forks": 2815,
-      "starsInPeriod": 1435
+      "fullName": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "programmingLanguage": "Python",
+      "stars": 102356,
+      "forks": 14875,
+      "starsInPeriod": 2749
     },
     {
       "rank": 14,
-      "fullName": "0x4m4/hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "fullName": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "programmingLanguage": "Python",
-      "stars": 16889,
-      "forks": 3417,
-      "starsInPeriod": 1690
+      "stars": 30472,
+      "forks": 6859,
+      "starsInPeriod": 934
     },
     {
       "rank": 15,
@@ -154,8 +154,8 @@
       "url": "https://github.com/Jakubantalik/transitions.dev",
       "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
       "programmingLanguage": "HTML",
-      "stars": 8074,
-      "forks": 375,
+      "stars": 8116,
+      "forks": 377,
       "starsInPeriod": 1047
     }
   ]

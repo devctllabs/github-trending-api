@@ -5,7 +5,7 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "updatedAt": "2026-12-26T05:50:44Z",
+  "updatedAt": "2026-12-26T12:59:10Z",
   "latestStatus": "complete",
   "latestIssues": [],
   "items": [
@@ -14,27 +14,41 @@
       "url": "https://github.com/pydantic/monty",
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "programmingLanguage": "Rust",
-      "stars": 10294,
-      "forks": 611,
-      "starsInPeriod": 294,
+      "stars": 10363,
+      "forks": 617,
+      "starsInPeriod": 341,
       "bestRank": 1,
       "latestRank": 1,
       "firstSeenAt": "2026-12-26T05:50:44Z",
-      "lastSeenAt": "2026-12-26T05:50:44Z",
-      "appearances": 1
+      "lastSeenAt": "2026-12-26T12:59:10Z",
+      "appearances": 2
     },
     {
       "fullName": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
       "description": "Cross-platform Rust rewrite of the GNU coreutils",
       "programmingLanguage": "Rust",
-      "stars": 24557,
-      "forks": 2325,
+      "stars": 24556,
+      "forks": 2331,
       "starsInPeriod": 9,
       "bestRank": 2,
-      "latestRank": 2,
+      "latestRank": 6,
       "firstSeenAt": "2026-12-26T05:50:44Z",
-      "lastSeenAt": "2026-12-26T05:50:44Z",
+      "lastSeenAt": "2026-12-26T12:59:10Z",
+      "appearances": 2
+    },
+    {
+      "fullName": "EasyTier/EasyTier",
+      "url": "https://github.com/EasyTier/EasyTier",
+      "description": "A simple, decentralized mesh VPN with WireGuard support.",
+      "programmingLanguage": "Rust",
+      "stars": 15979,
+      "forks": 1678,
+      "starsInPeriod": 24,
+      "bestRank": 2,
+      "latestRank": 2,
+      "firstSeenAt": "2026-12-26T12:59:10Z",
+      "lastSeenAt": "2026-12-26T12:59:10Z",
       "appearances": 1
     },
     {
@@ -52,6 +66,20 @@
       "appearances": 1
     },
     {
+      "fullName": "stalwartlabs/stalwart",
+      "url": "https://github.com/stalwartlabs/stalwart",
+      "description": "All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).",
+      "programmingLanguage": "Rust",
+      "stars": 17259,
+      "forks": 1170,
+      "starsInPeriod": 43,
+      "bestRank": 3,
+      "latestRank": 3,
+      "firstSeenAt": "2026-12-26T12:59:10Z",
+      "lastSeenAt": "2026-12-26T12:59:10Z",
+      "appearances": 1
+    },
+    {
       "fullName": "farion1231/cc-switch",
       "url": "https://github.com/farion1231/cc-switch",
       "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
@@ -66,6 +94,20 @@
       "appearances": 1
     },
     {
+      "fullName": "alphaXiv/OpenResearch",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "description": "Turn your coding agents into research agents",
+      "programmingLanguage": "Rust",
+      "stars": 9263,
+      "forks": 680,
+      "starsInPeriod": 184,
+      "bestRank": 4,
+      "latestRank": 4,
+      "firstSeenAt": "2026-12-26T12:59:10Z",
+      "lastSeenAt": "2026-12-26T12:59:10Z",
+      "appearances": 1
+    },
+    {
       "fullName": "zalify/offdesk",
       "url": "https://github.com/zalify/offdesk",
       "description": "Run a team of AI Agents on your own computers. Self-hosted, with Claude Code, Codex and Antigravity.",
@@ -77,6 +119,20 @@
       "latestRank": 5,
       "firstSeenAt": "2026-12-26T05:50:44Z",
       "lastSeenAt": "2026-12-26T05:50:44Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "max-sixty/worktrunk",
+      "url": "https://github.com/max-sixty/worktrunk",
+      "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
+      "programmingLanguage": "Rust",
+      "stars": 13149,
+      "forks": 543,
+      "starsInPeriod": 17,
+      "bestRank": 5,
+      "latestRank": 5,
+      "firstSeenAt": "2026-12-26T12:59:10Z",
+      "lastSeenAt": "2026-12-26T12:59:10Z",
       "appearances": 1
     },
     {
@@ -108,18 +164,32 @@
       "appearances": 1
     },
     {
+      "fullName": "storytold/lightcraft",
+      "url": "https://github.com/storytold/lightcraft",
+      "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
+      "programmingLanguage": "Rust",
+      "stars": 17264,
+      "forks": 6408,
+      "starsInPeriod": 33,
+      "bestRank": 7,
+      "latestRank": 7,
+      "firstSeenAt": "2026-12-26T12:59:10Z",
+      "lastSeenAt": "2026-12-26T12:59:10Z",
+      "appearances": 1
+    },
+    {
       "fullName": "jazzenchen/agent-hud-open",
       "url": "https://github.com/jazzenchen/agent-hud-open",
       "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
       "programmingLanguage": "Rust",
-      "stars": 1978,
-      "forks": 207,
+      "stars": 2010,
+      "forks": 208,
       "starsInPeriod": 100,
       "bestRank": 8,
       "latestRank": 8,
       "firstSeenAt": "2026-12-26T05:50:44Z",
-      "lastSeenAt": "2026-12-26T05:50:44Z",
-      "appearances": 1
+      "lastSeenAt": "2026-12-26T12:59:10Z",
+      "appearances": 2
     },
     {
       "fullName": "SenseiIssei/Caruspex",

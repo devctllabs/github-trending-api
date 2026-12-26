@@ -4,149 +4,159 @@
   "period": "daily",
   "language": "all",
   "sourceUrl": "https://github.com/trending",
-  "observedAt": "2026-12-26T05:50:24Z",
+  "observedAt": "2026-12-26T12:58:53Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "ccch1mneyyy/dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "programmingLanguage": "Dart",
-      "stars": 78230,
-      "forks": 3258,
-      "starsInPeriod": 2375
+      "fullName": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "programmingLanguage": "Python",
+      "stars": 18839,
+      "forks": 2644,
+      "starsInPeriod": 1295
     },
     {
       "rank": 2,
-      "fullName": "google-gemini/demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "programmingLanguage": "JavaScript",
-      "stars": 10313,
-      "forks": 641,
-      "starsInPeriod": 870
-    },
-    {
-      "rank": 3,
-      "fullName": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "programmingLanguage": "Go",
-      "stars": 61353,
-      "forks": 4747,
-      "starsInPeriod": 469
-    },
-    {
-      "rank": 4,
-      "fullName": "mlflow/mlflow",
-      "url": "https://github.com/mlflow/mlflow",
-      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "programmingLanguage": "Python",
-      "stars": 30387,
-      "forks": 6851,
-      "starsInPeriod": 69
-    },
-    {
-      "rank": 5,
-      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "programmingLanguage": "Python",
-      "stars": 171999,
-      "forks": 17888,
-      "starsInPeriod": 1962
-    },
-    {
-      "rank": 6,
-      "fullName": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "programmingLanguage": "Python",
-      "stars": 11812,
-      "forks": 1093,
-      "starsInPeriod": 1504
-    },
-    {
-      "rank": 7,
-      "fullName": "Gamer92000/echo-dot-assist",
-      "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "programmingLanguage": "C",
-      "stars": 3837,
-      "forks": 348,
-      "starsInPeriod": 281
-    },
-    {
-      "rank": 8,
-      "fullName": "ccch1mneyyy/dsh-TUI",
-      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
-      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-      "programmingLanguage": "TypeScript",
-      "stars": 9729,
-      "forks": 477,
-      "starsInPeriod": 83
-    },
-    {
-      "rank": 9,
-      "fullName": "pydantic/monty",
-      "url": "https://github.com/pydantic/monty",
-      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "programmingLanguage": "Rust",
-      "stars": 10294,
-      "forks": 611,
-      "starsInPeriod": 294
-    },
-    {
-      "rank": 10,
-      "fullName": "armanlife/arman-vpn-client",
-      "url": "https://github.com/armanlife/arman-vpn-client",
-      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
-      "programmingLanguage": "Go",
-      "stars": 2584,
-      "forks": 164,
-      "starsInPeriod": 340
-    },
-    {
-      "rank": 11,
-      "fullName": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "programmingLanguage": "TypeScript",
-      "stars": 26187,
-      "forks": 1720,
-      "starsInPeriod": 354
-    },
-    {
-      "rank": 12,
-      "fullName": "BerriAI/litellm",
-      "url": "https://github.com/BerriAI/litellm",
-      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "programmingLanguage": "Python",
-      "stars": 66097,
-      "forks": 14427,
-      "starsInPeriod": 271
-    },
-    {
-      "rank": 13,
       "fullName": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "programmingLanguage": "Python",
-      "stars": 7531,
-      "forks": 741,
-      "starsInPeriod": 142
+      "stars": 7718,
+      "forks": 751,
+      "starsInPeriod": 519
+    },
+    {
+      "rank": 3,
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "programmingLanguage": "Python",
+      "stars": 172383,
+      "forks": 17918,
+      "starsInPeriod": 1280
+    },
+    {
+      "rank": 4,
+      "fullName": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "programmingLanguage": "C++",
+      "stars": 15037,
+      "forks": 2661,
+      "starsInPeriod": 127
+    },
+    {
+      "rank": 5,
+      "fullName": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "programmingLanguage": "Python",
+      "stars": 12203,
+      "forks": 1125,
+      "starsInPeriod": 1377
+    },
+    {
+      "rank": 6,
+      "fullName": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "description": null,
+      "programmingLanguage": "TypeScript",
+      "stars": 10861,
+      "forks": 2408,
+      "starsInPeriod": 251
+    },
+    {
+      "rank": 7,
+      "fullName": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "programmingLanguage": "TypeScript",
+      "stars": 26411,
+      "forks": 1735,
+      "starsInPeriod": 910
+    },
+    {
+      "rank": 8,
+      "fullName": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "programmingLanguage": "Go",
+      "stars": 61535,
+      "forks": 4762,
+      "starsInPeriod": 437
+    },
+    {
+      "rank": 9,
+      "fullName": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "programmingLanguage": "JavaScript",
+      "stars": 10546,
+      "forks": 649,
+      "starsInPeriod": 736
+    },
+    {
+      "rank": 10,
+      "fullName": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "programmingLanguage": "Python",
+      "stars": 6157,
+      "forks": 791,
+      "starsInPeriod": 1180
+    },
+    {
+      "rank": 11,
+      "fullName": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "programmingLanguage": "Python",
+      "stars": 6937,
+      "forks": 1101,
+      "starsInPeriod": 33
+    },
+    {
+      "rank": 12,
+      "fullName": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "programmingLanguage": "TypeScript",
+      "stars": 37637,
+      "forks": 2860,
+      "starsInPeriod": 271
+    },
+    {
+      "rank": 13,
+      "fullName": "RxinnotRstar/Rxinns-video-museum",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "description": "收录某些奇怪的视频。",
+      "programmingLanguage": "JavaScript",
+      "stars": 6037,
+      "forks": 377,
+      "starsInPeriod": 1526
     },
     {
       "rank": 14,
-      "fullName": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "fullName": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "programmingLanguage": "Python",
+      "stars": 85850,
+      "forks": 7044,
+      "starsInPeriod": 51
+    },
+    {
+      "rank": 15,
+      "fullName": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
       "programmingLanguage": "TypeScript",
-      "stars": 112492,
-      "forks": 18525,
-      "starsInPeriod": 1281
+      "stars": 9243,
+      "forks": 1413,
+      "starsInPeriod": 252
     }
   ]
 }

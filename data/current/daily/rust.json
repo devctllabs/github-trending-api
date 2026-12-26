@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "observedAt": "2026-12-26T05:50:44Z",
+  "observedAt": "2026-12-26T12:59:10Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,69 +14,69 @@
       "url": "https://github.com/pydantic/monty",
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "programmingLanguage": "Rust",
-      "stars": 10294,
-      "forks": 611,
-      "starsInPeriod": 294
+      "stars": 10363,
+      "forks": 617,
+      "starsInPeriod": 341
     },
     {
       "rank": 2,
+      "fullName": "EasyTier/EasyTier",
+      "url": "https://github.com/EasyTier/EasyTier",
+      "description": "A simple, decentralized mesh VPN with WireGuard support.",
+      "programmingLanguage": "Rust",
+      "stars": 15979,
+      "forks": 1678,
+      "starsInPeriod": 24
+    },
+    {
+      "rank": 3,
+      "fullName": "stalwartlabs/stalwart",
+      "url": "https://github.com/stalwartlabs/stalwart",
+      "description": "All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).",
+      "programmingLanguage": "Rust",
+      "stars": 17259,
+      "forks": 1170,
+      "starsInPeriod": 43
+    },
+    {
+      "rank": 4,
+      "fullName": "alphaXiv/OpenResearch",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "description": "Turn your coding agents into research agents",
+      "programmingLanguage": "Rust",
+      "stars": 9263,
+      "forks": 680,
+      "starsInPeriod": 184
+    },
+    {
+      "rank": 5,
+      "fullName": "max-sixty/worktrunk",
+      "url": "https://github.com/max-sixty/worktrunk",
+      "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
+      "programmingLanguage": "Rust",
+      "stars": 13149,
+      "forks": 543,
+      "starsInPeriod": 17
+    },
+    {
+      "rank": 6,
       "fullName": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
       "description": "Cross-platform Rust rewrite of the GNU coreutils",
       "programmingLanguage": "Rust",
-      "stars": 24557,
-      "forks": 2325,
+      "stars": 24556,
+      "forks": 2331,
       "starsInPeriod": 9
     },
     {
-      "rank": 3,
-      "fullName": "storytold/craft-libs",
-      "url": "https://github.com/storytold/craft-libs",
-      "description": "Rust libraries for the Craft Apps",
-      "programmingLanguage": "Rust",
-      "stars": 695,
-      "forks": 1521,
-      "starsInPeriod": 8
-    },
-    {
-      "rank": 4,
-      "fullName": "farion1231/cc-switch",
-      "url": "https://github.com/farion1231/cc-switch",
-      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-      "programmingLanguage": "Rust",
-      "stars": 164109,
-      "forks": 10630,
-      "starsInPeriod": 298
-    },
-    {
-      "rank": 5,
-      "fullName": "zalify/offdesk",
-      "url": "https://github.com/zalify/offdesk",
-      "description": "Run a team of AI Agents on your own computers. Self-hosted, with Claude Code, Codex and Antigravity.",
-      "programmingLanguage": "Rust",
-      "stars": 295,
-      "forks": 79,
-      "starsInPeriod": 71
-    },
-    {
-      "rank": 6,
-      "fullName": "ZSeven-W/op-studio",
-      "url": "https://github.com/ZSeven-W/op-studio",
-      "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
-      "programmingLanguage": "Rust",
-      "stars": 8061,
-      "forks": 697,
-      "starsInPeriod": 59
-    },
-    {
       "rank": 7,
-      "fullName": "zerodha/kite-cli",
-      "url": "https://github.com/zerodha/kite-cli",
-      "description": "The official command-line interface and terminal UI (TUI) for Zerodha Kite.",
+      "fullName": "storytold/lightcraft",
+      "url": "https://github.com/storytold/lightcraft",
+      "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
       "programmingLanguage": "Rust",
-      "stars": 224,
-      "forks": 62,
-      "starsInPeriod": 52
+      "stars": 17264,
+      "forks": 6408,
+      "starsInPeriod": 33
     },
     {
       "rank": 8,
@@ -84,39 +84,9 @@
       "url": "https://github.com/jazzenchen/agent-hud-open",
       "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
       "programmingLanguage": "Rust",
-      "stars": 1978,
-      "forks": 207,
+      "stars": 2010,
+      "forks": 208,
       "starsInPeriod": 100
-    },
-    {
-      "rank": 9,
-      "fullName": "SenseiIssei/Caruspex",
-      "url": "https://github.com/SenseiIssei/Caruspex",
-      "description": "Free, open source car diagnostics for every brand: OBD-II, every control unit over UDS, BMW ENET, DoIP, KKL, EV battery health. Works with ELM327 (USB, Bluetooth, Wi-Fi), OBDLink, J2534 and SocketCAN. 18 languages. Windows, Linux, macOS, Android; iPhone in beta.",
-      "programmingLanguage": "Rust",
-      "stars": 389,
-      "forks": 60,
-      "starsInPeriod": 43
-    },
-    {
-      "rank": 10,
-      "fullName": "thisnick/agent-wechat",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "programmingLanguage": "Rust",
-      "stars": 722,
-      "forks": 296,
-      "starsInPeriod": 44
-    },
-    {
-      "rank": 11,
-      "fullName": "dmtrKovalenko/fframes",
-      "url": "https://github.com/dmtrKovalenko/fframes",
-      "description": "programmatic video rendering framework that is actually fast",
-      "programmingLanguage": "Rust",
-      "stars": 7818,
-      "forks": 318,
-      "starsInPeriod": 87
     }
   ]
 }
