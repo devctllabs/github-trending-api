@@ -5,7 +5,7 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "updatedAt": "2026-12-27T05:42:12Z",
+  "updatedAt": "2026-12-27T13:13:31Z",
   "latestStatus": "complete",
   "latestIssues": [],
   "items": [
@@ -14,14 +14,14 @@
       "url": "https://github.com/pydantic/monty",
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "programmingLanguage": "Rust",
-      "stars": 10406,
-      "forks": 625,
+      "stars": 10427,
+      "forks": 627,
       "starsInPeriod": 277,
       "bestRank": 1,
       "latestRank": 1,
       "firstSeenAt": "2026-12-27T05:42:12Z",
-      "lastSeenAt": "2026-12-27T05:42:12Z",
-      "appearances": 1
+      "lastSeenAt": "2026-12-27T13:13:31Z",
+      "appearances": 2
     },
     {
       "fullName": "EasyTier/EasyTier",
@@ -38,6 +38,20 @@
       "appearances": 1
     },
     {
+      "fullName": "uutils/coreutils",
+      "url": "https://github.com/uutils/coreutils",
+      "description": "Cross-platform Rust rewrite of the GNU coreutils",
+      "programmingLanguage": "Rust",
+      "stars": 24570,
+      "forks": 2343,
+      "starsInPeriod": 11,
+      "bestRank": 2,
+      "latestRank": 2,
+      "firstSeenAt": "2026-12-27T05:42:12Z",
+      "lastSeenAt": "2026-12-27T13:13:31Z",
+      "appearances": 2
+    },
+    {
       "fullName": "stalwartlabs/stalwart",
       "url": "https://github.com/stalwartlabs/stalwart",
       "description": "All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).",
@@ -49,6 +63,20 @@
       "latestRank": 3,
       "firstSeenAt": "2026-12-27T05:42:12Z",
       "lastSeenAt": "2026-12-27T05:42:12Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "programmingLanguage": "Rust",
+      "stars": 2106,
+      "forks": 996,
+      "starsInPeriod": 1142,
+      "bestRank": 3,
+      "latestRank": 3,
+      "firstSeenAt": "2026-12-27T13:13:31Z",
+      "lastSeenAt": "2026-12-27T13:13:31Z",
       "appearances": 1
     },
     {
@@ -66,6 +94,20 @@
       "appearances": 1
     },
     {
+      "fullName": "huggingface/funes",
+      "url": "https://github.com/huggingface/funes",
+      "description": "Durable, searchable memory of your past agent sessions.",
+      "programmingLanguage": "Rust",
+      "stars": 1591,
+      "forks": 115,
+      "starsInPeriod": 336,
+      "bestRank": 4,
+      "latestRank": 4,
+      "firstSeenAt": "2026-12-27T13:13:31Z",
+      "lastSeenAt": "2026-12-27T13:13:31Z",
+      "appearances": 1
+    },
+    {
       "fullName": "max-sixty/worktrunk",
       "url": "https://github.com/max-sixty/worktrunk",
       "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
@@ -80,17 +122,31 @@
       "appearances": 1
     },
     {
-      "fullName": "uutils/coreutils",
-      "url": "https://github.com/uutils/coreutils",
-      "description": "Cross-platform Rust rewrite of the GNU coreutils",
+      "fullName": "DerpcatMusic/KONTRA",
+      "url": "https://github.com/DerpcatMusic/KONTRA",
+      "description": "Free, open-source sampler that plays Kontakt and UVI / Falcon libraries. CLAP, VST3, AU and standalone for Windows, macOS and Linux.",
       "programmingLanguage": "Rust",
-      "stars": 24570,
-      "forks": 2338,
-      "starsInPeriod": 11,
+      "stars": 233,
+      "forks": 27,
+      "starsInPeriod": 65,
+      "bestRank": 5,
+      "latestRank": 5,
+      "firstSeenAt": "2026-12-27T13:13:31Z",
+      "lastSeenAt": "2026-12-27T13:13:31Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "influxdata/influxdb",
+      "url": "https://github.com/influxdata/influxdb",
+      "description": "Scalable datastore for metrics, events, and real-time analytics",
+      "programmingLanguage": "Rust",
+      "stars": 31915,
+      "forks": 3783,
+      "starsInPeriod": 7,
       "bestRank": 6,
       "latestRank": 6,
-      "firstSeenAt": "2026-12-27T05:42:12Z",
-      "lastSeenAt": "2026-12-27T05:42:12Z",
+      "firstSeenAt": "2026-12-27T13:13:31Z",
+      "lastSeenAt": "2026-12-27T13:13:31Z",
       "appearances": 1
     },
     {
@@ -98,13 +154,27 @@
       "url": "https://github.com/storytold/lightcraft",
       "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
       "programmingLanguage": "Rust",
-      "stars": 17302,
-      "forks": 6413,
+      "stars": 17317,
+      "forks": 6414,
       "starsInPeriod": 34,
       "bestRank": 7,
-      "latestRank": 7,
+      "latestRank": 8,
       "firstSeenAt": "2026-12-27T05:42:12Z",
-      "lastSeenAt": "2026-12-27T05:42:12Z",
+      "lastSeenAt": "2026-12-27T13:13:31Z",
+      "appearances": 2
+    },
+    {
+      "fullName": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "programmingLanguage": "Rust",
+      "stars": 5622,
+      "forks": 358,
+      "starsInPeriod": 114,
+      "bestRank": 7,
+      "latestRank": 7,
+      "firstSeenAt": "2026-12-27T13:13:31Z",
+      "lastSeenAt": "2026-12-27T13:13:31Z",
       "appearances": 1
     },
     {
@@ -119,6 +189,20 @@
       "latestRank": 8,
       "firstSeenAt": "2026-12-27T05:42:12Z",
       "lastSeenAt": "2026-12-27T05:42:12Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "servo/servo",
+      "url": "https://github.com/servo/servo",
+      "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
+      "programmingLanguage": "Rust",
+      "stars": 39193,
+      "forks": 4014,
+      "starsInPeriod": 18,
+      "bestRank": 9,
+      "latestRank": 9,
+      "firstSeenAt": "2026-12-27T13:13:31Z",
+      "lastSeenAt": "2026-12-27T13:13:31Z",
       "appearances": 1
     }
   ]

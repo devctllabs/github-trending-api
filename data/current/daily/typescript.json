@@ -4,199 +4,199 @@
   "period": "daily",
   "language": "typescript",
   "sourceUrl": "https://github.com/trending/typescript",
-  "observedAt": "2026-12-27T05:42:41Z",
+  "observedAt": "2026-12-27T13:14:01Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "anthropics/claude-code-action",
-      "url": "https://github.com/anthropics/claude-code-action",
-      "description": null,
-      "programmingLanguage": "TypeScript",
-      "stars": 11072,
-      "forks": 2422,
-      "starsInPeriod": 253
-    },
-    {
-      "rank": 2,
-      "fullName": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "programmingLanguage": "TypeScript",
-      "stars": 26958,
-      "forks": 1754,
-      "starsInPeriod": 938
-    },
-    {
-      "rank": 3,
-      "fullName": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "programmingLanguage": "TypeScript",
-      "stars": 37903,
-      "forks": 2878,
-      "starsInPeriod": 183
-    },
-    {
-      "rank": 4,
       "fullName": "agegr/pi-web",
       "url": "https://github.com/agegr/pi-web",
       "description": "Web UI for the pi coding agent",
       "programmingLanguage": "TypeScript",
-      "stars": 9364,
-      "forks": 1422,
-      "starsInPeriod": 157
+      "stars": 9437,
+      "forks": 1432,
+      "starsInPeriod": 196
+    },
+    {
+      "rank": 2,
+      "fullName": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "programmingLanguage": "TypeScript",
+      "stars": 1346,
+      "forks": 219,
+      "starsInPeriod": 46
+    },
+    {
+      "rank": 3,
+      "fullName": "anhao/ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "programmingLanguage": "TypeScript",
+      "stars": 11729,
+      "forks": 3015,
+      "starsInPeriod": 456
+    },
+    {
+      "rank": 4,
+      "fullName": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "programmingLanguage": "TypeScript",
+      "stars": 27186,
+      "forks": 1769,
+      "starsInPeriod": 791
     },
     {
       "rank": 5,
-      "fullName": "TanStack/table",
-      "url": "https://github.com/TanStack/table",
-      "description": "🤖 Headless UI for building powerful tables & datagrids for TS/JS - React-Table, Vue-Table, Solid-Table, Svelte-Table",
-      "programmingLanguage": "TypeScript",
-      "stars": 28904,
-      "forks": 3638,
-      "starsInPeriod": 27
-    },
-    {
-      "rank": 6,
-      "fullName": "ccch1mneyyy/dsh-TUI",
-      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
-      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-      "programmingLanguage": "TypeScript",
-      "stars": 9800,
-      "forks": 482,
-      "starsInPeriod": 235
-    },
-    {
-      "rank": 7,
-      "fullName": "Dokploy/dokploy",
-      "url": "https://github.com/Dokploy/dokploy",
-      "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
-      "programmingLanguage": "TypeScript",
-      "stars": 39224,
-      "forks": 3296,
-      "starsInPeriod": 10
-    },
-    {
-      "rank": 8,
-      "fullName": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "programmingLanguage": "TypeScript",
-      "stars": 215615,
-      "forks": 14070,
-      "starsInPeriod": 1969
-    },
-    {
-      "rank": 9,
-      "fullName": "makecindy/cindy",
-      "url": "https://github.com/makecindy/cindy",
-      "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
-      "programmingLanguage": "TypeScript",
-      "stars": 11629,
-      "forks": 1641,
-      "starsInPeriod": 45
-    },
-    {
-      "rank": 10,
-      "fullName": "rmyndharis/OpenWA",
-      "url": "https://github.com/rmyndharis/OpenWA",
-      "description": "Free, Open Source, Self-Hosted WhatsApp API Gateway",
-      "programmingLanguage": "TypeScript",
-      "stars": 18104,
-      "forks": 4206,
-      "starsInPeriod": 31
-    },
-    {
-      "rank": 11,
-      "fullName": "Bennettxai/FounderOS",
-      "url": "https://github.com/Bennettxai/FounderOS",
-      "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
-      "programmingLanguage": "TypeScript",
-      "stars": 2463,
-      "forks": 578,
-      "starsInPeriod": 106
-    },
-    {
-      "rank": 12,
-      "fullName": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "programmingLanguage": "TypeScript",
-      "stars": 113508,
-      "forks": 18654,
-      "starsInPeriod": 1219
-    },
-    {
-      "rank": 13,
       "fullName": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
       "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "programmingLanguage": "TypeScript",
-      "stars": 96794,
-      "forks": 15504,
+      "stars": 96874,
+      "forks": 15530,
       "starsInPeriod": 332
     },
     {
-      "rank": 14,
-      "fullName": "promptfoo/promptfoo",
-      "url": "https://github.com/promptfoo/promptfoo",
-      "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.",
+      "rank": 6,
+      "fullName": "WhiskeySockets/Baileys",
+      "url": "https://github.com/WhiskeySockets/Baileys",
+      "description": "Socket-based TS/JavaScript API for WhatsApp Web",
       "programmingLanguage": "TypeScript",
-      "stars": 28907,
-      "forks": 3174,
-      "starsInPeriod": 36
+      "stars": 12125,
+      "forks": 3640,
+      "starsInPeriod": 40
     },
     {
-      "rank": 15,
-      "fullName": "chrisryugj/kordoc",
-      "url": "https://github.com/chrisryugj/kordoc",
-      "description": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.",
+      "rank": 7,
+      "fullName": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "programmingLanguage": "TypeScript",
-      "stars": 3414,
-      "forks": 600,
-      "starsInPeriod": 4
+      "stars": 114744,
+      "forks": 10979,
+      "starsInPeriod": 590
     },
     {
-      "rank": 16,
-      "fullName": "emilkowalski/sonner",
-      "url": "https://github.com/emilkowalski/sonner",
-      "description": "An opinionated toast component for React.",
+      "rank": 8,
+      "fullName": "microsoft/playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
       "programmingLanguage": "TypeScript",
-      "stars": 13826,
-      "forks": 545,
-      "starsInPeriod": 59
+      "stars": 103579,
+      "forks": 7328,
+      "starsInPeriod": 99
     },
     {
-      "rank": 17,
-      "fullName": "FxEmbed/FxEmbed",
-      "url": "https://github.com/FxEmbed/FxEmbed",
-      "description": "Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and others",
+      "rank": 9,
+      "fullName": "ccch1mneyyy/dsh-TUI",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
       "programmingLanguage": "TypeScript",
-      "stars": 6752,
-      "forks": 377,
-      "starsInPeriod": 27
+      "stars": 9815,
+      "forks": 482,
+      "starsInPeriod": 235
     },
     {
-      "rank": 18,
+      "rank": 10,
+      "fullName": "TanStack/query",
+      "url": "https://github.com/TanStack/query",
+      "description": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.",
+      "programmingLanguage": "TypeScript",
+      "stars": 50891,
+      "forks": 4230,
+      "starsInPeriod": 28
+    },
+    {
+      "rank": 11,
+      "fullName": "paperclipai/paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "description": "The open-source app everyone uses to manage agents at work",
+      "programmingLanguage": "TypeScript",
+      "stars": 124695,
+      "forks": 20811,
+      "starsInPeriod": 206
+    },
+    {
+      "rank": 12,
+      "fullName": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "programmingLanguage": "TypeScript",
+      "stars": 38006,
+      "forks": 2886,
+      "starsInPeriod": 397
+    },
+    {
+      "rank": 13,
       "fullName": "LodyAI/Lody",
       "url": "https://github.com/LodyAI/Lody",
       "description": "Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.",
       "programmingLanguage": "TypeScript",
-      "stars": 2212,
-      "forks": 251,
+      "stars": 2221,
+      "forks": 252,
       "starsInPeriod": 73
     },
     {
-      "rank": 19,
-      "fullName": "reactive-resume/reactive-resume",
-      "url": "https://github.com/reactive-resume/reactive-resume",
-      "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
+      "rank": 14,
+      "fullName": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "description": null,
       "programmingLanguage": "TypeScript",
-      "stars": 46983,
-      "forks": 5072,
-      "starsInPeriod": 18
+      "stars": 11149,
+      "forks": 2431,
+      "starsInPeriod": 308
+    },
+    {
+      "rank": 15,
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+      "programmingLanguage": "TypeScript",
+      "stars": 512258,
+      "forks": 121595,
+      "starsInPeriod": 1013
+    },
+    {
+      "rank": 16,
+      "fullName": "garrytan/gbrain",
+      "url": "https://github.com/garrytan/gbrain",
+      "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
+      "programmingLanguage": "TypeScript",
+      "stars": 34849,
+      "forks": 5147,
+      "starsInPeriod": 163
+    },
+    {
+      "rank": 17,
+      "fullName": "typeorm/typeorm",
+      "url": "https://github.com/typeorm/typeorm",
+      "description": "TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more.",
+      "programmingLanguage": "TypeScript",
+      "stars": 36734,
+      "forks": 6753,
+      "starsInPeriod": 8
+    },
+    {
+      "rank": 18,
+      "fullName": "seerr-team/seerr",
+      "url": "https://github.com/seerr-team/seerr",
+      "description": "Open-source media request and discovery manager for Jellyfin, Plex, and Emby.",
+      "programmingLanguage": "TypeScript",
+      "stars": 13640,
+      "forks": 1204,
+      "starsInPeriod": 12
+    },
+    {
+      "rank": 19,
+      "fullName": "ant-design/ant-design",
+      "url": "https://github.com/ant-design/ant-design",
+      "description": "An enterprise-class UI design language and React UI library",
+      "programmingLanguage": "TypeScript",
+      "stars": 100797,
+      "forks": 54640,
+      "starsInPeriod": 29
     }
   ]
 }

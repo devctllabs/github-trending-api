@@ -4,13 +4,13 @@
     <title>GitHub Trending — weekly — go</title>
     <link>https://github.com/trending/go?since=weekly</link>
     <description>GitHub Trending — weekly — go</description>
-    <lastBuildDate>Sun, 27 Dec 2026 05:42:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:13:44 GMT</lastBuildDate>
     <ght:schemaVersion>1</ght:schemaVersion>
     <ght:kind>daily-rollup</ght:kind>
     <ght:date>2026-12-27</ght:date>
     <ght:period>weekly</ght:period>
     <ght:language>go</ght:language>
-    <ght:updatedAt>2026-12-27T05:42:25Z</ght:updatedAt>
+    <ght:updatedAt>2026-12-27T13:13:44Z</ght:updatedAt>
     <ght:latestStatus>complete</ght:latestStatus>
     <ght:latestIssues />
     <item>
@@ -20,14 +20,14 @@
       <guid isPermaLink="true">https://github.com/HuskerMinion/techo5</guid>
       <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>2314</ght:stars>
-      <ght:forks>262</ght:forks>
+      <ght:stars>2333</ght:stars>
+      <ght:forks>263</ght:forks>
       <ght:starsInPeriod>1029</ght:starsInPeriod>
       <ght:bestRank>1</ght:bestRank>
       <ght:latestRank>1</ght:latestRank>
       <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-27T05:42:25Z</ght:lastSeenAt>
-      <ght:appearances>1</ght:appearances>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
+      <ght:appearances>2</ght:appearances>
     </item>
     <item>
       <title>kubernetes/kubernetes</title>
@@ -36,14 +36,14 @@
       <guid isPermaLink="true">https://github.com/kubernetes/kubernetes</guid>
       <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>127928</ght:stars>
-      <ght:forks>44613</ght:forks>
+      <ght:stars>127936</ght:stars>
+      <ght:forks>44620</ght:forks>
       <ght:starsInPeriod>276</ght:starsInPeriod>
       <ght:bestRank>2</ght:bestRank>
       <ght:latestRank>2</ght:latestRank>
       <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-27T05:42:25Z</ght:lastSeenAt>
-      <ght:appearances>1</ght:appearances>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
+      <ght:appearances>2</ght:appearances>
     </item>
     <item>
       <title>gohugoio/hugo</title>
@@ -52,14 +52,14 @@
       <guid isPermaLink="true">https://github.com/gohugoio/hugo</guid>
       <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>91075</ght:stars>
-      <ght:forks>8496</ght:forks>
+      <ght:stars>91080</ght:stars>
+      <ght:forks>8495</ght:forks>
       <ght:starsInPeriod>308</ght:starsInPeriod>
       <ght:bestRank>3</ght:bestRank>
       <ght:latestRank>3</ght:latestRank>
       <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-27T05:42:25Z</ght:lastSeenAt>
-      <ght:appearances>1</ght:appearances>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
+      <ght:appearances>2</ght:appearances>
     </item>
     <item>
       <title>skydive-project/skydive</title>
@@ -78,20 +78,52 @@
       <ght:appearances>1</ght:appearances>
     </item>
     <item>
+      <title>alibaba/open-code-review</title>
+      <link>https://github.com/alibaba/open-code-review</link>
+      <description>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
+      <guid isPermaLink="true">https://github.com/alibaba/open-code-review</guid>
+      <pubDate>Sun, 27 Dec 2026 13:13:44 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>62095</ght:stars>
+      <ght:forks>4812</ght:forks>
+      <ght:starsInPeriod>2488</ght:starsInPeriod>
+      <ght:bestRank>4</ght:bestRank>
+      <ght:latestRank>4</ght:latestRank>
+      <ght:firstSeenAt>2026-12-27T13:13:44Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>gin-gonic/gin</title>
+      <link>https://github.com/gin-gonic/gin</link>
+      <description>Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.</description>
+      <guid isPermaLink="true">https://github.com/gin-gonic/gin</guid>
+      <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>89858</ght:stars>
+      <ght:forks>8910</ght:forks>
+      <ght:starsInPeriod>134</ght:starsInPeriod>
+      <ght:bestRank>5</ght:bestRank>
+      <ght:latestRank>5</ght:latestRank>
+      <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
+      <ght:appearances>2</ght:appearances>
+    </item>
+    <item>
       <title>podman-container-tools/podman</title>
       <link>https://github.com/podman-container-tools/podman</link>
       <description>Podman: A tool for managing OCI containers and pods.</description>
       <guid isPermaLink="true">https://github.com/podman-container-tools/podman</guid>
       <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>33622</ght:stars>
-      <ght:forks>3549</ght:forks>
+      <ght:stars>33627</ght:stars>
+      <ght:forks>3551</ght:forks>
       <ght:starsInPeriod>84</ght:starsInPeriod>
       <ght:bestRank>5</ght:bestRank>
-      <ght:latestRank>5</ght:latestRank>
+      <ght:latestRank>6</ght:latestRank>
       <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-27T05:42:25Z</ght:lastSeenAt>
-      <ght:appearances>1</ght:appearances>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
+      <ght:appearances>2</ght:appearances>
     </item>
     <item>
       <title>misakano7545/workbuddy2api-panel</title>
@@ -100,14 +132,14 @@
       <guid isPermaLink="true">https://github.com/misakano7545/workbuddy2api-panel</guid>
       <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>2408</ght:stars>
-      <ght:forks>579</ght:forks>
+      <ght:stars>2423</ght:stars>
+      <ght:forks>584</ght:forks>
       <ght:starsInPeriod>347</ght:starsInPeriod>
       <ght:bestRank>6</ght:bestRank>
-      <ght:latestRank>6</ght:latestRank>
+      <ght:latestRank>9</ght:latestRank>
       <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-27T05:42:25Z</ght:lastSeenAt>
-      <ght:appearances>1</ght:appearances>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
+      <ght:appearances>2</ght:appearances>
     </item>
     <item>
       <title>etcd-io/etcd</title>
@@ -116,46 +148,14 @@
       <guid isPermaLink="true">https://github.com/etcd-io/etcd</guid>
       <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>52878</ght:stars>
-      <ght:forks>10710</ght:forks>
+      <ght:stars>52882</ght:stars>
+      <ght:forks>10713</ght:forks>
       <ght:starsInPeriod>121</ght:starsInPeriod>
       <ght:bestRank>7</ght:bestRank>
-      <ght:latestRank>7</ght:latestRank>
+      <ght:latestRank>11</ght:latestRank>
       <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-27T05:42:25Z</ght:lastSeenAt>
-      <ght:appearances>1</ght:appearances>
-    </item>
-    <item>
-      <title>ollama/ollama</title>
-      <link>https://github.com/ollama/ollama</link>
-      <description>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</description>
-      <guid isPermaLink="true">https://github.com/ollama/ollama</guid>
-      <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
-      <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>191546</ght:stars>
-      <ght:forks>19918</ght:forks>
-      <ght:starsInPeriod>926</ght:starsInPeriod>
-      <ght:bestRank>8</ght:bestRank>
-      <ght:latestRank>8</ght:latestRank>
-      <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-27T05:42:25Z</ght:lastSeenAt>
-      <ght:appearances>1</ght:appearances>
-    </item>
-    <item>
-      <title>traefik/traefik</title>
-      <link>https://github.com/traefik/traefik</link>
-      <description>The Cloud Native Application Proxy</description>
-      <guid isPermaLink="true">https://github.com/traefik/traefik</guid>
-      <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
-      <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>66200</ght:stars>
-      <ght:forks>6434</ght:forks>
-      <ght:starsInPeriod>181</ght:starsInPeriod>
-      <ght:bestRank>9</ght:bestRank>
-      <ght:latestRank>9</ght:latestRank>
-      <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-27T05:42:25Z</ght:lastSeenAt>
-      <ght:appearances>1</ght:appearances>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
+      <ght:appearances>2</ght:appearances>
     </item>
     <item>
       <title>hashicorp/terraform</title>
@@ -164,46 +164,14 @@
       <guid isPermaLink="true">https://github.com/hashicorp/terraform</guid>
       <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>50642</ght:stars>
+      <ght:stars>50647</ght:stars>
       <ght:forks>10608</ght:forks>
       <ght:starsInPeriod>153</ght:starsInPeriod>
-      <ght:bestRank>10</ght:bestRank>
-      <ght:latestRank>10</ght:latestRank>
+      <ght:bestRank>7</ght:bestRank>
+      <ght:latestRank>7</ght:latestRank>
       <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-27T05:42:25Z</ght:lastSeenAt>
-      <ght:appearances>1</ght:appearances>
-    </item>
-    <item>
-      <title>cockroachdb/cockroach</title>
-      <link>https://github.com/cockroachdb/cockroach</link>
-      <description>CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.</description>
-      <guid isPermaLink="true">https://github.com/cockroachdb/cockroach</guid>
-      <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
-      <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>32751</ght:stars>
-      <ght:forks>4210</ght:forks>
-      <ght:starsInPeriod>74</ght:starsInPeriod>
-      <ght:bestRank>11</ght:bestRank>
-      <ght:latestRank>11</ght:latestRank>
-      <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-27T05:42:25Z</ght:lastSeenAt>
-      <ght:appearances>1</ght:appearances>
-    </item>
-    <item>
-      <title>istio/istio</title>
-      <link>https://github.com/istio/istio</link>
-      <description>Connect, secure, control, and observe services.</description>
-      <guid isPermaLink="true">https://github.com/istio/istio</guid>
-      <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
-      <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>38642</ght:stars>
-      <ght:forks>8528</ght:forks>
-      <ght:starsInPeriod>46</ght:starsInPeriod>
-      <ght:bestRank>12</ght:bestRank>
-      <ght:latestRank>12</ght:latestRank>
-      <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-27T05:42:25Z</ght:lastSeenAt>
-      <ght:appearances>1</ght:appearances>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
+      <ght:appearances>2</ght:appearances>
     </item>
     <item>
       <title>jaegertracing/jaeger</title>
@@ -213,13 +181,77 @@
       <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
       <ght:stars>23594</ght:stars>
-      <ght:forks>3422</ght:forks>
+      <ght:forks>3423</ght:forks>
       <ght:starsInPeriod>66</ght:starsInPeriod>
-      <ght:bestRank>13</ght:bestRank>
+      <ght:bestRank>8</ght:bestRank>
+      <ght:latestRank>8</ght:latestRank>
+      <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
+      <ght:appearances>2</ght:appearances>
+    </item>
+    <item>
+      <title>ollama/ollama</title>
+      <link>https://github.com/ollama/ollama</link>
+      <description>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</description>
+      <guid isPermaLink="true">https://github.com/ollama/ollama</guid>
+      <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>191582</ght:stars>
+      <ght:forks>19925</ght:forks>
+      <ght:starsInPeriod>926</ght:starsInPeriod>
+      <ght:bestRank>8</ght:bestRank>
+      <ght:latestRank>10</ght:latestRank>
+      <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
+      <ght:appearances>2</ght:appearances>
+    </item>
+    <item>
+      <title>traefik/traefik</title>
+      <link>https://github.com/traefik/traefik</link>
+      <description>The Cloud Native Application Proxy</description>
+      <guid isPermaLink="true">https://github.com/traefik/traefik</guid>
+      <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>66203</ght:stars>
+      <ght:forks>6436</ght:forks>
+      <ght:starsInPeriod>181</ght:starsInPeriod>
+      <ght:bestRank>9</ght:bestRank>
+      <ght:latestRank>12</ght:latestRank>
+      <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
+      <ght:appearances>2</ght:appearances>
+    </item>
+    <item>
+      <title>cockroachdb/cockroach</title>
+      <link>https://github.com/cockroachdb/cockroach</link>
+      <description>CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.</description>
+      <guid isPermaLink="true">https://github.com/cockroachdb/cockroach</guid>
+      <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>32752</ght:stars>
+      <ght:forks>4211</ght:forks>
+      <ght:starsInPeriod>74</ght:starsInPeriod>
+      <ght:bestRank>11</ght:bestRank>
       <ght:latestRank>13</ght:latestRank>
       <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-27T05:42:25Z</ght:lastSeenAt>
-      <ght:appearances>1</ght:appearances>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
+      <ght:appearances>2</ght:appearances>
+    </item>
+    <item>
+      <title>istio/istio</title>
+      <link>https://github.com/istio/istio</link>
+      <description>Connect, secure, control, and observe services.</description>
+      <guid isPermaLink="true">https://github.com/istio/istio</guid>
+      <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>38645</ght:stars>
+      <ght:forks>8530</ght:forks>
+      <ght:starsInPeriod>46</ght:starsInPeriod>
+      <ght:bestRank>12</ght:bestRank>
+      <ght:latestRank>14</ght:latestRank>
+      <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
+      <ght:appearances>2</ght:appearances>
     </item>
     <item>
       <title>pulumi/pulumi</title>
@@ -229,13 +261,29 @@
       <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
       <ght:stars>26060</ght:stars>
-      <ght:forks>1557</ght:forks>
+      <ght:forks>1559</ght:forks>
       <ght:starsInPeriod>49</ght:starsInPeriod>
       <ght:bestRank>14</ght:bestRank>
-      <ght:latestRank>14</ght:latestRank>
+      <ght:latestRank>18</ght:latestRank>
       <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-27T05:42:25Z</ght:lastSeenAt>
-      <ght:appearances>1</ght:appearances>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
+      <ght:appearances>2</ght:appearances>
+    </item>
+    <item>
+      <title>golang/go</title>
+      <link>https://github.com/golang/go</link>
+      <description>The Go programming language</description>
+      <guid isPermaLink="true">https://github.com/golang/go</guid>
+      <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>138646</ght:stars>
+      <ght:forks>19613</ght:forks>
+      <ght:starsInPeriod>412</ght:starsInPeriod>
+      <ght:bestRank>15</ght:bestRank>
+      <ght:latestRank>15</ght:latestRank>
+      <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
+      <ght:appearances>2</ght:appearances>
     </item>
     <item>
       <title>rclone/rclone</title>
@@ -260,30 +308,14 @@
       <guid isPermaLink="true">https://github.com/containerd/containerd</guid>
       <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>21661</ght:stars>
-      <ght:forks>4313</ght:forks>
+      <ght:stars>21662</ght:stars>
+      <ght:forks>4314</ght:forks>
       <ght:starsInPeriod>63</ght:starsInPeriod>
       <ght:bestRank>16</ght:bestRank>
-      <ght:latestRank>16</ght:latestRank>
+      <ght:latestRank>20</ght:latestRank>
       <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-27T05:42:25Z</ght:lastSeenAt>
-      <ght:appearances>1</ght:appearances>
-    </item>
-    <item>
-      <title>gin-gonic/gin</title>
-      <link>https://github.com/gin-gonic/gin</link>
-      <description>Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.</description>
-      <guid isPermaLink="true">https://github.com/gin-gonic/gin</guid>
-      <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
-      <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>89853</ght:stars>
-      <ght:forks>8908</ght:forks>
-      <ght:starsInPeriod>134</ght:starsInPeriod>
-      <ght:bestRank>17</ght:bestRank>
-      <ght:latestRank>17</ght:latestRank>
-      <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-27T05:42:25Z</ght:lastSeenAt>
-      <ght:appearances>1</ght:appearances>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
+      <ght:appearances>2</ght:appearances>
     </item>
     <item>
       <title>syncthing/syncthing</title>
@@ -292,29 +324,45 @@
       <guid isPermaLink="true">https://github.com/syncthing/syncthing</guid>
       <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>92207</ght:stars>
-      <ght:forks>5727</ght:forks>
+      <ght:stars>92222</ght:stars>
+      <ght:forks>5729</ght:forks>
       <ght:starsInPeriod>377</ght:starsInPeriod>
-      <ght:bestRank>18</ght:bestRank>
-      <ght:latestRank>18</ght:latestRank>
+      <ght:bestRank>16</ght:bestRank>
+      <ght:latestRank>16</ght:latestRank>
       <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-27T05:42:25Z</ght:lastSeenAt>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
+      <ght:appearances>2</ght:appearances>
+    </item>
+    <item>
+      <title>vllm-project/semantic-router</title>
+      <link>https://github.com/vllm-project/semantic-router</link>
+      <description>An open, programmable decision layer for models and compute.</description>
+      <guid isPermaLink="true">https://github.com/vllm-project/semantic-router</guid>
+      <pubDate>Sun, 27 Dec 2026 13:13:44 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>6956</ght:stars>
+      <ght:forks>1289</ght:forks>
+      <ght:starsInPeriod>161</ght:starsInPeriod>
+      <ght:bestRank>17</ght:bestRank>
+      <ght:latestRank>17</ght:latestRank>
+      <ght:firstSeenAt>2026-12-27T13:13:44Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
       <ght:appearances>1</ght:appearances>
     </item>
     <item>
-      <title>golang/go</title>
-      <link>https://github.com/golang/go</link>
-      <description>The Go programming language</description>
-      <guid isPermaLink="true">https://github.com/golang/go</guid>
-      <pubDate>Sun, 27 Dec 2026 05:42:25 GMT</pubDate>
+      <title>pingcap/tidb</title>
+      <link>https://github.com/pingcap/tidb</link>
+      <description>TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.</description>
+      <guid isPermaLink="true">https://github.com/pingcap/tidb</guid>
+      <pubDate>Sun, 27 Dec 2026 13:13:44 GMT</pubDate>
       <ght:programmingLanguage>Go</ght:programmingLanguage>
-      <ght:stars>138631</ght:stars>
-      <ght:forks>19610</ght:forks>
-      <ght:starsInPeriod>412</ght:starsInPeriod>
+      <ght:stars>40896</ght:stars>
+      <ght:forks>6376</ght:forks>
+      <ght:starsInPeriod>67</ght:starsInPeriod>
       <ght:bestRank>19</ght:bestRank>
       <ght:latestRank>19</ght:latestRank>
-      <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
-      <ght:lastSeenAt>2026-12-27T05:42:25Z</ght:lastSeenAt>
+      <ght:firstSeenAt>2026-12-27T13:13:44Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
       <ght:appearances>1</ght:appearances>
     </item>
     <item>
@@ -347,6 +395,22 @@
       <ght:latestRank>21</ght:latestRank>
       <ght:firstSeenAt>2026-12-27T05:42:25Z</ght:firstSeenAt>
       <ght:lastSeenAt>2026-12-27T05:42:25Z</ght:lastSeenAt>
+      <ght:appearances>1</ght:appearances>
+    </item>
+    <item>
+      <title>tailscale/tailscale</title>
+      <link>https://github.com/tailscale/tailscale</link>
+      <description>The easiest, most secure way to use WireGuard and 2FA.</description>
+      <guid isPermaLink="true">https://github.com/tailscale/tailscale</guid>
+      <pubDate>Sun, 27 Dec 2026 13:13:44 GMT</pubDate>
+      <ght:programmingLanguage>Go</ght:programmingLanguage>
+      <ght:stars>41771</ght:stars>
+      <ght:forks>3767</ght:forks>
+      <ght:starsInPeriod>589</ght:starsInPeriod>
+      <ght:bestRank>21</ght:bestRank>
+      <ght:latestRank>21</ght:latestRank>
+      <ght:firstSeenAt>2026-12-27T13:13:44Z</ght:firstSeenAt>
+      <ght:lastSeenAt>2026-12-27T13:13:44Z</ght:lastSeenAt>
       <ght:appearances>1</ght:appearances>
     </item>
   </channel>

@@ -4,59 +4,59 @@
   "period": "monthly",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust?since=monthly",
-  "observedAt": "2026-12-27T05:42:18Z",
+  "observedAt": "2026-12-27T13:13:37Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "anomalyco/rune",
-      "url": "https://github.com/anomalyco/rune",
-      "description": "Rune: Native UI framework",
-      "programmingLanguage": "Rust",
-      "stars": 14890,
-      "forks": 698,
-      "starsInPeriod": 6758
-    },
-    {
-      "rank": 2,
       "fullName": "rustdesk/rustdesk",
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "programmingLanguage": "Rust",
-      "stars": 137798,
-      "forks": 22808,
+      "stars": 137852,
+      "forks": 22818,
       "starsInPeriod": 6529
     },
     {
+      "rank": 2,
+      "fullName": "anomalyco/rune",
+      "url": "https://github.com/anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "programmingLanguage": "Rust",
+      "stars": 14972,
+      "forks": 703,
+      "starsInPeriod": 6758
+    },
+    {
       "rank": 3,
+      "fullName": "ardia-browser/ardia",
+      "url": "https://github.com/ardia-browser/ardia",
+      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+      "programmingLanguage": "Rust",
+      "stars": 6162,
+      "forks": 771,
+      "starsInPeriod": 3070
+    },
+    {
+      "rank": 4,
       "fullName": "ruvnet/RuView",
       "url": "https://github.com/ruvnet/RuView",
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "programmingLanguage": "Rust",
-      "stars": 110527,
-      "forks": 14222,
+      "stars": 110544,
+      "forks": 14227,
       "starsInPeriod": 5593
     },
     {
-      "rank": 4,
+      "rank": 5,
       "fullName": "longbridge/nsh",
       "url": "https://github.com/longbridge/nsh",
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "programmingLanguage": "Rust",
-      "stars": 5652,
-      "forks": 502,
+      "stars": 5668,
+      "forks": 504,
       "starsInPeriod": 2138
-    },
-    {
-      "rank": 5,
-      "fullName": "bevyengine/bevy",
-      "url": "https://github.com/bevyengine/bevy",
-      "description": "A refreshingly simple data-driven game engine built in Rust",
-      "programmingLanguage": "Rust",
-      "stars": 50882,
-      "forks": 5273,
-      "starsInPeriod": 952
     },
     {
       "rank": 6,
@@ -64,8 +64,8 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 25527,
-      "forks": 2169,
+      "stars": 25588,
+      "forks": 2176,
       "starsInPeriod": 16699
     },
     {
@@ -74,119 +74,109 @@
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "programmingLanguage": "Rust",
-      "stars": 38944,
-      "forks": 1264,
+      "stars": 39432,
+      "forks": 1280,
       "starsInPeriod": 35580
     },
     {
       "rank": 8,
-      "fullName": "serde-rs/serde",
-      "url": "https://github.com/serde-rs/serde",
-      "description": "Serialization framework for Rust",
+      "fullName": "bevyengine/bevy",
+      "url": "https://github.com/bevyengine/bevy",
+      "description": "A refreshingly simple data-driven game engine built in Rust",
       "programmingLanguage": "Rust",
-      "stars": 11304,
-      "forks": 1122,
-      "starsInPeriod": 394
+      "stars": 50892,
+      "forks": 5276,
+      "starsInPeriod": 952
     },
     {
       "rank": 9,
-      "fullName": "grapedjuice/aeri",
-      "url": "https://github.com/grapedjuice/aeri",
-      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
-      "programmingLanguage": "Rust",
-      "stars": 6681,
-      "forks": 594,
-      "starsInPeriod": 6035
-    },
-    {
-      "rank": 10,
-      "fullName": "FortoGraphy/prism-download-manager",
-      "url": "https://github.com/FortoGraphy/prism-download-manager",
-      "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
-      "programmingLanguage": "Rust",
-      "stars": 7216,
-      "forks": 395,
-      "starsInPeriod": 5504
-    },
-    {
-      "rank": 11,
-      "fullName": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": null,
-      "programmingLanguage": "Rust",
-      "stars": 24231,
-      "forks": 3409,
-      "starsInPeriod": 4709
-    },
-    {
-      "rank": 12,
-      "fullName": "LadybirdBrowser/ladybird",
-      "url": "https://github.com/LadybirdBrowser/ladybird",
-      "description": "Truly independent web browser",
-      "programmingLanguage": "Rust",
-      "stars": 72856,
-      "forks": 3522,
-      "starsInPeriod": 3830
-    },
-    {
-      "rank": 13,
-      "fullName": "pydantic/monty",
-      "url": "https://github.com/pydantic/monty",
-      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "programmingLanguage": "Rust",
-      "stars": 10406,
-      "forks": 625,
-      "starsInPeriod": 1391
-    },
-    {
-      "rank": 14,
-      "fullName": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "programmingLanguage": "Rust",
-      "stars": 14710,
-      "forks": 1079,
-      "starsInPeriod": 4692
-    },
-    {
-      "rank": 15,
-      "fullName": "dmtrKovalenko/fframes",
-      "url": "https://github.com/dmtrKovalenko/fframes",
-      "description": "programmatic video rendering framework that is actually fast",
-      "programmingLanguage": "Rust",
-      "stars": 7886,
-      "forks": 322,
-      "starsInPeriod": 4910
-    },
-    {
-      "rank": 16,
       "fullName": "1jehuang/jcode",
       "url": "https://github.com/1jehuang/jcode",
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "programmingLanguage": "Rust",
-      "stars": 24154,
+      "stars": 24164,
       "forks": 2821,
       "starsInPeriod": 2221
     },
     {
-      "rank": 17,
+      "rank": 10,
+      "fullName": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "programmingLanguage": "Rust",
+      "stars": 8987,
+      "forks": 601,
+      "starsInPeriod": 6498
+    },
+    {
+      "rank": 11,
+      "fullName": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "programmingLanguage": "Rust",
+      "stars": 72869,
+      "forks": 3522,
+      "starsInPeriod": 3830
+    },
+    {
+      "rank": 12,
+      "fullName": "FortoGraphy/prism-download-manager",
+      "url": "https://github.com/FortoGraphy/prism-download-manager",
+      "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+      "programmingLanguage": "Rust",
+      "stars": 7312,
+      "forks": 399,
+      "starsInPeriod": 5504
+    },
+    {
+      "rank": 13,
+      "fullName": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": null,
+      "programmingLanguage": "Rust",
+      "stars": 24234,
+      "forks": 3411,
+      "starsInPeriod": 4709
+    },
+    {
+      "rank": 14,
+      "fullName": "grapedjuice/aeri",
+      "url": "https://github.com/grapedjuice/aeri",
+      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+      "programmingLanguage": "Rust",
+      "stars": 6725,
+      "forks": 600,
+      "starsInPeriod": 6035
+    },
+    {
+      "rank": 15,
       "fullName": "CapSoftware/Cap",
       "url": "https://github.com/CapSoftware/Cap",
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "programmingLanguage": "Rust",
-      "stars": 27158,
-      "forks": 2726,
+      "stars": 27171,
+      "forks": 2727,
       "starsInPeriod": 1573
     },
     {
-      "rank": 18,
-      "fullName": "ardia-browser/ardia",
-      "url": "https://github.com/ardia-browser/ardia",
-      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+      "rank": 16,
+      "fullName": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "programmingLanguage": "Rust",
-      "stars": 6134,
-      "forks": 762,
-      "starsInPeriod": 3070
+      "stars": 14793,
+      "forks": 1080,
+      "starsInPeriod": 4692
+    },
+    {
+      "rank": 17,
+      "fullName": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "programmingLanguage": "Rust",
+      "stars": 42017,
+      "forks": 2780,
+      "starsInPeriod": 2741
     }
   ]
 }

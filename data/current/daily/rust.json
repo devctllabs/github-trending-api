@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "observedAt": "2026-12-27T05:42:12Z",
+  "observedAt": "2026-12-27T13:13:31Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,79 +14,89 @@
       "url": "https://github.com/pydantic/monty",
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "programmingLanguage": "Rust",
-      "stars": 10406,
-      "forks": 625,
+      "stars": 10427,
+      "forks": 627,
       "starsInPeriod": 277
     },
     {
       "rank": 2,
-      "fullName": "EasyTier/EasyTier",
-      "url": "https://github.com/EasyTier/EasyTier",
-      "description": "A simple, decentralized mesh VPN with WireGuard support.",
-      "programmingLanguage": "Rust",
-      "stars": 15999,
-      "forks": 1684,
-      "starsInPeriod": 26
-    },
-    {
-      "rank": 3,
-      "fullName": "stalwartlabs/stalwart",
-      "url": "https://github.com/stalwartlabs/stalwart",
-      "description": "All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).",
-      "programmingLanguage": "Rust",
-      "stars": 17283,
-      "forks": 1171,
-      "starsInPeriod": 45
-    },
-    {
-      "rank": 4,
-      "fullName": "alphaXiv/OpenResearch",
-      "url": "https://github.com/alphaXiv/OpenResearch",
-      "description": "Turn your coding agents into research agents",
-      "programmingLanguage": "Rust",
-      "stars": 9335,
-      "forks": 684,
-      "starsInPeriod": 151
-    },
-    {
-      "rank": 5,
-      "fullName": "max-sixty/worktrunk",
-      "url": "https://github.com/max-sixty/worktrunk",
-      "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
-      "programmingLanguage": "Rust",
-      "stars": 13155,
-      "forks": 545,
-      "starsInPeriod": 19
-    },
-    {
-      "rank": 6,
       "fullName": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
       "description": "Cross-platform Rust rewrite of the GNU coreutils",
       "programmingLanguage": "Rust",
       "stars": 24570,
-      "forks": 2338,
+      "forks": 2343,
       "starsInPeriod": 11
     },
     {
+      "rank": 3,
+      "fullName": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "programmingLanguage": "Rust",
+      "stars": 2106,
+      "forks": 996,
+      "starsInPeriod": 1142
+    },
+    {
+      "rank": 4,
+      "fullName": "huggingface/funes",
+      "url": "https://github.com/huggingface/funes",
+      "description": "Durable, searchable memory of your past agent sessions.",
+      "programmingLanguage": "Rust",
+      "stars": 1591,
+      "forks": 115,
+      "starsInPeriod": 336
+    },
+    {
+      "rank": 5,
+      "fullName": "DerpcatMusic/KONTRA",
+      "url": "https://github.com/DerpcatMusic/KONTRA",
+      "description": "Free, open-source sampler that plays Kontakt and UVI / Falcon libraries. CLAP, VST3, AU and standalone for Windows, macOS and Linux.",
+      "programmingLanguage": "Rust",
+      "stars": 233,
+      "forks": 27,
+      "starsInPeriod": 65
+    },
+    {
+      "rank": 6,
+      "fullName": "influxdata/influxdb",
+      "url": "https://github.com/influxdata/influxdb",
+      "description": "Scalable datastore for metrics, events, and real-time analytics",
+      "programmingLanguage": "Rust",
+      "stars": 31915,
+      "forks": 3783,
+      "starsInPeriod": 7
+    },
+    {
       "rank": 7,
+      "fullName": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "programmingLanguage": "Rust",
+      "stars": 5622,
+      "forks": 358,
+      "starsInPeriod": 114
+    },
+    {
+      "rank": 8,
       "fullName": "storytold/lightcraft",
       "url": "https://github.com/storytold/lightcraft",
       "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
       "programmingLanguage": "Rust",
-      "stars": 17302,
-      "forks": 6413,
+      "stars": 17317,
+      "forks": 6414,
       "starsInPeriod": 34
     },
     {
-      "rank": 8,
-      "fullName": "jazzenchen/agent-hud-open",
-      "url": "https://github.com/jazzenchen/agent-hud-open",
-      "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
+      "rank": 9,
+      "fullName": "servo/servo",
+      "url": "https://github.com/servo/servo",
+      "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
       "programmingLanguage": "Rust",
-      "stars": 2055,
-      "forks": 214,
-      "starsInPeriod": 70
+      "stars": 39193,
+      "forks": 4014,
+      "starsInPeriod": 18
     }
   ]
 }

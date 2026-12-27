@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python",
-  "observedAt": "2026-12-27T05:42:03Z",
+  "observedAt": "2026-12-27T13:13:21Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "programmingLanguage": "Python",
-      "stars": 19892,
-      "forks": 2740,
-      "starsInPeriod": 1276
+      "stars": 20372,
+      "forks": 2781,
+      "starsInPeriod": 1578
     },
     {
       "rank": 2,
@@ -24,179 +24,149 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "programmingLanguage": "Python",
-      "stars": 8208,
-      "forks": 775,
-      "starsInPeriod": 512
+      "stars": 8541,
+      "forks": 800,
+      "starsInPeriod": 770
     },
     {
       "rank": 3,
-      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "fullName": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "programmingLanguage": "Python",
-      "stars": 173243,
-      "forks": 17972,
-      "starsInPeriod": 1299
+      "stars": 125876,
+      "forks": 11410,
+      "starsInPeriod": 1925
     },
     {
       "rank": 4,
-      "fullName": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "programmingLanguage": "Python",
-      "stars": 13193,
-      "forks": 1207,
-      "starsInPeriod": 1380
-    },
-    {
-      "rank": 5,
-      "fullName": "future-agi/future-agi",
-      "url": "https://github.com/future-agi/future-agi",
-      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-      "programmingLanguage": "Python",
-      "stars": 6600,
-      "forks": 804,
-      "starsInPeriod": 906
-    },
-    {
-      "rank": 6,
       "fullName": "sergebulaev/linkedin-skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "programmingLanguage": "Python",
-      "stars": 7393,
-      "forks": 1125,
-      "starsInPeriod": 71
+      "stars": 7615,
+      "forks": 1131,
+      "starsInPeriod": 679
     },
     {
-      "rank": 7,
+      "rank": 5,
       "fullName": "opendatalab/MinerU",
       "url": "https://github.com/opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "programmingLanguage": "Python",
-      "stars": 86513,
-      "forks": 7071,
-      "starsInPeriod": 71
+      "stars": 86777,
+      "forks": 7088,
+      "starsInPeriod": 962
+    },
+    {
+      "rank": 6,
+      "fullName": "openai/whisper",
+      "url": "https://github.com/openai/whisper",
+      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "programmingLanguage": "Python",
+      "stars": 115934,
+      "forks": 14084,
+      "starsInPeriod": 249
+    },
+    {
+      "rank": 7,
+      "fullName": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "programmingLanguage": "Python",
+      "stars": 7803,
+      "forks": 813,
+      "starsInPeriod": 208
     },
     {
       "rank": 8,
+      "fullName": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "programmingLanguage": "Python",
+      "stars": 6836,
+      "forks": 813,
+      "starsInPeriod": 674
+    },
+    {
+      "rank": 9,
       "fullName": "microsoft/graphrag",
       "url": "https://github.com/microsoft/graphrag",
       "description": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
       "programmingLanguage": "Python",
-      "stars": 37511,
-      "forks": 3997,
+      "stars": 37521,
+      "forks": 3996,
       "starsInPeriod": 239
     },
     {
-      "rank": 9,
-      "fullName": "mattprusak/autoresearch-genealogy",
-      "url": "https://github.com/mattprusak/autoresearch-genealogy",
-      "description": "Structured prompts, vault templates, and archive guides for AI-assisted genealogy research. Built for Claude Code.",
-      "programmingLanguage": "Python",
-      "stars": 1701,
-      "forks": 182,
-      "starsInPeriod": 51
-    },
-    {
       "rank": 10,
-      "fullName": "UKGovernmentBEIS/inspect_ai",
-      "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
-      "description": "Inspect: A framework for large language model evaluations",
+      "fullName": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "programmingLanguage": "Python",
-      "stars": 3677,
-      "forks": 1200,
-      "starsInPeriod": 18
+      "stars": 13547,
+      "forks": 1245,
+      "starsInPeriod": 1396
     },
     {
       "rank": 11,
-      "fullName": "mlflow/mlflow",
-      "url": "https://github.com/mlflow/mlflow",
-      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "programmingLanguage": "Python",
-      "stars": 30553,
-      "forks": 6864,
-      "starsInPeriod": 299
+      "stars": 173562,
+      "forks": 18004,
+      "starsInPeriod": 1274
     },
     {
       "rank": 12,
-      "fullName": "rohitg00/ai-engineering-from-scratch",
-      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "fullName": "microsoft/agent-lightning",
+      "url": "https://github.com/microsoft/agent-lightning",
+      "description": "The absolute trainer to light up AI agents.",
       "programmingLanguage": "Python",
-      "stars": 84343,
-      "forks": 15258,
-      "starsInPeriod": 167
+      "stars": 19343,
+      "forks": 1772,
+      "starsInPeriod": 78
     },
     {
       "rank": 13,
-      "fullName": "PrefectHQ/fastmcp",
-      "url": "https://github.com/PrefectHQ/fastmcp",
-      "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
+      "fullName": "fastapi/fastapi",
+      "url": "https://github.com/fastapi/fastapi",
+      "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
       "programmingLanguage": "Python",
-      "stars": 29137,
-      "forks": 2828,
-      "starsInPeriod": 11
+      "stars": 105779,
+      "forks": 10369,
+      "starsInPeriod": 80
     },
     {
       "rank": 14,
-      "fullName": "dgunning/edgartools",
-      "url": "https://github.com/dgunning/edgartools",
-      "description": "Read and analyze SEC EDGAR filings in Python. 10-K, 8-K, XBRL financials, Form 3/4/5, 13F, ADV — clean API, well-typed, MIT-licensed.",
+      "fullName": "goldmansachs/gs-quant",
+      "url": "https://github.com/goldmansachs/gs-quant",
+      "description": "Python toolkit for quantitative finance",
       "programmingLanguage": "Python",
-      "stars": 3077,
-      "forks": 588,
-      "starsInPeriod": 10
+      "stars": 15161,
+      "forks": 2144,
+      "starsInPeriod": 163
     },
     {
       "rank": 15,
-      "fullName": "googlecolab/colab-mcp",
-      "url": "https://github.com/googlecolab/colab-mcp",
-      "description": "An MCP server for interacting with Google Colab",
+      "fullName": "DenisSergeevitch/ex-ussr-kinship-research",
+      "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+      "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
       "programmingLanguage": "Python",
-      "stars": 2182,
-      "forks": 352,
-      "starsInPeriod": 37
+      "stars": 3569,
+      "forks": 379,
+      "starsInPeriod": 70
     },
     {
       "rank": 16,
-      "fullName": "yushui2022/Moltskin-Browser",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "fullName": "deepspeedai/DeepSpeed",
+      "url": "https://github.com/deepspeedai/DeepSpeed",
+      "description": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
       "programmingLanguage": "Python",
-      "stars": 903,
-      "forks": 195,
-      "starsInPeriod": 370
-    },
-    {
-      "rank": 17,
-      "fullName": "Jakeschincariol/youtube-agent-skill",
-      "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
-      "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
-      "programmingLanguage": "Python",
-      "stars": 11849,
-      "forks": 3075,
-      "starsInPeriod": 188
-    },
-    {
-      "rank": 18,
-      "fullName": "gptme/gptme",
-      "url": "https://github.com/gptme/gptme",
-      "description": "Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!",
-      "programmingLanguage": "Python",
-      "stars": 4593,
-      "forks": 552,
-      "starsInPeriod": 18
-    },
-    {
-      "rank": 19,
-      "fullName": "frappe/lms",
-      "url": "https://github.com/frappe/lms",
-      "description": "Easy to Use, 100% Open Source Learning Management System",
-      "programmingLanguage": "Python",
-      "stars": 3566,
-      "forks": 1659,
-      "starsInPeriod": 23
+      "stars": 43517,
+      "forks": 5167,
+      "starsInPeriod": 6
     }
   ]
 }

@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "all",
   "sourceUrl": "https://github.com/trending",
-  "observedAt": "2026-12-27T05:41:53Z",
+  "observedAt": "2026-12-27T13:13:12Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "programmingLanguage": "Python",
-      "stars": 19892,
-      "forks": 2740,
-      "starsInPeriod": 1276
+      "stars": 20372,
+      "forks": 2781,
+      "starsInPeriod": 1578
     },
     {
       "rank": 2,
@@ -24,139 +24,109 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "programmingLanguage": "Python",
-      "stars": 8208,
-      "forks": 775,
-      "starsInPeriod": 512
+      "stars": 8541,
+      "forks": 800,
+      "starsInPeriod": 770
     },
     {
       "rank": 3,
-      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "fullName": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "programmingLanguage": "Python",
-      "stars": 173243,
-      "forks": 17972,
-      "starsInPeriod": 1299
+      "stars": 125876,
+      "forks": 11410,
+      "starsInPeriod": 1925
     },
     {
       "rank": 4,
-      "fullName": "google/or-tools",
-      "url": "https://github.com/google/or-tools",
-      "description": "Google's Operations Research tools:",
-      "programmingLanguage": "C++",
-      "stars": 15447,
-      "forks": 2693,
-      "starsInPeriod": 207
-    },
-    {
-      "rank": 5,
-      "fullName": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "programmingLanguage": "Python",
-      "stars": 13193,
-      "forks": 1207,
-      "starsInPeriod": 1380
-    },
-    {
-      "rank": 6,
-      "fullName": "anthropics/claude-code-action",
-      "url": "https://github.com/anthropics/claude-code-action",
-      "description": null,
-      "programmingLanguage": "TypeScript",
-      "stars": 11071,
-      "forks": 2422,
-      "starsInPeriod": 253
-    },
-    {
-      "rank": 7,
-      "fullName": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "programmingLanguage": "TypeScript",
-      "stars": 26957,
-      "forks": 1754,
-      "starsInPeriod": 938
-    },
-    {
-      "rank": 8,
-      "fullName": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "programmingLanguage": "Go",
-      "stars": 61978,
-      "forks": 4802,
-      "starsInPeriod": 433
-    },
-    {
-      "rank": 9,
-      "fullName": "google-gemini/demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "programmingLanguage": "JavaScript",
-      "stars": 10881,
-      "forks": 668,
-      "starsInPeriod": 740
-    },
-    {
-      "rank": 10,
-      "fullName": "future-agi/future-agi",
-      "url": "https://github.com/future-agi/future-agi",
-      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-      "programmingLanguage": "Python",
-      "stars": 6600,
-      "forks": 804,
-      "starsInPeriod": 906
-    },
-    {
-      "rank": 11,
       "fullName": "sergebulaev/linkedin-skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "programmingLanguage": "Python",
-      "stars": 7393,
-      "forks": 1125,
-      "starsInPeriod": 71
+      "stars": 7615,
+      "forks": 1131,
+      "starsInPeriod": 679
     },
     {
-      "rank": 12,
-      "fullName": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "programmingLanguage": "TypeScript",
-      "stars": 37903,
-      "forks": 2878,
-      "starsInPeriod": 183
+      "rank": 5,
+      "fullName": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "programmingLanguage": "C++",
+      "stars": 15697,
+      "forks": 2715,
+      "starsInPeriod": 645
     },
     {
-      "rank": 13,
-      "fullName": "RxinnotRstar/Rxinns-video-museum",
-      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
-      "description": "收录某些奇怪的视频。",
-      "programmingLanguage": "JavaScript",
-      "stars": 6422,
-      "forks": 395,
-      "starsInPeriod": 930
-    },
-    {
-      "rank": 14,
+      "rank": 6,
       "fullName": "opendatalab/MinerU",
       "url": "https://github.com/opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "programmingLanguage": "Python",
-      "stars": 86513,
-      "forks": 7071,
-      "starsInPeriod": 71
+      "stars": 86777,
+      "forks": 7088,
+      "starsInPeriod": 962
     },
     {
-      "rank": 15,
+      "rank": 7,
+      "fullName": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "programmingLanguage": "JavaScript",
+      "stars": 11049,
+      "forks": 681,
+      "starsInPeriod": 505
+    },
+    {
+      "rank": 8,
+      "fullName": "openai/whisper",
+      "url": "https://github.com/openai/whisper",
+      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "programmingLanguage": "Python",
+      "stars": 115934,
+      "forks": 14084,
+      "starsInPeriod": 249
+    },
+    {
+      "rank": 9,
+      "fullName": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "programmingLanguage": "JavaScript",
+      "stars": 13210,
+      "forks": 1396,
+      "starsInPeriod": 1465
+    },
+    {
+      "rank": 10,
       "fullName": "agegr/pi-web",
       "url": "https://github.com/agegr/pi-web",
       "description": "Web UI for the pi coding agent",
       "programmingLanguage": "TypeScript",
-      "stars": 9364,
-      "forks": 1422,
-      "starsInPeriod": 157
+      "stars": 9437,
+      "forks": 1432,
+      "starsInPeriod": 196
+    },
+    {
+      "rank": 11,
+      "fullName": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "programmingLanguage": "TypeScript",
+      "stars": 1345,
+      "forks": 219,
+      "starsInPeriod": 46
+    },
+    {
+      "rank": 12,
+      "fullName": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "programmingLanguage": "Python",
+      "stars": 7803,
+      "forks": 813,
+      "starsInPeriod": 208
     }
   ]
 }
