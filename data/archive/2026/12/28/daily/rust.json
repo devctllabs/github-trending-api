@@ -5,7 +5,7 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "updatedAt": "2026-12-28T06:26:07Z",
+  "updatedAt": "2026-12-28T22:25:48Z",
   "latestStatus": "complete",
   "latestIssues": [],
   "items": [
@@ -24,6 +24,34 @@
       "appearances": 1
     },
     {
+      "fullName": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "programmingLanguage": "Rust",
+      "stars": 3419,
+      "forks": 1548,
+      "starsInPeriod": 873,
+      "bestRank": 1,
+      "latestRank": 1,
+      "firstSeenAt": "2026-12-28T06:26:07Z",
+      "lastSeenAt": "2026-12-28T22:25:48Z",
+      "appearances": 2
+    },
+    {
+      "fullName": "DerpcatMusic/KONTRA",
+      "url": "https://github.com/DerpcatMusic/KONTRA",
+      "description": "Free, open-source sampler that plays Kontakt and UVI / Falcon libraries. CLAP, VST3, AU and standalone for Windows, macOS and Linux.",
+      "programmingLanguage": "Rust",
+      "stars": 284,
+      "forks": 32,
+      "starsInPeriod": 43,
+      "bestRank": 2,
+      "latestRank": 2,
+      "firstSeenAt": "2026-12-28T06:26:07Z",
+      "lastSeenAt": "2026-12-28T22:25:48Z",
+      "appearances": 2
+    },
+    {
       "fullName": "uutils/coreutils",
       "url": "https://github.com/uutils/coreutils",
       "description": "Cross-platform Rust rewrite of the GNU coreutils",
@@ -38,18 +66,18 @@
       "appearances": 1
     },
     {
-      "fullName": "thisnick/agent-wechat",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "fullName": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "programmingLanguage": "Rust",
-      "stars": 2605,
-      "forks": 1235,
-      "starsInPeriod": 1183,
+      "stars": 5819,
+      "forks": 367,
+      "starsInPeriod": 135,
       "bestRank": 3,
       "latestRank": 3,
       "firstSeenAt": "2026-12-28T06:26:07Z",
-      "lastSeenAt": "2026-12-28T06:26:07Z",
-      "appearances": 1
+      "lastSeenAt": "2026-12-28T22:25:48Z",
+      "appearances": 2
     },
     {
       "fullName": "huggingface/funes",
@@ -66,17 +94,31 @@
       "appearances": 1
     },
     {
-      "fullName": "DerpcatMusic/KONTRA",
-      "url": "https://github.com/DerpcatMusic/KONTRA",
-      "description": "Free, open-source sampler that plays Kontakt and UVI / Falcon libraries. CLAP, VST3, AU and standalone for Windows, macOS and Linux.",
+      "fullName": "crmne/zapfast",
+      "url": "https://github.com/crmne/zapfast",
+      "description": "ZapFast: a fast, native WhatsApp client in Rust and egui",
       "programmingLanguage": "Rust",
-      "stars": 266,
-      "forks": 31,
-      "starsInPeriod": 60,
+      "stars": 6793,
+      "forks": 778,
+      "starsInPeriod": 107,
+      "bestRank": 4,
+      "latestRank": 4,
+      "firstSeenAt": "2026-12-28T22:25:48Z",
+      "lastSeenAt": "2026-12-28T22:25:48Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "UCSLabs/mailcraft",
+      "url": "https://github.com/UCSLabs/mailcraft",
+      "description": "MailCraft: an open-source, clean-room mail, calendar and contacts program in pure Rust, for Microsoft 365, Outlook.com and IMAP. Public beta.",
+      "programmingLanguage": "Rust",
+      "stars": 1376,
+      "forks": 345,
+      "starsInPeriod": 32,
       "bestRank": 5,
       "latestRank": 5,
-      "firstSeenAt": "2026-12-28T06:26:07Z",
-      "lastSeenAt": "2026-12-28T06:26:07Z",
+      "firstSeenAt": "2026-12-28T22:25:48Z",
+      "lastSeenAt": "2026-12-28T22:25:48Z",
       "appearances": 1
     },
     {
@@ -94,17 +136,31 @@
       "appearances": 1
     },
     {
-      "fullName": "flectar/mail",
-      "url": "https://github.com/flectar/mail",
-      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "fullName": "ZIDAN44/mailcraft",
+      "url": "https://github.com/ZIDAN44/mailcraft",
+      "description": "MailCraft: a free, open-source email client that works like Outlook. Local-first, clean-room, in pure Rust, for Windows, macOS, Linux and the browser.",
       "programmingLanguage": "Rust",
-      "stars": 5718,
-      "forks": 363,
-      "starsInPeriod": 120,
+      "stars": 513,
+      "forks": 76,
+      "starsInPeriod": 38,
+      "bestRank": 6,
+      "latestRank": 6,
+      "firstSeenAt": "2026-12-28T22:25:48Z",
+      "lastSeenAt": "2026-12-28T22:25:48Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "perspective-dev/perspective",
+      "url": "https://github.com/perspective-dev/perspective",
+      "description": "A data visualization and analytics component, especially well-suited for large and/or streaming datasets.",
+      "programmingLanguage": "Rust",
+      "stars": 12217,
+      "forks": 1419,
+      "starsInPeriod": 30,
       "bestRank": 7,
       "latestRank": 7,
-      "firstSeenAt": "2026-12-28T06:26:07Z",
-      "lastSeenAt": "2026-12-28T06:26:07Z",
+      "firstSeenAt": "2026-12-28T22:25:48Z",
+      "lastSeenAt": "2026-12-28T22:25:48Z",
       "appearances": 1
     },
     {
@@ -122,6 +178,20 @@
       "appearances": 1
     },
     {
+      "fullName": "nilres/OpenECraft",
+      "url": "https://github.com/nilres/OpenECraft",
+      "description": "Open source electrical CAE editor in Rust: schematics, reports and panel layout in 3D, for desktop and web",
+      "programmingLanguage": "Rust",
+      "stars": 292,
+      "forks": 58,
+      "starsInPeriod": 11,
+      "bestRank": 8,
+      "latestRank": 8,
+      "firstSeenAt": "2026-12-28T22:25:48Z",
+      "lastSeenAt": "2026-12-28T22:25:48Z",
+      "appearances": 1
+    },
+    {
       "fullName": "servo/servo",
       "url": "https://github.com/servo/servo",
       "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
@@ -133,6 +203,20 @@
       "latestRank": 9,
       "firstSeenAt": "2026-12-28T06:26:07Z",
       "lastSeenAt": "2026-12-28T06:26:07Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "LootJunkieAzza/NVForever",
+      "url": "https://github.com/LootJunkieAzza/NVForever",
+      "description": "NVForever Rebuilt New Vegas Game Engine in Rust",
+      "programmingLanguage": "Rust",
+      "stars": 551,
+      "forks": 118,
+      "starsInPeriod": 16,
+      "bestRank": 9,
+      "latestRank": 9,
+      "firstSeenAt": "2026-12-28T22:25:48Z",
+      "lastSeenAt": "2026-12-28T22:25:48Z",
       "appearances": 1
     }
   ]

@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust?since=weekly",
-  "observedAt": "2026-12-28T06:26:11Z",
+  "observedAt": "2026-12-28T22:25:51Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "programmingLanguage": "Rust",
-      "stars": 14993,
-      "forks": 1101,
+      "stars": 15144,
+      "forks": 1106,
       "starsInPeriod": 3474
     },
     {
@@ -24,29 +24,29 @@
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "programmingLanguage": "Rust",
-      "stars": 40441,
-      "forks": 1310,
+      "stars": 41701,
+      "forks": 1349,
       "starsInPeriod": 11111
     },
     {
       "rank": 3,
-      "fullName": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "programmingLanguage": "Rust",
-      "stars": 24187,
-      "forks": 2824,
-      "starsInPeriod": 1350
-    },
-    {
-      "rank": 4,
       "fullName": "pydantic/monty",
       "url": "https://github.com/pydantic/monty",
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "programmingLanguage": "Rust",
-      "stars": 10474,
-      "forks": 629,
+      "stars": 10490,
+      "forks": 631,
       "starsInPeriod": 1082
+    },
+    {
+      "rank": 4,
+      "fullName": "ZSeven-W/op-studio",
+      "url": "https://github.com/ZSeven-W/op-studio",
+      "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+      "programmingLanguage": "Rust",
+      "stars": 8125,
+      "forks": 701,
+      "starsInPeriod": 342
     },
     {
       "rank": 5,
@@ -54,59 +54,59 @@
       "url": "https://github.com/rust-lang/rust",
       "description": "Empowering everyone to build reliable and efficient software.",
       "programmingLanguage": "Rust",
-      "stars": 122308,
-      "forks": 16259,
+      "stars": 122391,
+      "forks": 16267,
       "starsInPeriod": 708
     },
     {
       "rank": 6,
+      "fullName": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "programmingLanguage": "Rust",
+      "stars": 24214,
+      "forks": 2830,
+      "starsInPeriod": 1350
+    },
+    {
+      "rank": 7,
       "fullName": "oven-sh/bun",
       "url": "https://github.com/oven-sh/bun",
       "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "programmingLanguage": "Rust",
-      "stars": 97600,
-      "forks": 5302,
+      "stars": 97624,
+      "forks": 5306,
       "starsInPeriod": 316
     },
     {
-      "rank": 7,
+      "rank": 8,
       "fullName": "nautechsystems/nautilus_trader",
       "url": "https://github.com/nautechsystems/nautilus_trader",
       "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
       "programmingLanguage": "Rust",
-      "stars": 32914,
-      "forks": 4595,
+      "stars": 32940,
+      "forks": 4597,
       "starsInPeriod": 425
     },
     {
-      "rank": 8,
-      "fullName": "anomalyco/opencode",
-      "url": "https://github.com/anomalyco/opencode",
-      "description": "The open source coding agent.",
-      "programmingLanguage": "Rust",
-      "stars": 236989,
-      "forks": 32837,
-      "starsInPeriod": 2324
-    },
-    {
       "rank": 9,
-      "fullName": "pnpm/pnpm",
-      "url": "https://github.com/pnpm/pnpm",
-      "description": "Fast, disk space efficient package manager",
+      "fullName": "anomalyco/rune",
+      "url": "https://github.com/anomalyco/rune",
+      "description": "Rune: Native UI framework",
       "programmingLanguage": "Rust",
-      "stars": 37388,
-      "forks": 2072,
-      "starsInPeriod": 102
+      "stars": 15208,
+      "forks": 713,
+      "starsInPeriod": 1740
     },
     {
       "rank": 10,
-      "fullName": "ruvnet/RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "fullName": "fabio-rovai/open-ontologies",
+      "url": "https://github.com/fabio-rovai/open-ontologies",
+      "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
       "programmingLanguage": "Rust",
-      "stars": 110629,
-      "forks": 14239,
-      "starsInPeriod": 2856
+      "stars": 3611,
+      "forks": 411,
+      "starsInPeriod": 233
     },
     {
       "rank": 11,
@@ -114,39 +114,39 @@
       "url": "https://github.com/thisnick/agent-wechat",
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "programmingLanguage": "Rust",
-      "stars": 2605,
-      "forks": 1235,
+      "stars": 3419,
+      "forks": 1548,
       "starsInPeriod": 1581
     },
     {
       "rank": 12,
+      "fullName": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "programmingLanguage": "Rust",
+      "stars": 110706,
+      "forks": 14253,
+      "starsInPeriod": 2856
+    },
+    {
+      "rank": 13,
       "fullName": "opengeos/RustGIS",
       "url": "https://github.com/opengeos/RustGIS",
       "description": "A fast, free and open-source GIS in pure Rust.",
       "programmingLanguage": "Rust",
-      "stars": 3743,
+      "stars": 3763,
       "forks": 579,
       "starsInPeriod": 349
     },
     {
-      "rank": 13,
-      "fullName": "DayuanJiang/PecoFence",
-      "url": "https://github.com/DayuanJiang/PecoFence",
-      "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
-      "programmingLanguage": "Rust",
-      "stars": 2255,
-      "forks": 142,
-      "starsInPeriod": 610
-    },
-    {
       "rank": 14,
-      "fullName": "ardia-browser/ardia",
-      "url": "https://github.com/ardia-browser/ardia",
-      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+      "fullName": "pnpm/pnpm",
+      "url": "https://github.com/pnpm/pnpm",
+      "description": "Fast, disk space efficient package manager",
       "programmingLanguage": "Rust",
-      "stars": 6234,
-      "forks": 783,
-      "starsInPeriod": 1200
+      "stars": 37397,
+      "forks": 2071,
+      "starsInPeriod": 102
     }
   ]
 }

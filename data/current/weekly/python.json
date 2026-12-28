@@ -4,29 +4,29 @@
   "period": "weekly",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python?since=weekly",
-  "observedAt": "2026-12-28T06:26:01Z",
+  "observedAt": "2026-12-28T22:25:42Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "google/GNM",
-      "url": "https://github.com/google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "programmingLanguage": "Python",
-      "stars": 10755,
-      "forks": 991,
-      "starsInPeriod": 6797
-    },
-    {
-      "rank": 2,
       "fullName": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "programmingLanguage": "Python",
-      "stars": 21601,
-      "forks": 2880,
+      "stars": 22571,
+      "forks": 2957,
       "starsInPeriod": 4365
+    },
+    {
+      "rank": 2,
+      "fullName": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "programmingLanguage": "Python",
+      "stars": 11016,
+      "forks": 1019,
+      "starsInPeriod": 6797
     },
     {
       "rank": 3,
@@ -34,29 +34,29 @@
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "programmingLanguage": "Python",
-      "stars": 14135,
-      "forks": 1318,
+      "stars": 14651,
+      "forks": 1372,
       "starsInPeriod": 7331
     },
     {
       "rank": 4,
-      "fullName": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "programmingLanguage": "Python",
-      "stars": 55525,
-      "forks": 7954,
-      "starsInPeriod": 2930
-    },
-    {
-      "rank": 5,
       "fullName": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "programmingLanguage": "Python",
-      "stars": 44378,
-      "forks": 6954,
+      "stars": 44593,
+      "forks": 6978,
       "starsInPeriod": 3217
+    },
+    {
+      "rank": 5,
+      "fullName": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "programmingLanguage": "Python",
+      "stars": 102928,
+      "forks": 14934,
+      "starsInPeriod": 2940
     },
     {
       "rank": 6,
@@ -64,49 +64,49 @@
       "url": "https://github.com/mlflow/mlflow",
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "programmingLanguage": "Python",
-      "stars": 30663,
-      "forks": 6872,
+      "stars": 30752,
+      "forks": 6874,
       "starsInPeriod": 1320
     },
     {
       "rank": 7,
-      "fullName": "hacksider/Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
+      "fullName": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "programmingLanguage": "Python",
-      "stars": 102729,
-      "forks": 14922,
-      "starsInPeriod": 2940
+      "stars": 10626,
+      "forks": 918,
+      "starsInPeriod": 1780
     },
     {
       "rank": 8,
-      "fullName": "NVIDIA/garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "description": "the LLM vulnerability scanner",
-      "programmingLanguage": "Python",
-      "stars": 13531,
-      "forks": 1973,
-      "starsInPeriod": 2921
-    },
-    {
-      "rank": 9,
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "programmingLanguage": "Python",
-      "stars": 174055,
-      "forks": 18052,
+      "stars": 174724,
+      "forks": 18098,
       "starsInPeriod": 7935
     },
     {
-      "rank": 10,
-      "fullName": "google-research/harness2",
-      "url": "https://github.com/google-research/harness2",
-      "description": null,
+      "rank": 9,
+      "fullName": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
       "programmingLanguage": "Python",
-      "stars": 33805,
-      "forks": 3311,
-      "starsInPeriod": 3131
+      "stars": 13626,
+      "forks": 1984,
+      "starsInPeriod": 2921
+    },
+    {
+      "rank": 10,
+      "fullName": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "programmingLanguage": "Python",
+      "stars": 88241,
+      "forks": 7158,
+      "starsInPeriod": 2303
     },
     {
       "rank": 11,
@@ -114,109 +114,89 @@
       "url": "https://github.com/pydantic/pydantic",
       "description": "Data validation using Python type hints",
       "programmingLanguage": "Python",
-      "stars": 30522,
-      "forks": 3443,
+      "stars": 30534,
+      "forks": 3447,
       "starsInPeriod": 557
     },
     {
       "rank": 12,
-      "fullName": "DenisSergeevitch/ex-ussr-kinship-research",
-      "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
-      "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
+      "fullName": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "programmingLanguage": "Python",
-      "stars": 3651,
-      "forks": 386,
-      "starsInPeriod": 438
+      "stars": 8871,
+      "forks": 1196,
+      "starsInPeriod": 1753
     },
     {
       "rank": 13,
-      "fullName": "pytorch/pytorch",
-      "url": "https://github.com/pytorch/pytorch",
-      "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+      "fullName": "lcy362/agnes-video-generator",
+      "url": "https://github.com/lcy362/agnes-video-generator",
+      "description": "Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.",
       "programmingLanguage": "Python",
-      "stars": 106483,
-      "forks": 30392,
-      "starsInPeriod": 354
+      "stars": 1492,
+      "forks": 491,
+      "starsInPeriod": 273
     },
     {
       "rank": 14,
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "programmingLanguage": "Python",
+      "stars": 28020,
+      "forks": 4920,
+      "starsInPeriod": 5381
+    },
+    {
+      "rank": 15,
+      "fullName": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "programmingLanguage": "Python",
+      "stars": 128546,
+      "forks": 11595,
+      "starsInPeriod": 5365
+    },
+    {
+      "rank": 16,
+      "fullName": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "programmingLanguage": "Python",
+      "stars": 8649,
+      "forks": 865,
+      "starsInPeriod": 553
+    },
+    {
+      "rank": 17,
       "fullName": "google/skills",
       "url": "https://github.com/google/skills",
       "description": "Agent Skills for Google products and technologies",
       "programmingLanguage": "Python",
-      "stars": 27861,
-      "forks": 2318,
+      "stars": 27906,
+      "forks": 2319,
       "starsInPeriod": 1472
     },
     {
-      "rank": 15,
-      "fullName": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "programmingLanguage": "Python",
-      "stars": 136698,
-      "forks": 15355,
-      "starsInPeriod": 5709
-    },
-    {
-      "rank": 16,
-      "fullName": "wagtail/wagtail",
-      "url": "https://github.com/wagtail/wagtail",
-      "description": "A Django content management system focused on flexibility and user experience",
-      "programmingLanguage": "Python",
-      "stars": 20992,
-      "forks": 4807,
-      "starsInPeriod": 151
-    },
-    {
-      "rank": 17,
-      "fullName": "wilsonfreitas/awesome-quant",
-      "url": "https://github.com/wilsonfreitas/awesome-quant",
-      "description": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
-      "programmingLanguage": "Python",
-      "stars": 31866,
-      "forks": 4723,
-      "starsInPeriod": 404
-    },
-    {
       "rank": 18,
-      "fullName": "0x0funky/agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "fullName": "pytorch/pytorch",
+      "url": "https://github.com/pytorch/pytorch",
+      "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "programmingLanguage": "Python",
-      "stars": 9518,
-      "forks": 854,
-      "starsInPeriod": 1780
+      "stars": 106528,
+      "forks": 30403,
+      "starsInPeriod": 354
     },
     {
       "rank": 19,
-      "fullName": "Wan-Video/Wan2.2",
-      "url": "https://github.com/Wan-Video/Wan2.2",
-      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "fullName": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": null,
       "programmingLanguage": "Python",
-      "stars": 21135,
-      "forks": 3044,
-      "starsInPeriod": 648
-    },
-    {
-      "rank": 20,
-      "fullName": "Anil-matcha/open-skydive",
-      "url": "https://github.com/Anil-matcha/open-skydive",
-      "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
-      "programmingLanguage": "Python",
-      "stars": 4982,
-      "forks": 786,
-      "starsInPeriod": 574
-    },
-    {
-      "rank": 21,
-      "fullName": "deepspeedai/DeepSpeed",
-      "url": "https://github.com/deepspeedai/DeepSpeed",
-      "description": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
-      "programmingLanguage": "Python",
-      "stars": 43527,
-      "forks": 5168,
-      "starsInPeriod": 74
+      "stars": 33908,
+      "forks": 3319,
+      "starsInPeriod": 3131
     }
   ]
 }
