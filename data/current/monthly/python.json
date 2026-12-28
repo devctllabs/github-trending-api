@@ -4,7 +4,7 @@
   "period": "monthly",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python?since=monthly",
-  "observedAt": "2026-12-27T22:14:48Z",
+  "observedAt": "2026-12-28T06:26:04Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "programmingLanguage": "Python",
-      "stars": 27442,
-      "forks": 2587,
-      "starsInPeriod": 8146
+      "stars": 27532,
+      "forks": 2596,
+      "starsInPeriod": 8307
     },
     {
       "rank": 2,
@@ -24,9 +24,9 @@
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "programmingLanguage": "Python",
-      "stars": 50104,
-      "forks": 11453,
-      "starsInPeriod": 6959
+      "stars": 50128,
+      "forks": 11461,
+      "starsInPeriod": 6906
     },
     {
       "rank": 3,
@@ -34,9 +34,9 @@
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "programmingLanguage": "Python",
-      "stars": 8404,
-      "forks": 826,
-      "starsInPeriod": 3548
+      "stars": 8469,
+      "forks": 831,
+      "starsInPeriod": 3641
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "programmingLanguage": "Python",
-      "stars": 88119,
-      "forks": 7830,
-      "starsInPeriod": 12685
+      "stars": 88209,
+      "forks": 7842,
+      "starsInPeriod": 12262
     },
     {
       "rank": 5,
@@ -54,9 +54,9 @@
       "url": "https://github.com/unslothai/unsloth",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "programmingLanguage": "Python",
-      "stars": 85456,
-      "forks": 8030,
-      "starsInPeriod": 5253
+      "stars": 85490,
+      "forks": 8032,
+      "starsInPeriod": 5318
     },
     {
       "rank": 6,
@@ -64,137 +64,147 @@
       "url": "https://github.com/jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "programmingLanguage": "Python",
-      "stars": 26418,
-      "forks": 2556,
-      "starsInPeriod": 2463
+      "stars": 26443,
+      "forks": 2555,
+      "starsInPeriod": 2458
     },
     {
       "rank": 7,
+      "fullName": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "programmingLanguage": "Python",
+      "stars": 55525,
+      "forks": 7954,
+      "starsInPeriod": 5057
+    },
+    {
+      "rank": 8,
       "fullName": "Wan-Video/Wan2.2",
       "url": "https://github.com/Wan-Video/Wan2.2",
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "programmingLanguage": "Python",
-      "stars": 21053,
-      "forks": 3039,
-      "starsInPeriod": 2001
+      "stars": 21135,
+      "forks": 3044,
+      "starsInPeriod": 2057
     },
     {
-      "rank": 8,
+      "rank": 9,
       "fullName": "zhouxiaoka/autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "programmingLanguage": "Python",
-      "stars": 25409,
-      "forks": 3117,
-      "starsInPeriod": 8704
+      "stars": 25437,
+      "forks": 3119,
+      "starsInPeriod": 8136
     },
     {
-      "rank": 9,
+      "rank": 10,
       "fullName": "commaai/openpilot",
       "url": "https://github.com/commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "programmingLanguage": "Python",
-      "stars": 66866,
-      "forks": 11737,
-      "starsInPeriod": 2720
+      "stars": 66885,
+      "forks": 11739,
+      "starsInPeriod": 2723
     },
     {
-      "rank": 10,
+      "rank": 11,
       "fullName": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "programmingLanguage": "Python",
-      "stars": 212810,
-      "forks": 24821,
-      "starsInPeriod": 12154
+      "stars": 212897,
+      "forks": 24836,
+      "starsInPeriod": 11991
     },
     {
-      "rank": 11,
+      "rank": 12,
       "fullName": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "programmingLanguage": "Python",
-      "stars": 41186,
-      "forks": 3557,
-      "starsInPeriod": 17677
+      "stars": 41211,
+      "forks": 3560,
+      "starsInPeriod": 15926
     },
     {
-      "rank": 12,
+      "rank": 13,
       "fullName": "KKKKhazix/khazix-skills",
       "url": "https://github.com/KKKKhazix/khazix-skills",
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "programmingLanguage": "Python",
-      "stars": 24835,
+      "stars": 24859,
       "forks": 2552,
-      "starsInPeriod": 2236
+      "starsInPeriod": 2312
     },
     {
-      "rank": 13,
+      "rank": 14,
       "fullName": "ahujasid/mcp-for-blender",
       "url": "https://github.com/ahujasid/mcp-for-blender",
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
       "programmingLanguage": "Python",
-      "stars": 41896,
-      "forks": 3967,
-      "starsInPeriod": 5804
+      "stars": 41964,
+      "forks": 3970,
+      "starsInPeriod": 5997
     },
     {
-      "rank": 14,
+      "rank": 15,
       "fullName": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "programmingLanguage": "Python",
-      "stars": 276672,
-      "forks": 63578,
-      "starsInPeriod": 11446
+      "stars": 276746,
+      "forks": 63616,
+      "starsInPeriod": 11407
     },
     {
-      "rank": 15,
+      "rank": 16,
       "fullName": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "programmingLanguage": "Python",
-      "stars": 44278,
-      "forks": 6942,
-      "starsInPeriod": 5099
+      "stars": 44378,
+      "forks": 6954,
+      "starsInPeriod": 5355
     },
     {
-      "rank": 16,
+      "rank": 17,
       "fullName": "ethanplusai/sellbird",
       "url": "https://github.com/ethanplusai/sellbird",
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "programmingLanguage": "Python",
-      "stars": 12945,
-      "forks": 2554,
-      "starsInPeriod": 5469
-    },
-    {
-      "rank": 17,
-      "fullName": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "programmingLanguage": "Python",
-      "stars": 20929,
-      "forks": 2828,
-      "starsInPeriod": 5181
+      "stars": 12984,
+      "forks": 2563,
+      "starsInPeriod": 5513
     },
     {
       "rank": 18,
+      "fullName": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "programmingLanguage": "Python",
+      "stars": 21601,
+      "forks": 2880,
+      "starsInPeriod": 5619
+    },
+    {
+      "rank": 19,
       "fullName": "bradautomates/claude-video",
       "url": "https://github.com/bradautomates/claude-video",
       "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
       "programmingLanguage": "Python",
-      "stars": 24542,
-      "forks": 2751,
-      "starsInPeriod": 2657
+      "stars": 24556,
+      "forks": 2753,
+      "starsInPeriod": 2622
     },
     {
-      "rank": 19,
+      "rank": 20,
       "fullName": "MervinPraison/PraisonAI",
       "url": "https://github.com/MervinPraison/PraisonAI",
       "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.",
       "programmingLanguage": "Python",
-      "stars": 10635,
+      "stars": 10637,
       "forks": 1770,
       "starsInPeriod": 1280
     }
