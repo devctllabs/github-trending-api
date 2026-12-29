@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust?since=weekly",
-  "observedAt": "2026-12-29T07:03:10Z",
+  "observedAt": "2026-12-29T19:56:27Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,109 +14,109 @@
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "programmingLanguage": "Rust",
-      "stars": 15219,
-      "forks": 1108,
+      "stars": 15322,
+      "forks": 1114,
       "starsInPeriod": 2923
     },
     {
       "rank": 2,
-      "fullName": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "programmingLanguage": "Rust",
-      "stars": 42431,
-      "forks": 1365,
-      "starsInPeriod": 10904
-    },
-    {
-      "rank": 3,
       "fullName": "pydantic/monty",
       "url": "https://github.com/pydantic/monty",
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "programmingLanguage": "Rust",
-      "stars": 10495,
-      "forks": 631,
+      "stars": 10504,
+      "forks": 633,
       "starsInPeriod": 1132
     },
     {
-      "rank": 4,
-      "fullName": "ZSeven-W/op-studio",
-      "url": "https://github.com/ZSeven-W/op-studio",
-      "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+      "rank": 3,
+      "fullName": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "programmingLanguage": "Rust",
-      "stars": 8138,
-      "forks": 701,
-      "starsInPeriod": 335
+      "stars": 43479,
+      "forks": 1390,
+      "starsInPeriod": 10904
     },
     {
-      "rank": 5,
+      "rank": 4,
       "fullName": "rust-lang/rust",
       "url": "https://github.com/rust-lang/rust",
       "description": "Empowering everyone to build reliable and efficient software.",
       "programmingLanguage": "Rust",
-      "stars": 122416,
-      "forks": 16274,
+      "stars": 122455,
+      "forks": 16272,
       "starsInPeriod": 717
     },
     {
-      "rank": 6,
-      "fullName": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "programmingLanguage": "Rust",
-      "stars": 24237,
-      "forks": 2834,
-      "starsInPeriod": 935
-    },
-    {
-      "rank": 7,
-      "fullName": "oven-sh/bun",
-      "url": "https://github.com/oven-sh/bun",
-      "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
-      "programmingLanguage": "Rust",
-      "stars": 97639,
-      "forks": 5307,
-      "starsInPeriod": 289
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "fullName": "nautechsystems/nautilus_trader",
       "url": "https://github.com/nautechsystems/nautilus_trader",
       "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
       "programmingLanguage": "Rust",
-      "stars": 32949,
-      "forks": 4599,
+      "stars": 32968,
+      "forks": 4601,
       "starsInPeriod": 426
     },
     {
-      "rank": 9,
-      "fullName": "anomalyco/rune",
-      "url": "https://github.com/anomalyco/rune",
-      "description": "Rune: Native UI framework",
-      "programmingLanguage": "Rust",
-      "stars": 15258,
-      "forks": 720,
-      "starsInPeriod": 1708
-    },
-    {
-      "rank": 10,
-      "fullName": "fabio-rovai/open-ontologies",
-      "url": "https://github.com/fabio-rovai/open-ontologies",
-      "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
-      "programmingLanguage": "Rust",
-      "stars": 3614,
-      "forks": 411,
-      "starsInPeriod": 205
-    },
-    {
-      "rank": 11,
+      "rank": 6,
       "fullName": "thisnick/agent-wechat",
       "url": "https://github.com/thisnick/agent-wechat",
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "programmingLanguage": "Rust",
-      "stars": 4288,
-      "forks": 1846,
+      "stars": 5049,
+      "forks": 2100,
       "starsInPeriod": 2478
+    },
+    {
+      "rank": 7,
+      "fullName": "qarmin/czkawka",
+      "url": "https://github.com/qarmin/czkawka",
+      "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
+      "programmingLanguage": "Rust",
+      "stars": 36818,
+      "forks": 1343,
+      "starsInPeriod": 367
+    },
+    {
+      "rank": 8,
+      "fullName": "NVIDIA/cuda-rust",
+      "url": "https://github.com/NVIDIA/cuda-rust",
+      "description": "NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.",
+      "programmingLanguage": "Rust",
+      "stars": 4495,
+      "forks": 437,
+      "starsInPeriod": 152
+    },
+    {
+      "rank": 9,
+      "fullName": "opengeos/RustGIS",
+      "url": "https://github.com/opengeos/RustGIS",
+      "description": "A fast, free and open-source GIS in pure Rust.",
+      "programmingLanguage": "Rust",
+      "stars": 3795,
+      "forks": 580,
+      "starsInPeriod": 371
+    },
+    {
+      "rank": 10,
+      "fullName": "pnpm/pnpm",
+      "url": "https://github.com/pnpm/pnpm",
+      "description": "Fast, disk space efficient package manager",
+      "programmingLanguage": "Rust",
+      "stars": 37391,
+      "forks": 2072,
+      "starsInPeriod": 109
+    },
+    {
+      "rank": 11,
+      "fullName": "anomalyco/rune",
+      "url": "https://github.com/anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "programmingLanguage": "Rust",
+      "stars": 15321,
+      "forks": 730,
+      "starsInPeriod": 1708
     },
     {
       "rank": 12,
@@ -124,29 +124,39 @@
       "url": "https://github.com/ruvnet/RuView",
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "programmingLanguage": "Rust",
-      "stars": 110745,
-      "forks": 14253,
+      "stars": 110801,
+      "forks": 14260,
       "starsInPeriod": 2819
     },
     {
       "rank": 13,
-      "fullName": "opengeos/RustGIS",
-      "url": "https://github.com/opengeos/RustGIS",
-      "description": "A fast, free and open-source GIS in pure Rust.",
+      "fullName": "oven-sh/bun",
+      "url": "https://github.com/oven-sh/bun",
+      "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "programmingLanguage": "Rust",
-      "stars": 3773,
-      "forks": 580,
-      "starsInPeriod": 371
+      "stars": 97648,
+      "forks": 5303,
+      "starsInPeriod": 289
     },
     {
       "rank": 14,
-      "fullName": "pnpm/pnpm",
-      "url": "https://github.com/pnpm/pnpm",
-      "description": "Fast, disk space efficient package manager",
+      "fullName": "influxdata/influxdb",
+      "url": "https://github.com/influxdata/influxdb",
+      "description": "Scalable datastore for metrics, events, and real-time analytics",
       "programmingLanguage": "Rust",
-      "stars": 37400,
-      "forks": 2072,
-      "starsInPeriod": 109
+      "stars": 31918,
+      "forks": 3779,
+      "starsInPeriod": 38
+    },
+    {
+      "rank": 15,
+      "fullName": "servo/servo",
+      "url": "https://github.com/servo/servo",
+      "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
+      "programmingLanguage": "Rust",
+      "stars": 39259,
+      "forks": 4021,
+      "starsInPeriod": 192
     }
   ]
 }

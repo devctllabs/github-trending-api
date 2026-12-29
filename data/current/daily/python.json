@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "python",
   "sourceUrl": "https://github.com/trending/python",
-  "observedAt": "2026-12-29T07:02:58Z",
+  "observedAt": "2026-12-29T19:56:14Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,149 +14,149 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "programmingLanguage": "Python",
-      "stars": 11486,
-      "forks": 959,
-      "starsInPeriod": 1492
+      "stars": 12774,
+      "forks": 1058,
+      "starsInPeriod": 2028
     },
     {
       "rank": 2,
-      "fullName": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "programmingLanguage": "Python",
-      "stars": 23013,
-      "forks": 2993,
-      "starsInPeriod": 1853
-    },
-    {
-      "rank": 3,
       "fullName": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "programmingLanguage": "Python",
-      "stars": 28791,
-      "forks": 5066,
-      "starsInPeriod": 1546
+      "stars": 30031,
+      "forks": 5290,
+      "starsInPeriod": 2514
+    },
+    {
+      "rank": 3,
+      "fullName": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "programmingLanguage": "Python",
+      "stars": 23625,
+      "forks": 3058,
+      "starsInPeriod": 1223
     },
     {
       "rank": 4,
-      "fullName": "NVIDIA/warp",
-      "url": "https://github.com/NVIDIA/warp",
-      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "programmingLanguage": "Python",
-      "stars": 8834,
-      "forks": 875,
-      "starsInPeriod": 680
-    },
-    {
-      "rank": 5,
-      "fullName": "yushui2022/Moltskin-Browser",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "programmingLanguage": "Python",
-      "stars": 1875,
-      "forks": 296,
-      "starsInPeriod": 532
-    },
-    {
-      "rank": 6,
       "fullName": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "programmingLanguage": "Python",
-      "stars": 129160,
-      "forks": 11632,
-      "starsInPeriod": 2232
+      "stars": 130060,
+      "forks": 11680,
+      "starsInPeriod": 1682
+    },
+    {
+      "rank": 5,
+      "fullName": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "programmingLanguage": "Python",
+      "stars": 277392,
+      "forks": 63804,
+      "starsInPeriod": 365
+    },
+    {
+      "rank": 6,
+      "fullName": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "programmingLanguage": "Python",
+      "stars": 87442,
+      "forks": 12521,
+      "starsInPeriod": 448
     },
     {
       "rank": 7,
-      "fullName": "opendatalab/MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "fullName": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "programmingLanguage": "Python",
-      "stars": 88647,
-      "forks": 7176,
-      "starsInPeriod": 1071
+      "stars": 82736,
+      "forks": 12776,
+      "starsInPeriod": 219
     },
     {
       "rank": 8,
-      "fullName": "sergebulaev/linkedin-skills",
-      "url": "https://github.com/sergebulaev/linkedin-skills",
-      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "programmingLanguage": "Python",
-      "stars": 9153,
-      "forks": 1206,
-      "starsInPeriod": 910
-    },
-    {
-      "rank": 9,
-      "fullName": "Jakeschincariol/youtube-agent-skill",
-      "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
-      "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
-      "programmingLanguage": "Python",
-      "stars": 12330,
-      "forks": 3185,
-      "starsInPeriod": 259
-    },
-    {
-      "rank": 10,
-      "fullName": "goldmansachs/gs-quant",
-      "url": "https://github.com/goldmansachs/gs-quant",
-      "description": "Python toolkit for quantitative finance",
-      "programmingLanguage": "Python",
-      "stars": 15266,
-      "forks": 2164,
-      "starsInPeriod": 52
-    },
-    {
-      "rank": 11,
-      "fullName": "SimplifyJobs/Summer2027-Internships",
-      "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "description": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
-      "programmingLanguage": "Python",
-      "stars": 48917,
-      "forks": 3274,
-      "starsInPeriod": 99
-    },
-    {
-      "rank": 12,
-      "fullName": "DenisSergeevitch/ex-ussr-kinship-research",
-      "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
-      "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
-      "programmingLanguage": "Python",
-      "stars": 3743,
-      "forks": 393,
-      "starsInPeriod": 126
-    },
-    {
-      "rank": 13,
-      "fullName": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "programmingLanguage": "Python",
-      "stars": 14892,
-      "forks": 1401,
-      "starsInPeriod": 843
-    },
-    {
-      "rank": 14,
       "fullName": "OpenBMB/VoxCPM",
       "url": "https://github.com/OpenBMB/VoxCPM",
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "programmingLanguage": "Python",
-      "stars": 45691,
-      "forks": 5199,
-      "starsInPeriod": 345
+      "stars": 46086,
+      "forks": 5228,
+      "starsInPeriod": 861
+    },
+    {
+      "rank": 9,
+      "fullName": "google/langextract",
+      "url": "https://github.com/google/langextract",
+      "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
+      "programmingLanguage": "Python",
+      "stars": 40107,
+      "forks": 2845,
+      "starsInPeriod": 122
+    },
+    {
+      "rank": 10,
+      "fullName": "usestrix/strix",
+      "url": "https://github.com/usestrix/strix",
+      "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+      "programmingLanguage": "Python",
+      "stars": 83225,
+      "forks": 9861,
+      "starsInPeriod": 268
+    },
+    {
+      "rank": 11,
+      "fullName": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "programmingLanguage": "Python",
+      "stars": 2075,
+      "forks": 315,
+      "starsInPeriod": 500
+    },
+    {
+      "rank": 12,
+      "fullName": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "programmingLanguage": "Python",
+      "stars": 88999,
+      "forks": 7191,
+      "starsInPeriod": 1150
+    },
+    {
+      "rank": 13,
+      "fullName": "ComposioHQ/awesome-claude-skills",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+      "programmingLanguage": "Python",
+      "stars": 82459,
+      "forks": 10642,
+      "starsInPeriod": 71
+    },
+    {
+      "rank": 14,
+      "fullName": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "programmingLanguage": "Python",
+      "stars": 17276,
+      "forks": 3494,
+      "starsInPeriod": 172
     },
     {
       "rank": 15,
-      "fullName": "openai/whisper",
-      "url": "https://github.com/openai/whisper",
-      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "fullName": "MatthewPDingle/GTOpen",
+      "url": "https://github.com/MatthewPDingle/GTOpen",
+      "description": "GTOpen — open-source GTO poker solver: heads-up postflop CFR (CPU/CUDA), multiway Preflop Lab with limps & any sizings, player profiling & max-exploitation. Rust + zero-install web UI.",
       "programmingLanguage": "Python",
-      "stars": 116734,
-      "forks": 14175,
-      "starsInPeriod": 683
+      "stars": 242,
+      "forks": 73,
+      "starsInPeriod": 25
     }
   ]
 }

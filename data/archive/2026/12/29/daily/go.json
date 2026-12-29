@@ -5,7 +5,7 @@
   "period": "daily",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go",
-  "updatedAt": "2026-12-29T07:03:17Z",
+  "updatedAt": "2026-12-29T19:56:34Z",
   "latestStatus": "complete",
   "latestIssues": [],
   "items": [
@@ -14,13 +14,27 @@
       "url": "https://github.com/meshery/meshery",
       "description": "Meshery, the cloud native manager",
       "programmingLanguage": "Go",
-      "stars": 12749,
-      "forks": 4701,
-      "starsInPeriod": 15,
+      "stars": 12776,
+      "forks": 4710,
+      "starsInPeriod": 45,
+      "bestRank": 1,
+      "latestRank": 9,
+      "firstSeenAt": "2026-12-29T07:03:17Z",
+      "lastSeenAt": "2026-12-29T19:56:34Z",
+      "appearances": 2
+    },
+    {
+      "fullName": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "programmingLanguage": "Go",
+      "stars": 96575,
+      "forks": 11846,
+      "starsInPeriod": 273,
       "bestRank": 1,
       "latestRank": 1,
-      "firstSeenAt": "2026-12-29T07:03:17Z",
-      "lastSeenAt": "2026-12-29T07:03:17Z",
+      "firstSeenAt": "2026-12-29T19:56:34Z",
+      "lastSeenAt": "2026-12-29T19:56:34Z",
       "appearances": 1
     },
     {
@@ -38,6 +52,20 @@
       "appearances": 1
     },
     {
+      "fullName": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "programmingLanguage": "Go",
+      "stars": 57962,
+      "forks": 20780,
+      "starsInPeriod": 1653,
+      "bestRank": 2,
+      "latestRank": 2,
+      "firstSeenAt": "2026-12-29T07:03:17Z",
+      "lastSeenAt": "2026-12-29T19:56:34Z",
+      "appearances": 2
+    },
+    {
       "fullName": "danielmiessler/Fabric",
       "url": "https://github.com/danielmiessler/Fabric",
       "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
@@ -49,6 +77,20 @@
       "latestRank": 3,
       "firstSeenAt": "2026-12-29T07:03:17Z",
       "lastSeenAt": "2026-12-29T07:03:17Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "TencentCloud/CubeSandbox",
+      "url": "https://github.com/TencentCloud/CubeSandbox",
+      "description": "Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.",
+      "programmingLanguage": "Go",
+      "stars": 13773,
+      "forks": 1292,
+      "starsInPeriod": 12,
+      "bestRank": 3,
+      "latestRank": 3,
+      "firstSeenAt": "2026-12-29T19:56:34Z",
+      "lastSeenAt": "2026-12-29T19:56:34Z",
       "appearances": 1
     },
     {
@@ -66,17 +108,31 @@
       "appearances": 1
     },
     {
-      "fullName": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "fullName": "vxcontrol/pentagi",
+      "url": "https://github.com/vxcontrol/pentagi",
+      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
       "programmingLanguage": "Go",
-      "stars": 56879,
-      "forks": 20378,
-      "starsInPeriod": 1411,
+      "stars": 37214,
+      "forks": 6225,
+      "starsInPeriod": 107,
+      "bestRank": 4,
+      "latestRank": 4,
+      "firstSeenAt": "2026-12-29T19:56:34Z",
+      "lastSeenAt": "2026-12-29T19:56:34Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "RuoJi6/ARTEX",
+      "url": "https://github.com/RuoJi6/ARTEX",
+      "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
+      "programmingLanguage": "Go",
+      "stars": 4556,
+      "forks": 2618,
+      "starsInPeriod": 64,
       "bestRank": 5,
       "latestRank": 5,
-      "firstSeenAt": "2026-12-29T07:03:17Z",
-      "lastSeenAt": "2026-12-29T07:03:17Z",
+      "firstSeenAt": "2026-12-29T19:56:34Z",
+      "lastSeenAt": "2026-12-29T19:56:34Z",
       "appearances": 1
     },
     {
@@ -94,6 +150,20 @@
       "appearances": 1
     },
     {
+      "fullName": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "programmingLanguage": "Go",
+      "stars": 5991,
+      "forks": 568,
+      "starsInPeriod": 170,
+      "bestRank": 6,
+      "latestRank": 6,
+      "firstSeenAt": "2026-12-29T19:56:34Z",
+      "lastSeenAt": "2026-12-29T19:56:34Z",
+      "appearances": 1
+    },
+    {
       "fullName": "zzet/gortex",
       "url": "https://github.com/zzet/gortex",
       "description": "Fast code graph and code intelligence with real-time updates. Connect code, infrastructure, docs across multiple repositories and worktrees. One local daemon serves Claude Code, Codex, Cursor, and 18 more agents at once: exact source, callers and blast radius in one call. 258 languages. MCP + CLI. 100% local.",
@@ -108,6 +178,20 @@
       "appearances": 1
     },
     {
+      "fullName": "sqlc-dev/sqlc",
+      "url": "https://github.com/sqlc-dev/sqlc",
+      "description": "Generate type-safe code from SQL",
+      "programmingLanguage": "Go",
+      "stars": 18697,
+      "forks": 1166,
+      "starsInPeriod": 4,
+      "bestRank": 7,
+      "latestRank": 7,
+      "firstSeenAt": "2026-12-29T19:56:34Z",
+      "lastSeenAt": "2026-12-29T19:56:34Z",
+      "appearances": 1
+    },
+    {
       "fullName": "strelov1/freehire",
       "url": "https://github.com/strelov1/freehire",
       "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
@@ -119,6 +203,20 @@
       "latestRank": 8,
       "firstSeenAt": "2026-12-29T07:03:17Z",
       "lastSeenAt": "2026-12-29T07:03:17Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "runkids/skillshare",
+      "url": "https://github.com/runkids/skillshare",
+      "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
+      "programmingLanguage": "Go",
+      "stars": 3901,
+      "forks": 291,
+      "starsInPeriod": 9,
+      "bestRank": 8,
+      "latestRank": 8,
+      "firstSeenAt": "2026-12-29T19:56:34Z",
+      "lastSeenAt": "2026-12-29T19:56:34Z",
       "appearances": 1
     },
     {
@@ -150,6 +248,20 @@
       "appearances": 1
     },
     {
+      "fullName": "binwiederhier/ntfy",
+      "url": "https://github.com/binwiederhier/ntfy",
+      "description": "Send push notifications to your phone or desktop using PUT/POST",
+      "programmingLanguage": "Go",
+      "stars": 36431,
+      "forks": 1852,
+      "starsInPeriod": 34,
+      "bestRank": 10,
+      "latestRank": 10,
+      "firstSeenAt": "2026-12-29T19:56:34Z",
+      "lastSeenAt": "2026-12-29T19:56:34Z",
+      "appearances": 1
+    },
+    {
       "fullName": "charmbracelet/vhs",
       "url": "https://github.com/charmbracelet/vhs",
       "description": "Your CLI home video recorder 📼",
@@ -161,6 +273,20 @@
       "latestRank": 11,
       "firstSeenAt": "2026-12-29T07:03:17Z",
       "lastSeenAt": "2026-12-29T07:03:17Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "jesseduffield/lazygit",
+      "url": "https://github.com/jesseduffield/lazygit",
+      "description": "simple terminal UI for git commands",
+      "programmingLanguage": "Go",
+      "stars": 84808,
+      "forks": 3263,
+      "starsInPeriod": 36,
+      "bestRank": 11,
+      "latestRank": 11,
+      "firstSeenAt": "2026-12-29T19:56:34Z",
+      "lastSeenAt": "2026-12-29T19:56:34Z",
       "appearances": 1
     },
     {
@@ -178,6 +304,20 @@
       "appearances": 1
     },
     {
+      "fullName": "Tencent/WeKnora",
+      "url": "https://github.com/Tencent/WeKnora",
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "programmingLanguage": "Go",
+      "stars": 40244,
+      "forks": 5808,
+      "starsInPeriod": 56,
+      "bestRank": 12,
+      "latestRank": 12,
+      "firstSeenAt": "2026-12-29T19:56:34Z",
+      "lastSeenAt": "2026-12-29T19:56:34Z",
+      "appearances": 1
+    },
+    {
       "fullName": "zts212653/clowder-ai",
       "url": "https://github.com/zts212653/clowder-ai",
       "description": "Build AI teams, not just agents. Hard rails, soft power, shared mission.",
@@ -189,6 +329,20 @@
       "latestRank": 13,
       "firstSeenAt": "2026-12-29T07:03:17Z",
       "lastSeenAt": "2026-12-29T07:03:17Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "gastownhall/beads",
+      "url": "https://github.com/gastownhall/beads",
+      "description": "Beads - A memory upgrade for your coding agent",
+      "programmingLanguage": "Go",
+      "stars": 29945,
+      "forks": 2022,
+      "starsInPeriod": 33,
+      "bestRank": 13,
+      "latestRank": 13,
+      "firstSeenAt": "2026-12-29T19:56:34Z",
+      "lastSeenAt": "2026-12-29T19:56:34Z",
       "appearances": 1
     },
     {
@@ -206,6 +360,20 @@
       "appearances": 1
     },
     {
+      "fullName": "projectdiscovery/nuclei",
+      "url": "https://github.com/projectdiscovery/nuclei",
+      "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
+      "programmingLanguage": "Go",
+      "stars": 34116,
+      "forks": 4126,
+      "starsInPeriod": 35,
+      "bestRank": 14,
+      "latestRank": 14,
+      "firstSeenAt": "2026-12-29T19:56:34Z",
+      "lastSeenAt": "2026-12-29T19:56:34Z",
+      "appearances": 1
+    },
+    {
       "fullName": "oapi-codegen/oapi-codegen",
       "url": "https://github.com/oapi-codegen/oapi-codegen",
       "description": "Generate Go client and server boilerplate from OpenAPI 3 specifications",
@@ -220,6 +388,20 @@
       "appearances": 1
     },
     {
+      "fullName": "netbirdio/netbird",
+      "url": "https://github.com/netbirdio/netbird",
+      "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
+      "programmingLanguage": "Go",
+      "stars": 32328,
+      "forks": 1992,
+      "starsInPeriod": 42,
+      "bestRank": 15,
+      "latestRank": 15,
+      "firstSeenAt": "2026-12-29T19:56:34Z",
+      "lastSeenAt": "2026-12-29T19:56:34Z",
+      "appearances": 1
+    },
+    {
       "fullName": "gotenberg/gotenberg",
       "url": "https://github.com/gotenberg/gotenberg",
       "description": "A Docker-based API for PDF: convert documents, HTML and web pages, then merge, sign and archive.",
@@ -231,6 +413,34 @@
       "latestRank": 16,
       "firstSeenAt": "2026-12-29T07:03:17Z",
       "lastSeenAt": "2026-12-29T07:03:17Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "egoist/mygo",
+      "url": "https://github.com/egoist/mygo",
+      "description": "Develop desktop apps with native UI or web frontend in Go",
+      "programmingLanguage": "Go",
+      "stars": 9080,
+      "forks": 685,
+      "starsInPeriod": 72,
+      "bestRank": 16,
+      "latestRank": 16,
+      "firstSeenAt": "2026-12-29T19:56:34Z",
+      "lastSeenAt": "2026-12-29T19:56:34Z",
+      "appearances": 1
+    },
+    {
+      "fullName": "chu0119/Pojun",
+      "url": "https://github.com/chu0119/Pojun",
+      "description": "AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版",
+      "programmingLanguage": "Go",
+      "stars": 1016,
+      "forks": 555,
+      "starsInPeriod": 11,
+      "bestRank": 17,
+      "latestRank": 17,
+      "firstSeenAt": "2026-12-29T19:56:34Z",
+      "lastSeenAt": "2026-12-29T19:56:34Z",
       "appearances": 1
     }
   ]
