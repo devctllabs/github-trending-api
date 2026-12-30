@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go?since=weekly",
-  "observedAt": "2026-12-29T19:56:37Z",
+  "observedAt": "2026-12-30T06:21:12Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "programmingLanguage": "Go",
-      "stars": 62332,
-      "forks": 4848,
-      "starsInPeriod": 2562
+      "stars": 62348,
+      "forks": 4851,
+      "starsInPeriod": 2568
     },
     {
       "rank": 2,
@@ -24,9 +24,9 @@
       "url": "https://github.com/kubernetes/kubernetes",
       "description": "Production-Grade Container Scheduling and Management",
       "programmingLanguage": "Go",
-      "stars": 128008,
-      "forks": 44653,
-      "starsInPeriod": 329
+      "stars": 128016,
+      "forks": 44652,
+      "starsInPeriod": 323
     },
     {
       "rank": 3,
@@ -34,9 +34,9 @@
       "url": "https://github.com/HuskerMinion/techo5",
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "programmingLanguage": "Go",
-      "stars": 2474,
-      "forks": 281,
-      "starsInPeriod": 800
+      "stars": 2496,
+      "forks": 286,
+      "starsInPeriod": 584
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
       "url": "https://github.com/armanlife/arman-vpn-client",
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "programmingLanguage": "Go",
-      "stars": 3114,
+      "stars": 3131,
       "forks": 179,
-      "starsInPeriod": 1428
+      "starsInPeriod": 1436
     },
     {
       "rank": 5,
@@ -54,9 +54,9 @@
       "url": "https://github.com/gin-gonic/gin",
       "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
       "programmingLanguage": "Go",
-      "stars": 89886,
+      "stars": 89891,
       "forks": 8915,
-      "starsInPeriod": 142
+      "starsInPeriod": 118
     },
     {
       "rank": 6,
@@ -64,9 +64,9 @@
       "url": "https://github.com/gohugoio/hugo",
       "description": "The world’s fastest framework for building websites.",
       "programmingLanguage": "Go",
-      "stars": 91105,
-      "forks": 8498,
-      "starsInPeriod": 328
+      "stars": 91109,
+      "forks": 8497,
+      "starsInPeriod": 310
     },
     {
       "rank": 7,
@@ -74,9 +74,9 @@
       "url": "https://github.com/go-gitea/gitea",
       "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
       "programmingLanguage": "Go",
-      "stars": 59912,
-      "forks": 7600,
-      "starsInPeriod": 165
+      "stars": 59925,
+      "forks": 7603,
+      "starsInPeriod": 161
     },
     {
       "rank": 8,
@@ -84,9 +84,9 @@
       "url": "https://github.com/pingcap/tidb",
       "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.",
       "programmingLanguage": "Go",
-      "stars": 40899,
-      "forks": 6372,
-      "starsInPeriod": 66
+      "stars": 40903,
+      "forks": 6370,
+      "starsInPeriod": 42
     },
     {
       "rank": 9,
@@ -94,9 +94,9 @@
       "url": "https://github.com/margbug01/OpenBar",
       "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
       "programmingLanguage": "Go",
-      "stars": 1239,
-      "forks": 228,
-      "starsInPeriod": 576
+      "stars": 1253,
+      "forks": 233,
+      "starsInPeriod": 620
     },
     {
       "rank": 10,
@@ -104,9 +104,9 @@
       "url": "https://github.com/hashicorp/terraform",
       "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
       "programmingLanguage": "Go",
-      "stars": 50670,
-      "forks": 10607,
-      "starsInPeriod": 166
+      "stars": 50678,
+      "forks": 10608,
+      "starsInPeriod": 137
     },
     {
       "rank": 11,
@@ -114,9 +114,9 @@
       "url": "https://github.com/etcd-io/etcd",
       "description": "Distributed reliable key-value store for the most critical data of a distributed system",
       "programmingLanguage": "Go",
-      "stars": 52898,
-      "forks": 10716,
-      "starsInPeriod": 119
+      "stars": 52905,
+      "forks": 10715,
+      "starsInPeriod": 91
     },
     {
       "rank": 12,
@@ -124,9 +124,9 @@
       "url": "https://github.com/cockroachdb/cockroach",
       "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
       "programmingLanguage": "Go",
-      "stars": 32753,
-      "forks": 4207,
-      "starsInPeriod": 70
+      "stars": 32754,
+      "forks": 4206,
+      "starsInPeriod": 34
     },
     {
       "rank": 13,
@@ -134,9 +134,9 @@
       "url": "https://github.com/golang/go",
       "description": "The Go programming language",
       "programmingLanguage": "Go",
-      "stars": 138725,
-      "forks": 19617,
-      "starsInPeriod": 488
+      "stars": 138724,
+      "forks": 19619,
+      "starsInPeriod": 471
     },
     {
       "rank": 14,
@@ -144,9 +144,9 @@
       "url": "https://github.com/misakano7545/workbuddy2api-panel",
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "programmingLanguage": "Go",
-      "stars": 2511,
-      "forks": 608,
-      "starsInPeriod": 314
+      "stars": 2522,
+      "forks": 610,
+      "starsInPeriod": 318
     },
     {
       "rank": 15,
@@ -154,9 +154,9 @@
       "url": "https://github.com/jaegertracing/jaeger",
       "description": "CNCF Jaeger, a Distributed Tracing Platform",
       "programmingLanguage": "Go",
-      "stars": 23586,
-      "forks": 3437,
-      "starsInPeriod": 70
+      "stars": 23584,
+      "forks": 3438,
+      "starsInPeriod": 31
     },
     {
       "rank": 16,
@@ -166,7 +166,7 @@
       "programmingLanguage": "Go",
       "stars": 40066,
       "forks": 4283,
-      "starsInPeriod": 29
+      "starsInPeriod": 20
     },
     {
       "rank": 17,
@@ -175,8 +175,8 @@
       "description": "An extremely fast bundler for the web",
       "programmingLanguage": "Go",
       "stars": 40411,
-      "forks": 1448,
-      "starsInPeriod": 153
+      "forks": 1447,
+      "starsInPeriod": 126
     },
     {
       "rank": 18,
@@ -184,9 +184,9 @@
       "url": "https://github.com/podman-container-tools/podman",
       "description": "Podman: A tool for managing OCI containers and pods.",
       "programmingLanguage": "Go",
-      "stars": 33637,
+      "stars": 33638,
       "forks": 3548,
-      "starsInPeriod": 102
+      "starsInPeriod": 74
     },
     {
       "rank": 19,
@@ -194,9 +194,9 @@
       "url": "https://github.com/rancher/rancher",
       "description": "Complete container management platform",
       "programmingLanguage": "Go",
-      "stars": 26500,
+      "stars": 26504,
       "forks": 3271,
-      "starsInPeriod": 58
+      "starsInPeriod": 29
     },
     {
       "rank": 20,
@@ -204,9 +204,9 @@
       "url": "https://github.com/pulumi/pulumi",
       "description": "Pulumi - Infrastructure as Code in any programming language 🚀",
       "programmingLanguage": "Go",
-      "stars": 26058,
-      "forks": 1561,
-      "starsInPeriod": 55
+      "stars": 26055,
+      "forks": 1562,
+      "starsInPeriod": 25
     },
     {
       "rank": 21,
@@ -214,9 +214,9 @@
       "url": "https://github.com/traefik/traefik",
       "description": "The Cloud Native Application Proxy",
       "programmingLanguage": "Go",
-      "stars": 66238,
-      "forks": 6447,
-      "starsInPeriod": 177
+      "stars": 66250,
+      "forks": 6446,
+      "starsInPeriod": 147
     }
   ]
 }
