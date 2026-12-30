@@ -4,109 +4,149 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "observedAt": "2026-12-30T06:20:58Z",
+  "observedAt": "2026-12-30T23:45:36Z",
   "status": "complete",
   "issues": [],
   "items": [
     {
       "rank": 1,
-      "fullName": "thisnick/agent-wechat",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "programmingLanguage": "Rust",
-      "stars": 5440,
-      "forks": 2218,
-      "starsInPeriod": 1877
-    },
-    {
-      "rank": 2,
       "fullName": "pbakaus/impeccable",
       "url": "https://github.com/pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "programmingLanguage": "Rust",
-      "stars": 133260,
-      "forks": 8163,
-      "starsInPeriod": 561
+      "stars": 133968,
+      "forks": 8202,
+      "starsInPeriod": 1077
+    },
+    {
+      "rank": 2,
+      "fullName": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Paused. Updates: thisnick.me/updates",
+      "programmingLanguage": "HTML",
+      "stars": 5774,
+      "forks": 2331,
+      "starsInPeriod": 978
     },
     {
       "rank": 3,
-      "fullName": "harry0703/MangoDisk",
-      "url": "https://github.com/harry0703/MangoDisk",
-      "description": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.",
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "programmingLanguage": "Rust",
-      "stars": 8077,
-      "forks": 540,
-      "starsInPeriod": 155
+      "stars": 5810,
+      "forks": 450,
+      "starsInPeriod": 1217
     },
     {
       "rank": 4,
-      "fullName": "physicsdolphin/nv-uefi-unlocker",
-      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "fullName": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
       "programmingLanguage": "Rust",
-      "stars": 4752,
-      "forks": 399,
-      "starsInPeriod": 541
+      "stars": 8462,
+      "forks": 353,
+      "starsInPeriod": 246
     },
     {
       "rank": 5,
-      "fullName": "t8y2/dbx",
-      "url": "https://github.com/t8y2/dbx",
-      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+      "fullName": "zerx-lab/FluxDown",
+      "url": "https://github.com/zerx-lab/FluxDown",
+      "description": "Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。",
       "programmingLanguage": "Rust",
-      "stars": 35094,
-      "forks": 3153,
-      "starsInPeriod": 186
+      "stars": 7196,
+      "forks": 389,
+      "starsInPeriod": 139
     },
     {
       "rank": 6,
+      "fullName": "ai-dynamo/dynamo",
+      "url": "https://github.com/ai-dynamo/dynamo",
+      "description": "A Datacenter Scale Distributed Inference Serving Framework",
+      "programmingLanguage": "Rust",
+      "stars": 8801,
+      "forks": 2101,
+      "starsInPeriod": 8
+    },
+    {
+      "rank": 7,
       "fullName": "flectar/mail",
       "url": "https://github.com/flectar/mail",
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "programmingLanguage": "Rust",
-      "stars": 6025,
-      "forks": 386,
-      "starsInPeriod": 187
-    },
-    {
-      "rank": 7,
-      "fullName": "zalify/offdesk",
-      "url": "https://github.com/zalify/offdesk",
-      "description": "Run a team of AI Agents on your own computers. Self-hosted, with Claude Code, Codex and Antigravity.",
-      "programmingLanguage": "Rust",
-      "stars": 654,
-      "forks": 188,
-      "starsInPeriod": 94
+      "stars": 6119,
+      "forks": 393,
+      "starsInPeriod": 137
     },
     {
       "rank": 8,
-      "fullName": "herdrdev/herdr-app",
-      "url": "https://github.com/herdrdev/herdr-app",
-      "description": "herdr desktop app",
+      "fullName": "jub0t/Concat",
+      "url": "https://github.com/jub0t/Concat",
+      "description": "The open-source CapCut alternative (with MCP).",
       "programmingLanguage": "Rust",
-      "stars": 4468,
-      "forks": 1117,
-      "starsInPeriod": 29
+      "stars": 30800,
+      "forks": 3759,
+      "starsInPeriod": 302
     },
     {
       "rank": 9,
-      "fullName": "AprilNEA/OpenLogi",
-      "url": "https://github.com/AprilNEA/OpenLogi",
-      "description": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
+      "fullName": "GyulyVGC/sniffnet",
+      "url": "https://github.com/GyulyVGC/sniffnet",
+      "description": "Comfortably monitor your network traffic 🕵️‍♂️",
       "programmingLanguage": "Rust",
-      "stars": 28049,
-      "forks": 1160,
-      "starsInPeriod": 114
+      "stars": 44461,
+      "forks": 2015,
+      "starsInPeriod": 70
     },
     {
       "rank": 10,
-      "fullName": "akitaonrails/ai-memory",
-      "url": "https://github.com/akitaonrails/ai-memory",
-      "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
+      "fullName": "t8y2/dbx",
+      "url": "https://github.com/t8y2/dbx",
+      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "programmingLanguage": "Rust",
-      "stars": 17442,
-      "forks": 1399,
-      "starsInPeriod": 35
+      "stars": 35288,
+      "forks": 3162,
+      "starsInPeriod": 249
+    },
+    {
+      "rank": 11,
+      "fullName": "thtbee/nectarlink",
+      "url": "https://github.com/thtbee/nectarlink",
+      "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
+      "programmingLanguage": "Rust",
+      "stars": 11441,
+      "forks": 885,
+      "starsInPeriod": 137
+    },
+    {
+      "rank": 12,
+      "fullName": "DayuanJiang/PecoFence",
+      "url": "https://github.com/DayuanJiang/PecoFence",
+      "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
+      "programmingLanguage": "Rust",
+      "stars": 2618,
+      "forks": 156,
+      "starsInPeriod": 122
+    },
+    {
+      "rank": 13,
+      "fullName": "longbridge/nsh",
+      "url": "https://github.com/longbridge/nsh",
+      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "programmingLanguage": "Rust",
+      "stars": 6059,
+      "forks": 534,
+      "starsInPeriod": 140
+    },
+    {
+      "rank": 14,
+      "fullName": "huanfeng/WindInput",
+      "url": "https://github.com/huanfeng/WindInput",
+      "description": "清风输入法 | 轻量、快速、可定制的开源中文输入法，专为五笔和码表输入方案设计，支持全拼/双拼（Windows / macOS / Linux）",
+      "programmingLanguage": "Rust",
+      "stars": 2253,
+      "forks": 150,
+      "starsInPeriod": 86
     }
   ]
 }

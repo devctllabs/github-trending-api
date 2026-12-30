@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "all",
   "sourceUrl": "https://github.com/trending?since=weekly",
-  "observedAt": "2026-12-30T06:20:42Z",
+  "observedAt": "2026-12-30T23:45:20Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,19 +14,19 @@
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "programmingLanguage": "Python",
-      "stars": 24088,
-      "forks": 3108,
+      "stars": 24556,
+      "forks": 3162,
       "starsInPeriod": 7285
     },
     {
       "rank": 2,
-      "fullName": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "fullName": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "programmingLanguage": "Python",
-      "stars": 14631,
-      "forks": 1315,
-      "starsInPeriod": 7007
+      "stars": 14731,
+      "forks": 1188,
+      "starsInPeriod": 5225
     },
     {
       "rank": 3,
@@ -34,159 +34,109 @@
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "programmingLanguage": "Python",
-      "stars": 15567,
-      "forks": 1451,
+      "stars": 16080,
+      "forks": 1491,
       "starsInPeriod": 8120
     },
     {
       "rank": 4,
-      "fullName": "0x0funky/agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "fullName": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "programmingLanguage": "Python",
-      "stars": 13636,
-      "forks": 1108,
-      "starsInPeriod": 5225
+      "stars": 14958,
+      "forks": 1362,
+      "starsInPeriod": 7007
     },
     {
       "rank": 5,
-      "fullName": "hacksider/Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
-      "programmingLanguage": "Python",
-      "stars": 103311,
-      "forks": 14970,
-      "starsInPeriod": 2906
-    },
-    {
-      "rank": 6,
-      "fullName": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "programmingLanguage": "TypeScript",
-      "stars": 15925,
-      "forks": 1020,
-      "starsInPeriod": 5743
-    },
-    {
-      "rank": 7,
-      "fullName": "google/GNM",
-      "url": "https://github.com/google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "programmingLanguage": "Python",
-      "stars": 11468,
-      "forks": 1057,
-      "starsInPeriod": 3589
-    },
-    {
-      "rank": 8,
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "programmingLanguage": "Python",
-      "stars": 176017,
-      "forks": 18204,
+      "stars": 176614,
+      "forks": 18249,
       "starsInPeriod": 8920
     },
     {
-      "rank": 9,
-      "fullName": "mlflow/mlflow",
-      "url": "https://github.com/mlflow/mlflow",
-      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "programmingLanguage": "Python",
-      "stars": 30887,
-      "forks": 6870,
-      "starsInPeriod": 1505
-    },
-    {
-      "rank": 10,
-      "fullName": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "programmingLanguage": "Rust",
-      "stars": 15383,
-      "forks": 1117,
-      "starsInPeriod": 2379
-    },
-    {
-      "rank": 11,
+      "rank": 6,
       "fullName": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "programmingLanguage": "Python",
-      "stars": 130656,
-      "forks": 11721,
+      "stars": 131233,
+      "forks": 11767,
       "starsInPeriod": 6938
     },
     {
-      "rank": 12,
-      "fullName": "Gamer92000/echo-dot-assist",
-      "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "programmingLanguage": "C",
-      "stars": 4584,
-      "forks": 413,
-      "starsInPeriod": 1641
-    },
-    {
-      "rank": 13,
-      "fullName": "sergebulaev/linkedin-skills",
-      "url": "https://github.com/sergebulaev/linkedin-skills",
-      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "programmingLanguage": "Python",
-      "stars": 9459,
-      "forks": 1217,
-      "starsInPeriod": 2594
-    },
-    {
-      "rank": 14,
-      "fullName": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "programmingLanguage": "Python",
-      "stars": 44906,
-      "forks": 6999,
-      "starsInPeriod": 2686
-    },
-    {
-      "rank": 15,
-      "fullName": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "programmingLanguage": "Python",
-      "stars": 30824,
-      "forks": 5422,
-      "starsInPeriod": 7201
-    },
-    {
-      "rank": 16,
-      "fullName": "anthropics/sandbox-runtime",
-      "url": "https://github.com/anthropics/sandbox-runtime",
-      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-      "programmingLanguage": "TypeScript",
-      "stars": 8778,
-      "forks": 782,
-      "starsInPeriod": 1075
-    },
-    {
-      "rank": 17,
-      "fullName": "google/or-tools",
-      "url": "https://github.com/google/or-tools",
-      "description": "Google's Operations Research tools:",
-      "programmingLanguage": "C++",
-      "stars": 16927,
-      "forks": 2812,
-      "starsInPeriod": 2132
-    },
-    {
-      "rank": 18,
+      "rank": 7,
       "fullName": "opendatalab/MinerU",
       "url": "https://github.com/opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "programmingLanguage": "Python",
-      "stars": 89147,
-      "forks": 7203,
+      "stars": 89684,
+      "forks": 7226,
       "starsInPeriod": 3455
+    },
+    {
+      "rank": 8,
+      "fullName": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "programmingLanguage": "Python",
+      "stars": 9605,
+      "forks": 1230,
+      "starsInPeriod": 2594
+    },
+    {
+      "rank": 9,
+      "fullName": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "programmingLanguage": "Python",
+      "stars": 103545,
+      "forks": 14990,
+      "starsInPeriod": 2906
+    },
+    {
+      "rank": 10,
+      "fullName": "anhao/ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "programmingLanguage": "TypeScript",
+      "stars": 13369,
+      "forks": 3393,
+      "starsInPeriod": 2195
+    },
+    {
+      "rank": 11,
+      "fullName": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "programmingLanguage": "C",
+      "stars": 4696,
+      "forks": 422,
+      "starsInPeriod": 1641
+    },
+    {
+      "rank": 12,
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "programmingLanguage": "Python",
+      "stars": 32033,
+      "forks": 5633,
+      "starsInPeriod": 7201
+    },
+    {
+      "rank": 13,
+      "fullName": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "programmingLanguage": "TypeScript",
+      "stars": 16354,
+      "forks": 1052,
+      "starsInPeriod": 5743
     }
   ]
 }

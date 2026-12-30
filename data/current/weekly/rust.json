@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust?since=weekly",
-  "observedAt": "2026-12-30T06:21:02Z",
+  "observedAt": "2026-12-30T23:45:39Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "programmingLanguage": "Rust",
-      "stars": 15383,
-      "forks": 1117,
+      "stars": 15453,
+      "forks": 1120,
       "starsInPeriod": 2379
     },
     {
@@ -24,7 +24,7 @@
       "url": "https://github.com/pydantic/monty",
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "programmingLanguage": "Rust",
-      "stars": 10513,
+      "stars": 10527,
       "forks": 633,
       "starsInPeriod": 1132
     },
@@ -34,129 +34,69 @@
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "programmingLanguage": "Rust",
-      "stars": 44175,
-      "forks": 1407,
+      "stars": 45302,
+      "forks": 1436,
       "starsInPeriod": 10896
     },
     {
       "rank": 4,
-      "fullName": "rust-lang/rust",
-      "url": "https://github.com/rust-lang/rust",
-      "description": "Empowering everyone to build reliable and efficient software.",
-      "programmingLanguage": "Rust",
-      "stars": 122494,
-      "forks": 16271,
-      "starsInPeriod": 702
-    },
-    {
-      "rank": 5,
-      "fullName": "nautechsystems/nautilus_trader",
-      "url": "https://github.com/nautechsystems/nautilus_trader",
-      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
-      "programmingLanguage": "Rust",
-      "stars": 32981,
-      "forks": 4601,
-      "starsInPeriod": 432
-    },
-    {
-      "rank": 6,
-      "fullName": "thisnick/agent-wechat",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "programmingLanguage": "Rust",
-      "stars": 5440,
-      "forks": 2218,
-      "starsInPeriod": 4352
-    },
-    {
-      "rank": 7,
       "fullName": "qarmin/czkawka",
       "url": "https://github.com/qarmin/czkawka",
       "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
       "programmingLanguage": "Rust",
-      "stars": 36842,
-      "forks": 1346,
+      "stars": 36883,
+      "forks": 1348,
       "starsInPeriod": 364
     },
     {
-      "rank": 8,
-      "fullName": "NVIDIA/cuda-rust",
-      "url": "https://github.com/NVIDIA/cuda-rust",
-      "description": "NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.",
+      "rank": 5,
+      "fullName": "alphaXiv/OpenResearch",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "description": "Turn your coding agents into research agents",
       "programmingLanguage": "Rust",
-      "stars": 4502,
-      "forks": 438,
-      "starsInPeriod": 100
+      "stars": 9680,
+      "forks": 719,
+      "starsInPeriod": 621
     },
     {
-      "rank": 9,
+      "rank": 6,
+      "fullName": "nautechsystems/nautilus_trader",
+      "url": "https://github.com/nautechsystems/nautilus_trader",
+      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
+      "programmingLanguage": "Rust",
+      "stars": 33008,
+      "forks": 4612,
+      "starsInPeriod": 432
+    },
+    {
+      "rank": 7,
       "fullName": "opengeos/RustGIS",
       "url": "https://github.com/opengeos/RustGIS",
       "description": "A fast, free and open-source GIS in pure Rust.",
       "programmingLanguage": "Rust",
-      "stars": 3812,
-      "forks": 584,
+      "stars": 3832,
+      "forks": 588,
       "starsInPeriod": 374
     },
     {
-      "rank": 10,
-      "fullName": "pnpm/pnpm",
-      "url": "https://github.com/pnpm/pnpm",
-      "description": "Fast, disk space efficient package manager",
-      "programmingLanguage": "Rust",
-      "stars": 37391,
-      "forks": 2074,
-      "starsInPeriod": 85
+      "rank": 8,
+      "fullName": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Paused. Updates: thisnick.me/updates",
+      "programmingLanguage": "HTML",
+      "stars": 5774,
+      "forks": 2331,
+      "starsInPeriod": 4352
     },
     {
-      "rank": 11,
-      "fullName": "anomalyco/rune",
-      "url": "https://github.com/anomalyco/rune",
-      "description": "Rune: Native UI framework",
+      "rank": 9,
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "programmingLanguage": "Rust",
-      "stars": 15387,
-      "forks": 733,
-      "starsInPeriod": 1424
-    },
-    {
-      "rank": 12,
-      "fullName": "ruvnet/RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "programmingLanguage": "Rust",
-      "stars": 110837,
-      "forks": 14261,
-      "starsInPeriod": 1485
-    },
-    {
-      "rank": 13,
-      "fullName": "oven-sh/bun",
-      "url": "https://github.com/oven-sh/bun",
-      "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
-      "programmingLanguage": "Rust",
-      "stars": 97656,
-      "forks": 5306,
-      "starsInPeriod": 268
-    },
-    {
-      "rank": 14,
-      "fullName": "influxdata/influxdb",
-      "url": "https://github.com/influxdata/influxdb",
-      "description": "Scalable datastore for metrics, events, and real-time analytics",
-      "programmingLanguage": "Rust",
-      "stars": 31924,
-      "forks": 3780,
-      "starsInPeriod": 33
-    },
-    {
-      "rank": 15,
-      "fullName": "servo/servo",
-      "url": "https://github.com/servo/servo",
-      "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
-      "programmingLanguage": "Rust",
-      "stars": 39276,
-      "forks": 4024,
-      "starsInPeriod": 188
+      "stars": 5810,
+      "forks": 450,
+      "starsInPeriod": 1667
     }
   ]
 }
