@@ -4,181 +4,121 @@
     <title>GitHub Trending — daily — rust</title>
     <link>https://github.com/trending/rust</link>
     <description>GitHub Trending — daily — rust</description>
-    <lastBuildDate>Thu, 31 Dec 2026 06:16:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:39:59 GMT</lastBuildDate>
     <ght:schemaVersion>1</ght:schemaVersion>
     <ght:kind>snapshot</ght:kind>
     <ght:period>daily</ght:period>
     <ght:language>rust</ght:language>
-    <ght:observedAt>2026-12-31T06:16:51Z</ght:observedAt>
+    <ght:observedAt>2026-12-31T14:39:59Z</ght:observedAt>
     <ght:status>complete</ght:status>
     <ght:issues />
-    <item>
-      <title>pbakaus/impeccable</title>
-      <link>https://github.com/pbakaus/impeccable</link>
-      <description>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</description>
-      <guid isPermaLink="true">https://github.com/pbakaus/impeccable</guid>
-      <pubDate>Thu, 31 Dec 2026 06:16:51 GMT</pubDate>
-      <ght:rank>1</ght:rank>
-      <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>134241</ght:stars>
-      <ght:forks>8209</ght:forks>
-      <ght:starsInPeriod>1065</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>thisnick/agent-wechat</title>
-      <link>https://github.com/thisnick/agent-wechat</link>
-      <description>Paused. Updates: thisnick.me/updates</description>
-      <guid isPermaLink="true">https://github.com/thisnick/agent-wechat</guid>
-      <pubDate>Thu, 31 Dec 2026 06:16:51 GMT</pubDate>
-      <ght:rank>2</ght:rank>
-      <ght:programmingLanguage>HTML</ght:programmingLanguage>
-      <ght:stars>5808</ght:stars>
-      <ght:forks>2352</ght:forks>
-      <ght:starsInPeriod>1024</ght:starsInPeriod>
-    </item>
     <item>
       <title>physicsdolphin/nv-uefi-unlocker</title>
       <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
       <description>UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.</description>
       <guid isPermaLink="true">https://github.com/physicsdolphin/nv-uefi-unlocker</guid>
-      <pubDate>Thu, 31 Dec 2026 06:16:51 GMT</pubDate>
+      <pubDate>Thu, 31 Dec 2026 14:39:59 GMT</pubDate>
+      <ght:rank>1</ght:rank>
+      <ght:programmingLanguage>Rust</ght:programmingLanguage>
+      <ght:stars>7152</ght:stars>
+      <ght:forks>513</ght:forks>
+      <ght:starsInPeriod>1777</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>LadybirdBrowser/ladybird</title>
+      <link>https://github.com/LadybirdBrowser/ladybird</link>
+      <description>Truly independent web browser</description>
+      <guid isPermaLink="true">https://github.com/LadybirdBrowser/ladybird</guid>
+      <pubDate>Thu, 31 Dec 2026 14:39:59 GMT</pubDate>
+      <ght:rank>2</ght:rank>
+      <ght:programmingLanguage>Rust</ght:programmingLanguage>
+      <ght:stars>73282</ght:stars>
+      <ght:forks>3545</ght:forks>
+      <ght:starsInPeriod>265</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>pbakaus/impeccable</title>
+      <link>https://github.com/pbakaus/impeccable</link>
+      <description>The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</description>
+      <guid isPermaLink="true">https://github.com/pbakaus/impeccable</guid>
+      <pubDate>Thu, 31 Dec 2026 14:39:59 GMT</pubDate>
       <ght:rank>3</ght:rank>
       <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>6364</ght:stars>
-      <ght:forks>481</ght:forks>
-      <ght:starsInPeriod>1170</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>dmtrKovalenko/fframes</title>
-      <link>https://github.com/dmtrKovalenko/fframes</link>
-      <description>programmatic video rendering framework that is actually fast</description>
-      <guid isPermaLink="true">https://github.com/dmtrKovalenko/fframes</guid>
-      <pubDate>Thu, 31 Dec 2026 06:16:51 GMT</pubDate>
-      <ght:rank>4</ght:rank>
-      <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>8597</ght:stars>
-      <ght:forks>359</ght:forks>
-      <ght:starsInPeriod>248</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>zerx-lab/FluxDown</title>
-      <link>https://github.com/zerx-lab/FluxDown</link>
-      <description>Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。</description>
-      <guid isPermaLink="true">https://github.com/zerx-lab/FluxDown</guid>
-      <pubDate>Thu, 31 Dec 2026 06:16:51 GMT</pubDate>
-      <ght:rank>5</ght:rank>
-      <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>7226</ght:stars>
-      <ght:forks>388</ght:forks>
-      <ght:starsInPeriod>119</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>ai-dynamo/dynamo</title>
-      <link>https://github.com/ai-dynamo/dynamo</link>
-      <description>A Datacenter Scale Distributed Inference Serving Framework</description>
-      <guid isPermaLink="true">https://github.com/ai-dynamo/dynamo</guid>
-      <pubDate>Thu, 31 Dec 2026 06:16:51 GMT</pubDate>
-      <ght:rank>6</ght:rank>
-      <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>8804</ght:stars>
-      <ght:forks>2102</ght:forks>
-      <ght:starsInPeriod>10</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>flectar/mail</title>
-      <link>https://github.com/flectar/mail</link>
-      <description>Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.</description>
-      <guid isPermaLink="true">https://github.com/flectar/mail</guid>
-      <pubDate>Thu, 31 Dec 2026 06:16:51 GMT</pubDate>
-      <ght:rank>7</ght:rank>
-      <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>6139</ght:stars>
-      <ght:forks>395</ght:forks>
-      <ght:starsInPeriod>139</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>jub0t/Concat</title>
-      <link>https://github.com/jub0t/Concat</link>
-      <description>The open-source CapCut alternative (with MCP).</description>
-      <guid isPermaLink="true">https://github.com/jub0t/Concat</guid>
-      <pubDate>Thu, 31 Dec 2026 06:16:51 GMT</pubDate>
-      <ght:rank>8</ght:rank>
-      <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>30912</ght:stars>
-      <ght:forks>3773</ght:forks>
-      <ght:starsInPeriod>308</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>GyulyVGC/sniffnet</title>
-      <link>https://github.com/GyulyVGC/sniffnet</link>
-      <description>Comfortably monitor your network traffic 🕵️‍♂️</description>
-      <guid isPermaLink="true">https://github.com/GyulyVGC/sniffnet</guid>
-      <pubDate>Thu, 31 Dec 2026 06:16:51 GMT</pubDate>
-      <ght:rank>9</ght:rank>
-      <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>44485</ght:stars>
-      <ght:forks>2016</ght:forks>
-      <ght:starsInPeriod>70</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>t8y2/dbx</title>
-      <link>https://github.com/t8y2/dbx</link>
-      <description>lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。</description>
-      <guid isPermaLink="true">https://github.com/t8y2/dbx</guid>
-      <pubDate>Thu, 31 Dec 2026 06:16:51 GMT</pubDate>
-      <ght:rank>10</ght:rank>
-      <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>35411</ght:stars>
-      <ght:forks>3175</ght:forks>
-      <ght:starsInPeriod>254</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>thtbee/nectarlink</title>
-      <link>https://github.com/thtbee/nectarlink</link>
-      <description>Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.</description>
-      <guid isPermaLink="true">https://github.com/thtbee/nectarlink</guid>
-      <pubDate>Thu, 31 Dec 2026 06:16:51 GMT</pubDate>
-      <ght:rank>11</ght:rank>
-      <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>11479</ght:stars>
-      <ght:forks>886</ght:forks>
-      <ght:starsInPeriod>144</ght:starsInPeriod>
-    </item>
-    <item>
-      <title>DayuanJiang/PecoFence</title>
-      <link>https://github.com/DayuanJiang/PecoFence</link>
-      <description>A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.</description>
-      <guid isPermaLink="true">https://github.com/DayuanJiang/PecoFence</guid>
-      <pubDate>Thu, 31 Dec 2026 06:16:51 GMT</pubDate>
-      <ght:rank>12</ght:rank>
-      <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>2666</ght:stars>
-      <ght:forks>158</ght:forks>
-      <ght:starsInPeriod>117</ght:starsInPeriod>
+      <ght:stars>134503</ght:stars>
+      <ght:forks>8234</ght:forks>
+      <ght:starsInPeriod>980</ght:starsInPeriod>
     </item>
     <item>
       <title>longbridge/nsh</title>
       <link>https://github.com/longbridge/nsh</link>
       <description>Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.</description>
       <guid isPermaLink="true">https://github.com/longbridge/nsh</guid>
-      <pubDate>Thu, 31 Dec 2026 06:16:51 GMT</pubDate>
-      <ght:rank>13</ght:rank>
+      <pubDate>Thu, 31 Dec 2026 14:39:59 GMT</pubDate>
+      <ght:rank>4</ght:rank>
       <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>6090</ght:stars>
-      <ght:forks>536</ght:forks>
-      <ght:starsInPeriod>131</ght:starsInPeriod>
+      <ght:stars>6135</ght:stars>
+      <ght:forks>537</ght:forks>
+      <ght:starsInPeriod>96</ght:starsInPeriod>
     </item>
     <item>
-      <title>huanfeng/WindInput</title>
-      <link>https://github.com/huanfeng/WindInput</link>
-      <description>清风输入法 | 轻量、快速、可定制的开源中文输入法，专为五笔和码表输入方案设计，支持全拼/双拼（Windows / macOS / Linux）</description>
-      <guid isPermaLink="true">https://github.com/huanfeng/WindInput</guid>
-      <pubDate>Thu, 31 Dec 2026 06:16:51 GMT</pubDate>
-      <ght:rank>14</ght:rank>
+      <title>jub0t/Concat</title>
+      <link>https://github.com/jub0t/Concat</link>
+      <description>The open-source CapCut alternative (with MCP).</description>
+      <guid isPermaLink="true">https://github.com/jub0t/Concat</guid>
+      <pubDate>Thu, 31 Dec 2026 14:39:59 GMT</pubDate>
+      <ght:rank>5</ght:rank>
       <ght:programmingLanguage>Rust</ght:programmingLanguage>
-      <ght:stars>2268</ght:stars>
-      <ght:forks>150</ght:forks>
-      <ght:starsInPeriod>86</ght:starsInPeriod>
+      <ght:stars>31051</ght:stars>
+      <ght:forks>3784</ght:forks>
+      <ght:starsInPeriod>425</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>thtbee/nectarlink</title>
+      <link>https://github.com/thtbee/nectarlink</link>
+      <description>Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.</description>
+      <guid isPermaLink="true">https://github.com/thtbee/nectarlink</guid>
+      <pubDate>Thu, 31 Dec 2026 14:39:59 GMT</pubDate>
+      <ght:rank>6</ght:rank>
+      <ght:programmingLanguage>Rust</ght:programmingLanguage>
+      <ght:stars>11529</ght:stars>
+      <ght:forks>888</ght:forks>
+      <ght:starsInPeriod>128</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>dmtrKovalenko/fframes</title>
+      <link>https://github.com/dmtrKovalenko/fframes</link>
+      <description>programmatic video rendering framework that is actually fast</description>
+      <guid isPermaLink="true">https://github.com/dmtrKovalenko/fframes</guid>
+      <pubDate>Thu, 31 Dec 2026 14:39:59 GMT</pubDate>
+      <ght:rank>7</ght:rank>
+      <ght:programmingLanguage>Rust</ght:programmingLanguage>
+      <ght:stars>8624</ght:stars>
+      <ght:forks>360</ght:forks>
+      <ght:starsInPeriod>220</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>harry0703/MangoDisk</title>
+      <link>https://github.com/harry0703/MangoDisk</link>
+      <description>Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.</description>
+      <guid isPermaLink="true">https://github.com/harry0703/MangoDisk</guid>
+      <pubDate>Thu, 31 Dec 2026 14:39:59 GMT</pubDate>
+      <ght:rank>8</ght:rank>
+      <ght:programmingLanguage>Rust</ght:programmingLanguage>
+      <ght:stars>8290</ght:stars>
+      <ght:forks>547</ght:forks>
+      <ght:starsInPeriod>163</ght:starsInPeriod>
+    </item>
+    <item>
+      <title>storytold/gridcraft</title>
+      <link>https://github.com/storytold/gridcraft</link>
+      <description>GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft.</description>
+      <guid isPermaLink="true">https://github.com/storytold/gridcraft</guid>
+      <pubDate>Thu, 31 Dec 2026 14:39:59 GMT</pubDate>
+      <ght:rank>9</ght:rank>
+      <ght:programmingLanguage>Rust</ght:programmingLanguage>
+      <ght:stars>8520</ght:stars>
+      <ght:forks>3899</ght:forks>
+      <ght:starsInPeriod>34</ght:starsInPeriod>
     </item>
   </channel>
 </rss>

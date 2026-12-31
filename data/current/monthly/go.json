@@ -4,7 +4,7 @@
   "period": "monthly",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go?since=monthly",
-  "observedAt": "2026-12-31T06:17:07Z",
+  "observedAt": "2026-12-31T14:40:16Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "programmingLanguage": "Go",
-      "stars": 60127,
-      "forks": 21644,
+      "stars": 60608,
+      "forks": 21860,
       "starsInPeriod": 34314
     },
     {
@@ -24,29 +24,29 @@
       "url": "https://github.com/traefik/traefik",
       "description": "The Cloud Native Application Proxy",
       "programmingLanguage": "Go",
-      "stars": 66274,
+      "stars": 66279,
       "forks": 6446,
       "starsInPeriod": 769
     },
     {
       "rank": 3,
+      "fullName": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "programmingLanguage": "Go",
+      "stars": 97440,
+      "forks": 11949,
+      "starsInPeriod": 2458
+    },
+    {
+      "rank": 4,
       "fullName": "avelino/awesome-go",
       "url": "https://github.com/avelino/awesome-go",
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "programmingLanguage": "Go",
-      "stars": 203021,
-      "forks": 13922,
+      "stars": 203097,
+      "forks": 13924,
       "starsInPeriod": 6827
-    },
-    {
-      "rank": 4,
-      "fullName": "tailscale/tailscale",
-      "url": "https://github.com/tailscale/tailscale",
-      "description": "The easiest, most secure way to use WireGuard and 2FA.",
-      "programmingLanguage": "Go",
-      "stars": 42104,
-      "forks": 3807,
-      "starsInPeriod": 2539
     },
     {
       "rank": 5,
@@ -54,39 +54,39 @@
       "url": "https://github.com/gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
       "programmingLanguage": "Go",
-      "stars": 41249,
+      "stars": 41256,
       "forks": 2231,
       "starsInPeriod": 1093
     },
     {
       "rank": 6,
-      "fullName": "infiniflow/ragflow",
-      "url": "https://github.com/infiniflow/ragflow",
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "fullName": "tailscale/tailscale",
+      "url": "https://github.com/tailscale/tailscale",
+      "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "programmingLanguage": "Go",
-      "stars": 97347,
-      "forks": 11925,
-      "starsInPeriod": 2458
+      "stars": 42136,
+      "forks": 3810,
+      "starsInPeriod": 2539
     },
     {
       "rank": 7,
-      "fullName": "multica-ai/multica",
-      "url": "https://github.com/multica-ai/multica",
-      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+      "fullName": "HuskerMinion/techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "programmingLanguage": "Go",
-      "stars": 62525,
-      "forks": 8209,
-      "starsInPeriod": 4347
+      "stars": 2550,
+      "forks": 303,
+      "starsInPeriod": 1617
     },
     {
       "rank": 8,
-      "fullName": "FiloSottile/age",
-      "url": "https://github.com/FiloSottile/age",
-      "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
+      "fullName": "syncthing/syncthing",
+      "url": "https://github.com/syncthing/syncthing",
+      "description": "Open Source Continuous File Synchronization",
       "programmingLanguage": "Go",
-      "stars": 25184,
-      "forks": 722,
-      "starsInPeriod": 789
+      "stars": 92384,
+      "forks": 5731,
+      "starsInPeriod": 1723
     },
     {
       "rank": 9,
@@ -94,8 +94,8 @@
       "url": "https://github.com/k3s-io/k3s",
       "description": "Lightweight Kubernetes",
       "programmingLanguage": "Go",
-      "stars": 34867,
-      "forks": 2849,
+      "stars": 34868,
+      "forks": 2852,
       "starsInPeriod": 447
     },
     {
@@ -104,42 +104,52 @@
       "url": "https://github.com/grafana/grafana",
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "programmingLanguage": "Go",
-      "stars": 78653,
-      "forks": 15147,
+      "stars": 78661,
+      "forks": 15154,
       "starsInPeriod": 812
     },
     {
       "rank": 11,
-      "fullName": "syncthing/syncthing",
-      "url": "https://github.com/syncthing/syncthing",
-      "description": "Open Source Continuous File Synchronization",
+      "fullName": "FiloSottile/age",
+      "url": "https://github.com/FiloSottile/age",
+      "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
       "programmingLanguage": "Go",
-      "stars": 92364,
-      "forks": 5730,
-      "starsInPeriod": 1723
+      "stars": 25189,
+      "forks": 722,
+      "starsInPeriod": 789
     },
     {
       "rank": 12,
+      "fullName": "multica-ai/multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+      "programmingLanguage": "Go",
+      "stars": 62592,
+      "forks": 8211,
+      "starsInPeriod": 4347
+    },
+    {
+      "rank": 13,
       "fullName": "aquasecurity/trivy",
       "url": "https://github.com/aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "programmingLanguage": "Go",
-      "stars": 41519,
-      "forks": 1155,
+      "stars": 41523,
+      "forks": 1154,
       "starsInPeriod": 1726
     },
     {
-      "rank": 13,
-      "fullName": "rclone/rclone",
-      "url": "https://github.com/rclone/rclone",
-      "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
+      "rank": 14,
+      "fullName": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "programmingLanguage": "Go",
-      "stars": 62066,
-      "forks": 5980,
-      "starsInPeriod": 885
+      "stars": 192028,
+      "forks": 20037,
+      "starsInPeriod": 4270
     },
     {
-      "rank": 14,
+      "rank": 15,
       "fullName": "rancher/rancher",
       "url": "https://github.com/rancher/rancher",
       "description": "Complete container management platform",
@@ -149,74 +159,64 @@
       "starsInPeriod": 481
     },
     {
-      "rank": 15,
+      "rank": 16,
       "fullName": "RuoJi6/ARTEX",
       "url": "https://github.com/RuoJi6/ARTEX",
       "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
       "programmingLanguage": "Go",
-      "stars": 4652,
-      "forks": 2679,
+      "stars": 4688,
+      "forks": 2697,
       "starsInPeriod": 1912
     },
     {
-      "rank": 16,
+      "rank": 17,
+      "fullName": "pocket-id/pocket-id",
+      "url": "https://github.com/pocket-id/pocket-id",
+      "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
+      "programmingLanguage": "Go",
+      "stars": 11402,
+      "forks": 403,
+      "starsInPeriod": 895
+    },
+    {
+      "rank": 18,
       "fullName": "istio/istio",
       "url": "https://github.com/istio/istio",
       "description": "Connect, secure, control, and observe services.",
       "programmingLanguage": "Go",
-      "stars": 38642,
-      "forks": 8529,
+      "stars": 38641,
+      "forks": 8530,
       "starsInPeriod": 159
     },
     {
-      "rank": 17,
-      "fullName": "GopeedLab/gopeed",
-      "url": "https://github.com/GopeedLab/gopeed",
-      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
-      "programmingLanguage": "Go",
-      "stars": 30716,
-      "forks": 2012,
-      "starsInPeriod": 2678
-    },
-    {
-      "rank": 18,
-      "fullName": "juanfont/headscale",
-      "url": "https://github.com/juanfont/headscale",
-      "description": "An open source, self-hosted implementation of the Tailscale control server",
-      "programmingLanguage": "Go",
-      "stars": 47587,
-      "forks": 2705,
-      "starsInPeriod": 1448
-    },
-    {
       "rank": 19,
-      "fullName": "ollama/ollama",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "programmingLanguage": "Go",
-      "stars": 192004,
-      "forks": 20030,
-      "starsInPeriod": 4270
-    },
-    {
-      "rank": 20,
       "fullName": "etcd-io/etcd",
       "url": "https://github.com/etcd-io/etcd",
       "description": "Distributed reliable key-value store for the most critical data of a distributed system",
       "programmingLanguage": "Go",
-      "stars": 52916,
+      "stars": 52923,
       "forks": 10720,
       "starsInPeriod": 325
     },
     {
-      "rank": 21,
-      "fullName": "gohugoio/hugo",
-      "url": "https://github.com/gohugoio/hugo",
-      "description": "The world’s fastest framework for building websites.",
+      "rank": 20,
+      "fullName": "rclone/rclone",
+      "url": "https://github.com/rclone/rclone",
+      "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
       "programmingLanguage": "Go",
-      "stars": 91112,
-      "forks": 8500,
-      "starsInPeriod": 649
+      "stars": 62076,
+      "forks": 5981,
+      "starsInPeriod": 885
+    },
+    {
+      "rank": 21,
+      "fullName": "GopeedLab/gopeed",
+      "url": "https://github.com/GopeedLab/gopeed",
+      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "programmingLanguage": "Go",
+      "stars": 30732,
+      "forks": 2013,
+      "starsInPeriod": 2678
     },
     {
       "rank": 22,
@@ -224,8 +224,8 @@
       "url": "https://github.com/prometheus/prometheus",
       "description": "The Prometheus monitoring system and time series database.",
       "programmingLanguage": "Go",
-      "stars": 68564,
-      "forks": 11244,
+      "stars": 68572,
+      "forks": 11247,
       "starsInPeriod": 1061
     }
   ]

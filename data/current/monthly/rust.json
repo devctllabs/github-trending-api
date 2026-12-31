@@ -4,7 +4,7 @@
   "period": "monthly",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust?since=monthly",
-  "observedAt": "2026-12-31T06:16:57Z",
+  "observedAt": "2026-12-31T14:40:06Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "programmingLanguage": "Rust",
-      "stars": 138780,
-      "forks": 22933,
+      "stars": 138878,
+      "forks": 22947,
       "starsInPeriod": 7053
     },
     {
@@ -24,29 +24,29 @@
       "url": "https://github.com/anomalyco/rune",
       "description": "Rune: Native UI framework",
       "programmingLanguage": "Rust",
-      "stars": 15525,
-      "forks": 741,
+      "stars": 15575,
+      "forks": 745,
       "starsInPeriod": 6798
     },
     {
       "rank": 3,
-      "fullName": "ruvnet/RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "programmingLanguage": "Rust",
-      "stars": 110923,
-      "forks": 14270,
-      "starsInPeriod": 5762
-    },
-    {
-      "rank": 4,
       "fullName": "ardia-browser/ardia",
       "url": "https://github.com/ardia-browser/ardia",
       "description": "Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "programmingLanguage": "Rust",
-      "stars": 6401,
-      "forks": 823,
+      "stars": 6417,
+      "forks": 828,
       "starsInPeriod": 3099
+    },
+    {
+      "rank": 4,
+      "fullName": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "programmingLanguage": "Rust",
+      "stars": 110963,
+      "forks": 14269,
+      "starsInPeriod": 5762
     },
     {
       "rank": 5,
@@ -54,8 +54,8 @@
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
       "programmingLanguage": "Rust",
-      "stars": 19407,
-      "forks": 1533,
+      "stars": 19595,
+      "forks": 1553,
       "starsInPeriod": 6855
     },
     {
@@ -64,8 +64,8 @@
       "url": "https://github.com/longbridge/nsh",
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "programmingLanguage": "Rust",
-      "stars": 6090,
-      "forks": 536,
+      "stars": 6135,
+      "forks": 537,
       "starsInPeriod": 2430
     },
     {
@@ -74,19 +74,19 @@
       "url": "https://github.com/1jehuang/jcode",
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "programmingLanguage": "Rust",
-      "stars": 24300,
-      "forks": 2849,
+      "stars": 24305,
+      "forks": 2850,
       "starsInPeriod": 2300
     },
     {
       "rank": 8,
-      "fullName": "cube-js/cube",
-      "url": "https://github.com/cube-js/cube",
-      "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
+      "fullName": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "programmingLanguage": "Rust",
-      "stars": 21841,
-      "forks": 2283,
-      "starsInPeriod": 561
+      "stars": 42231,
+      "forks": 2798,
+      "starsInPeriod": 2823
     },
     {
       "rank": 9,
@@ -94,8 +94,8 @@
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "programmingLanguage": "Rust",
-      "stars": 45680,
-      "forks": 1448,
+      "stars": 46231,
+      "forks": 1465,
       "starsInPeriod": 42073
     },
     {
@@ -104,8 +104,8 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "programmingLanguage": "Rust",
-      "stars": 26289,
-      "forks": 2257,
+      "stars": 26353,
+      "forks": 2262,
       "starsInPeriod": 17164
     },
     {
@@ -114,8 +114,8 @@
       "url": "https://github.com/bevyengine/bevy",
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "programmingLanguage": "Rust",
-      "stars": 51021,
-      "forks": 5293,
+      "stars": 51038,
+      "forks": 5294,
       "starsInPeriod": 1025
     },
     {
@@ -124,49 +124,49 @@
       "url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only.",
       "programmingLanguage": "Rust",
-      "stars": 169216,
-      "forks": 12052,
+      "stars": 169335,
+      "forks": 12058,
       "starsInPeriod": 8239
     },
     {
       "rank": 13,
-      "fullName": "pydantic/monty",
-      "url": "https://github.com/pydantic/monty",
-      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "programmingLanguage": "Rust",
-      "stars": 10530,
-      "forks": 634,
-      "starsInPeriod": 1365
-    },
-    {
-      "rank": 14,
-      "fullName": "zed-industries/gpui",
-      "url": "https://github.com/zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "programmingLanguage": "Rust",
-      "stars": 9344,
-      "forks": 676,
-      "starsInPeriod": 6639
-    },
-    {
-      "rank": 15,
       "fullName": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "programmingLanguage": "Rust",
-      "stars": 15467,
-      "forks": 1123,
+      "stars": 15490,
+      "forks": 1124,
       "starsInPeriod": 5494
     },
     {
-      "rank": 16,
-      "fullName": "AlexsJones/llmfit",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "rank": 14,
+      "fullName": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "programmingLanguage": "Rust",
-      "stars": 42207,
-      "forks": 2794,
-      "starsInPeriod": 2823
+      "stars": 10538,
+      "forks": 635,
+      "starsInPeriod": 1365
+    },
+    {
+      "rank": 15,
+      "fullName": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "programmingLanguage": "Rust",
+      "stars": 9376,
+      "forks": 680,
+      "starsInPeriod": 6639
+    },
+    {
+      "rank": 16,
+      "fullName": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
+      "programmingLanguage": "Rust",
+      "stars": 8624,
+      "forks": 360,
+      "starsInPeriod": 5658
     }
   ]
 }

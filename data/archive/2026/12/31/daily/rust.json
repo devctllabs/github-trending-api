@@ -5,7 +5,7 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "updatedAt": "2026-12-31T06:16:51Z",
+  "updatedAt": "2026-12-31T14:39:59Z",
   "latestStatus": "complete",
   "latestIssues": [],
   "items": [
@@ -14,14 +14,28 @@
       "url": "https://github.com/pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "programmingLanguage": "Rust",
-      "stars": 134241,
-      "forks": 8209,
-      "starsInPeriod": 1065,
+      "stars": 134503,
+      "forks": 8234,
+      "starsInPeriod": 980,
+      "bestRank": 1,
+      "latestRank": 3,
+      "firstSeenAt": "2026-12-31T06:16:51Z",
+      "lastSeenAt": "2026-12-31T14:39:59Z",
+      "appearances": 2
+    },
+    {
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "programmingLanguage": "Rust",
+      "stars": 7152,
+      "forks": 513,
+      "starsInPeriod": 1777,
       "bestRank": 1,
       "latestRank": 1,
       "firstSeenAt": "2026-12-31T06:16:51Z",
-      "lastSeenAt": "2026-12-31T06:16:51Z",
-      "appearances": 1
+      "lastSeenAt": "2026-12-31T14:39:59Z",
+      "appearances": 2
     },
     {
       "fullName": "thisnick/agent-wechat",
@@ -38,17 +52,17 @@
       "appearances": 1
     },
     {
-      "fullName": "physicsdolphin/nv-uefi-unlocker",
-      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "fullName": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
       "programmingLanguage": "Rust",
-      "stars": 6364,
-      "forks": 481,
-      "starsInPeriod": 1170,
-      "bestRank": 3,
-      "latestRank": 3,
-      "firstSeenAt": "2026-12-31T06:16:51Z",
-      "lastSeenAt": "2026-12-31T06:16:51Z",
+      "stars": 73282,
+      "forks": 3545,
+      "starsInPeriod": 265,
+      "bestRank": 2,
+      "latestRank": 2,
+      "firstSeenAt": "2026-12-31T14:39:59Z",
+      "lastSeenAt": "2026-12-31T14:39:59Z",
       "appearances": 1
     },
     {
@@ -56,14 +70,42 @@
       "url": "https://github.com/dmtrKovalenko/fframes",
       "description": "programmatic video rendering framework that is actually fast",
       "programmingLanguage": "Rust",
-      "stars": 8597,
-      "forks": 359,
-      "starsInPeriod": 248,
+      "stars": 8624,
+      "forks": 360,
+      "starsInPeriod": 220,
+      "bestRank": 4,
+      "latestRank": 7,
+      "firstSeenAt": "2026-12-31T06:16:51Z",
+      "lastSeenAt": "2026-12-31T14:39:59Z",
+      "appearances": 2
+    },
+    {
+      "fullName": "longbridge/nsh",
+      "url": "https://github.com/longbridge/nsh",
+      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "programmingLanguage": "Rust",
+      "stars": 6135,
+      "forks": 537,
+      "starsInPeriod": 96,
       "bestRank": 4,
       "latestRank": 4,
       "firstSeenAt": "2026-12-31T06:16:51Z",
-      "lastSeenAt": "2026-12-31T06:16:51Z",
-      "appearances": 1
+      "lastSeenAt": "2026-12-31T14:39:59Z",
+      "appearances": 2
+    },
+    {
+      "fullName": "jub0t/Concat",
+      "url": "https://github.com/jub0t/Concat",
+      "description": "The open-source CapCut alternative (with MCP).",
+      "programmingLanguage": "Rust",
+      "stars": 31051,
+      "forks": 3784,
+      "starsInPeriod": 425,
+      "bestRank": 5,
+      "latestRank": 5,
+      "firstSeenAt": "2026-12-31T06:16:51Z",
+      "lastSeenAt": "2026-12-31T14:39:59Z",
+      "appearances": 2
     },
     {
       "fullName": "zerx-lab/FluxDown",
@@ -94,6 +136,20 @@
       "appearances": 1
     },
     {
+      "fullName": "thtbee/nectarlink",
+      "url": "https://github.com/thtbee/nectarlink",
+      "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
+      "programmingLanguage": "Rust",
+      "stars": 11529,
+      "forks": 888,
+      "starsInPeriod": 128,
+      "bestRank": 6,
+      "latestRank": 6,
+      "firstSeenAt": "2026-12-31T06:16:51Z",
+      "lastSeenAt": "2026-12-31T14:39:59Z",
+      "appearances": 2
+    },
+    {
       "fullName": "flectar/mail",
       "url": "https://github.com/flectar/mail",
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
@@ -108,17 +164,17 @@
       "appearances": 1
     },
     {
-      "fullName": "jub0t/Concat",
-      "url": "https://github.com/jub0t/Concat",
-      "description": "The open-source CapCut alternative (with MCP).",
+      "fullName": "harry0703/MangoDisk",
+      "url": "https://github.com/harry0703/MangoDisk",
+      "description": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.",
       "programmingLanguage": "Rust",
-      "stars": 30912,
-      "forks": 3773,
-      "starsInPeriod": 308,
+      "stars": 8290,
+      "forks": 547,
+      "starsInPeriod": 163,
       "bestRank": 8,
       "latestRank": 8,
-      "firstSeenAt": "2026-12-31T06:16:51Z",
-      "lastSeenAt": "2026-12-31T06:16:51Z",
+      "firstSeenAt": "2026-12-31T14:39:59Z",
+      "lastSeenAt": "2026-12-31T14:39:59Z",
       "appearances": 1
     },
     {
@@ -136,6 +192,20 @@
       "appearances": 1
     },
     {
+      "fullName": "storytold/gridcraft",
+      "url": "https://github.com/storytold/gridcraft",
+      "description": "GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft.",
+      "programmingLanguage": "Rust",
+      "stars": 8520,
+      "forks": 3899,
+      "starsInPeriod": 34,
+      "bestRank": 9,
+      "latestRank": 9,
+      "firstSeenAt": "2026-12-31T14:39:59Z",
+      "lastSeenAt": "2026-12-31T14:39:59Z",
+      "appearances": 1
+    },
+    {
       "fullName": "t8y2/dbx",
       "url": "https://github.com/t8y2/dbx",
       "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
@@ -150,20 +220,6 @@
       "appearances": 1
     },
     {
-      "fullName": "thtbee/nectarlink",
-      "url": "https://github.com/thtbee/nectarlink",
-      "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
-      "programmingLanguage": "Rust",
-      "stars": 11479,
-      "forks": 886,
-      "starsInPeriod": 144,
-      "bestRank": 11,
-      "latestRank": 11,
-      "firstSeenAt": "2026-12-31T06:16:51Z",
-      "lastSeenAt": "2026-12-31T06:16:51Z",
-      "appearances": 1
-    },
-    {
       "fullName": "DayuanJiang/PecoFence",
       "url": "https://github.com/DayuanJiang/PecoFence",
       "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
@@ -173,20 +229,6 @@
       "starsInPeriod": 117,
       "bestRank": 12,
       "latestRank": 12,
-      "firstSeenAt": "2026-12-31T06:16:51Z",
-      "lastSeenAt": "2026-12-31T06:16:51Z",
-      "appearances": 1
-    },
-    {
-      "fullName": "longbridge/nsh",
-      "url": "https://github.com/longbridge/nsh",
-      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
-      "programmingLanguage": "Rust",
-      "stars": 6090,
-      "forks": 536,
-      "starsInPeriod": 131,
-      "bestRank": 13,
-      "latestRank": 13,
       "firstSeenAt": "2026-12-31T06:16:51Z",
       "lastSeenAt": "2026-12-31T06:16:51Z",
       "appearances": 1
