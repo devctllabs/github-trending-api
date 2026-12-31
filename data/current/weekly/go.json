@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go?since=weekly",
-  "observedAt": "2026-12-30T23:45:49Z",
+  "observedAt": "2026-12-31T06:17:04Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,9 +14,9 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "programmingLanguage": "Go",
-      "stars": 62387,
-      "forks": 4853,
-      "starsInPeriod": 2568
+      "stars": 62410,
+      "forks": 4858,
+      "starsInPeriod": 2204
     },
     {
       "rank": 2,
@@ -24,9 +24,9 @@
       "url": "https://github.com/HuskerMinion/techo5",
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "programmingLanguage": "Go",
-      "stars": 2517,
-      "forks": 298,
-      "starsInPeriod": 584
+      "stars": 2532,
+      "forks": 300,
+      "starsInPeriod": 574
     },
     {
       "rank": 3,
@@ -34,9 +34,9 @@
       "url": "https://github.com/armanlife/arman-vpn-client",
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "programmingLanguage": "Go",
-      "stars": 3197,
-      "forks": 182,
-      "starsInPeriod": 1436
+      "stars": 3205,
+      "forks": 184,
+      "starsInPeriod": 1496
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
       "url": "https://github.com/margbug01/OpenBar",
       "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
       "programmingLanguage": "Go",
-      "stars": 1280,
+      "stars": 1291,
       "forks": 243,
-      "starsInPeriod": 620
+      "starsInPeriod": 646
     },
     {
       "rank": 5,
@@ -54,9 +54,9 @@
       "url": "https://github.com/infiniflow/ragflow",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "programmingLanguage": "Go",
-      "stars": 97193,
-      "forks": 11915,
-      "starsInPeriod": 1218
+      "stars": 97347,
+      "forks": 11925,
+      "starsInPeriod": 1363
     },
     {
       "rank": 6,
@@ -64,9 +64,9 @@
       "url": "https://github.com/misakano7545/workbuddy2api-panel",
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "programmingLanguage": "Go",
-      "stars": 2538,
-      "forks": 615,
-      "starsInPeriod": 318
+      "stars": 2547,
+      "forks": 616,
+      "starsInPeriod": 315
     },
     {
       "rank": 7,
@@ -74,9 +74,9 @@
       "url": "https://github.com/ethereum/go-ethereum",
       "description": "Go implementation of the Ethereum protocol",
       "programmingLanguage": "Go",
-      "stars": 51528,
-      "forks": 22101,
-      "starsInPeriod": 38
+      "stars": 51527,
+      "forks": 22103,
+      "starsInPeriod": 34
     },
     {
       "rank": 8,
@@ -84,9 +84,9 @@
       "url": "https://github.com/binwiederhier/ntfy",
       "description": "Send push notifications to your phone or desktop using PUT/POST",
       "programmingLanguage": "Go",
-      "stars": 36467,
+      "stars": 36476,
       "forks": 1861,
-      "starsInPeriod": 179
+      "starsInPeriod": 174
     },
     {
       "rank": 9,
@@ -94,9 +94,9 @@
       "url": "https://github.com/crowdsecurity/crowdsec",
       "description": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
       "programmingLanguage": "Go",
-      "stars": 16445,
+      "stars": 16455,
       "forks": 833,
-      "starsInPeriod": 159
+      "starsInPeriod": 156
     },
     {
       "rank": 10,
@@ -104,119 +104,109 @@
       "url": "https://github.com/meshery/meshery",
       "description": "Meshery, the cloud native manager",
       "programmingLanguage": "Go",
-      "stars": 12807,
-      "forks": 4737,
-      "starsInPeriod": 163
+      "stars": 12812,
+      "forks": 4739,
+      "starsInPeriod": 164
     },
     {
       "rank": 11,
-      "fullName": "Christ9038/Ydisks-Xianyu-Helper",
-      "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
-      "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
-      "programmingLanguage": "Go",
-      "stars": 3232,
-      "forks": 799,
-      "starsInPeriod": 257
-    },
-    {
-      "rank": 12,
       "fullName": "netbirdio/netbird",
       "url": "https://github.com/netbirdio/netbird",
       "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "programmingLanguage": "Go",
-      "stars": 32418,
-      "forks": 1998,
-      "starsInPeriod": 356
+      "stars": 32433,
+      "forks": 1999,
+      "starsInPeriod": 372
     },
     {
-      "rank": 13,
+      "rank": 12,
       "fullName": "danielmiessler/Fabric",
       "url": "https://github.com/danielmiessler/Fabric",
       "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
       "programmingLanguage": "Go",
-      "stars": 45047,
+      "stars": 45048,
       "forks": 4478,
-      "starsInPeriod": 73
+      "starsInPeriod": 70
     },
     {
-      "rank": 14,
+      "rank": 13,
       "fullName": "glanceapp/glance",
       "url": "https://github.com/glanceapp/glance",
       "description": "A self-hosted dashboard that puts all your feeds in one place",
       "programmingLanguage": "Go",
-      "stars": 38882,
+      "stars": 38883,
       "forks": 1598,
-      "starsInPeriod": 140
+      "starsInPeriod": 150
     },
     {
-      "rank": 15,
+      "rank": 14,
       "fullName": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "programmingLanguage": "Go",
-      "stars": 59737,
-      "forks": 21490,
-      "starsInPeriod": 8766
+      "stars": 60127,
+      "forks": 21644,
+      "starsInPeriod": 8999
     },
     {
-      "rank": 16,
+      "rank": 15,
       "fullName": "CarterPerez-dev/Cybersecurity-Projects",
       "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
       "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
       "programmingLanguage": "Go",
-      "stars": 10620,
-      "forks": 1569,
-      "starsInPeriod": 363
+      "stars": 10627,
+      "forks": 1571,
+      "starsInPeriod": 316
     },
     {
-      "rank": 17,
+      "rank": 16,
       "fullName": "kubernetes/kubernetes",
       "url": "https://github.com/kubernetes/kubernetes",
       "description": "Production-Grade Container Scheduling and Management",
       "programmingLanguage": "Go",
-      "stars": 128055,
-      "forks": 44654,
-      "starsInPeriod": 323
+      "stars": 128059,
+      "forks": 44659,
+      "starsInPeriod": 329
     },
     {
-      "rank": 18,
+      "rank": 17,
       "fullName": "superplanehq/superplane",
       "url": "https://github.com/superplanehq/superplane",
       "description": "Open source workflow engine for building your software factory.",
       "programmingLanguage": "Go",
-      "stars": 11194,
+      "stars": 11209,
       "forks": 795,
-      "starsInPeriod": 566
+      "starsInPeriod": 580
     },
     {
-      "rank": 19,
+      "rank": 18,
       "fullName": "gin-gonic/gin",
       "url": "https://github.com/gin-gonic/gin",
       "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
       "programmingLanguage": "Go",
-      "stars": 89894,
-      "forks": 8914,
-      "starsInPeriod": 118
+      "stars": 89899,
+      "forks": 8916,
+      "starsInPeriod": 115
     },
     {
-      "rank": 20,
+      "rank": 19,
       "fullName": "gastownhall/gascity",
       "url": "https://github.com/gastownhall/gascity",
       "description": "Orchestration-builder SDK for multi-agent coding workflows",
       "programmingLanguage": "Go",
-      "stars": 1749,
+      "stars": 1750,
       "forks": 529,
-      "starsInPeriod": 51
+      "starsInPeriod": 47
     },
     {
-      "rank": 21,
+      "rank": 20,
       "fullName": "strelov1/freehire",
       "url": "https://github.com/strelov1/freehire",
       "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
       "programmingLanguage": "Go",
-      "stars": 4303,
-      "forks": 455,
-      "starsInPeriod": 208
+      "stars": 4308,
+      "forks": 456,
+      "starsInPeriod": 205
     }
   ]
 }
