@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "go",
   "sourceUrl": "https://github.com/trending/go?since=weekly",
-  "observedAt": "2026-12-31T14:40:12Z",
+  "observedAt": "2026-12-31T23:35:34Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "programmingLanguage": "Go",
-      "stars": 62431,
-      "forks": 4864,
+      "stars": 62438,
+      "forks": 4869,
       "starsInPeriod": 2204
     },
     {
@@ -24,8 +24,8 @@
       "url": "https://github.com/HuskerMinion/techo5",
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "programmingLanguage": "Go",
-      "stars": 2550,
-      "forks": 303,
+      "stars": 2568,
+      "forks": 305,
       "starsInPeriod": 574
     },
     {
@@ -34,8 +34,8 @@
       "url": "https://github.com/armanlife/arman-vpn-client",
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "programmingLanguage": "Go",
-      "stars": 3238,
-      "forks": 185,
+      "stars": 3308,
+      "forks": 188,
       "starsInPeriod": 1496
     },
     {
@@ -44,8 +44,8 @@
       "url": "https://github.com/infiniflow/ragflow",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "programmingLanguage": "Go",
-      "stars": 97440,
-      "forks": 11949,
+      "stars": 97467,
+      "forks": 11954,
       "starsInPeriod": 1363
     },
     {
@@ -54,8 +54,8 @@
       "url": "https://github.com/margbug01/OpenBar",
       "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
       "programmingLanguage": "Go",
-      "stars": 1331,
-      "forks": 254,
+      "stars": 1340,
+      "forks": 261,
       "starsInPeriod": 646
     },
     {
@@ -64,8 +64,8 @@
       "url": "https://github.com/binwiederhier/ntfy",
       "description": "Send push notifications to your phone or desktop using PUT/POST",
       "programmingLanguage": "Go",
-      "stars": 36486,
-      "forks": 1863,
+      "stars": 36554,
+      "forks": 1867,
       "starsInPeriod": 174
     },
     {
@@ -74,8 +74,8 @@
       "url": "https://github.com/misakano7545/workbuddy2api-panel",
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "programmingLanguage": "Go",
-      "stars": 2564,
-      "forks": 622,
+      "stars": 2570,
+      "forks": 626,
       "starsInPeriod": 315
     },
     {
@@ -84,8 +84,8 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "programmingLanguage": "Go",
-      "stars": 60608,
-      "forks": 21860,
+      "stars": 60973,
+      "forks": 22003,
       "starsInPeriod": 8999
     },
     {
@@ -94,8 +94,8 @@
       "url": "https://github.com/meshery/meshery",
       "description": "Meshery, the cloud native manager",
       "programmingLanguage": "Go",
-      "stars": 12819,
-      "forks": 4741,
+      "stars": 12826,
+      "forks": 4747,
       "starsInPeriod": 164
     },
     {
@@ -104,7 +104,7 @@
       "url": "https://github.com/vllm-project/semantic-router",
       "description": "An open, programmable decision layer for models and compute.",
       "programmingLanguage": "Go",
-      "stars": 7069,
+      "stars": 7078,
       "forks": 1311,
       "starsInPeriod": 183
     },
@@ -114,7 +114,7 @@
       "url": "https://github.com/89luca89/distrobox",
       "description": "Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox",
       "programmingLanguage": "Go",
-      "stars": 13403,
+      "stars": 13405,
       "forks": 585,
       "starsInPeriod": 214
     },
@@ -124,8 +124,8 @@
       "url": "https://github.com/netbirdio/netbird",
       "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "programmingLanguage": "Go",
-      "stars": 32453,
-      "forks": 2002,
+      "stars": 32471,
+      "forks": 2003,
       "starsInPeriod": 372
     },
     {
@@ -134,8 +134,8 @@
       "url": "https://github.com/crowdsecurity/crowdsec",
       "description": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
       "programmingLanguage": "Go",
-      "stars": 16464,
-      "forks": 833,
+      "stars": 16474,
+      "forks": 834,
       "starsInPeriod": 156
     },
     {
@@ -144,8 +144,8 @@
       "url": "https://github.com/ethereum/go-ethereum",
       "description": "Go implementation of the Ethereum protocol",
       "programmingLanguage": "Go",
-      "stars": 51526,
-      "forks": 22102,
+      "stars": 51527,
+      "forks": 22101,
       "starsInPeriod": 34
     },
     {
@@ -154,7 +154,7 @@
       "url": "https://github.com/Silo-Server/silo-server",
       "description": "Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.",
       "programmingLanguage": "Go",
-      "stars": 1651,
+      "stars": 1669,
       "forks": 167,
       "starsInPeriod": 112
     },
@@ -164,7 +164,7 @@
       "url": "https://github.com/danielmiessler/Fabric",
       "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
       "programmingLanguage": "Go",
-      "stars": 45050,
+      "stars": 45051,
       "forks": 4479,
       "starsInPeriod": 70
     },
@@ -175,7 +175,7 @@
       "description": "Create beautiful applications using Go",
       "programmingLanguage": "Go",
       "stars": 37477,
-      "forks": 2007,
+      "forks": 2009,
       "starsInPeriod": 91
     },
     {
@@ -194,7 +194,7 @@
       "url": "https://github.com/bex-co/bex",
       "description": "The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
       "programmingLanguage": "Go",
-      "stars": 3065,
+      "stars": 3067,
       "forks": 223,
       "starsInPeriod": 918
     },
@@ -204,8 +204,8 @@
       "url": "https://github.com/kubernetes/kubernetes",
       "description": "Production-Grade Container Scheduling and Management",
       "programmingLanguage": "Go",
-      "stars": 128063,
-      "forks": 44660,
+      "stars": 128090,
+      "forks": 44664,
       "starsInPeriod": 329
     }
   ]
