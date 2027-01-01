@@ -4,7 +4,7 @@
   "period": "daily",
   "language": "rust",
   "sourceUrl": "https://github.com/trending/rust",
-  "observedAt": "2027-01-01T06:50:41Z",
+  "observedAt": "2027-01-01T19:50:34Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,89 +14,159 @@
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "programmingLanguage": "Rust",
-      "stars": 8088,
-      "forks": 567,
-      "starsInPeriod": 1774
+      "stars": 9232,
+      "forks": 626,
+      "starsInPeriod": 1568
     },
     {
       "rank": 2,
+      "fullName": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "programmingLanguage": "Rust",
+      "stars": 42394,
+      "forks": 2809,
+      "starsInPeriod": 37
+    },
+    {
+      "rank": 3,
       "fullName": "LadybirdBrowser/ladybird",
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "programmingLanguage": "Rust",
-      "stars": 73362,
-      "forks": 3548,
-      "starsInPeriod": 303
-    },
-    {
-      "rank": 3,
-      "fullName": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "programmingLanguage": "Rust",
-      "stars": 134772,
-      "forks": 8261,
-      "starsInPeriod": 937
+      "stars": 73542,
+      "forks": 3561,
+      "starsInPeriod": 168
     },
     {
       "rank": 4,
-      "fullName": "longbridge/nsh",
-      "url": "https://github.com/longbridge/nsh",
-      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "fullName": "t8y2/dbx",
+      "url": "https://github.com/t8y2/dbx",
+      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "programmingLanguage": "Rust",
-      "stars": 6192,
-      "forks": 541,
-      "starsInPeriod": 95
+      "stars": 35663,
+      "forks": 3201,
+      "starsInPeriod": 108
     },
     {
       "rank": 5,
-      "fullName": "jub0t/Concat",
-      "url": "https://github.com/jub0t/Concat",
-      "description": "The open-source CapCut alternative (with MCP).",
+      "fullName": "s1dashu/quiet-md",
+      "url": "https://github.com/s1dashu/quiet-md",
+      "description": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
       "programmingLanguage": "Rust",
-      "stars": 31209,
-      "forks": 3802,
-      "starsInPeriod": 427
+      "stars": 5414,
+      "forks": 450,
+      "starsInPeriod": 190
     },
     {
       "rank": 6,
-      "fullName": "thtbee/nectarlink",
-      "url": "https://github.com/thtbee/nectarlink",
-      "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
-      "programmingLanguage": "Rust",
-      "stars": 11616,
-      "forks": 892,
-      "starsInPeriod": 130
-    },
-    {
-      "rank": 7,
       "fullName": "dmtrKovalenko/fframes",
       "url": "https://github.com/dmtrKovalenko/fframes",
       "description": "programmatic video rendering framework that is actually fast",
       "programmingLanguage": "Rust",
-      "stars": 8813,
+      "stars": 8872,
       "forks": 366,
-      "starsInPeriod": 220
+      "starsInPeriod": 210
+    },
+    {
+      "rank": 7,
+      "fullName": "jazzenchen/agent-hud-open",
+      "url": "https://github.com/jazzenchen/agent-hud-open",
+      "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
+      "programmingLanguage": "Rust",
+      "stars": 2661,
+      "forks": 256,
+      "starsInPeriod": 179
     },
     {
       "rank": 8,
-      "fullName": "harry0703/MangoDisk",
-      "url": "https://github.com/harry0703/MangoDisk",
-      "description": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.",
+      "fullName": "FortoGraphy/prism-download-manager",
+      "url": "https://github.com/FortoGraphy/prism-download-manager",
+      "description": "Free, open-source IDM alternative for Windows, macOS and Linux, now also for Android and iPhone (beta) — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "programmingLanguage": "Rust",
-      "stars": 8348,
-      "forks": 550,
-      "starsInPeriod": 148
+      "stars": 8788,
+      "forks": 459,
+      "starsInPeriod": 225
     },
     {
       "rank": 9,
-      "fullName": "storytold/gridcraft",
-      "url": "https://github.com/storytold/gridcraft",
-      "description": "GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft.",
+      "fullName": "antithesishq/bombadil",
+      "url": "https://github.com/antithesishq/bombadil",
+      "description": "Property-based testing for web and terminal UIs",
       "programmingLanguage": "Rust",
-      "stars": 8541,
-      "forks": 3904,
-      "starsInPeriod": 31
+      "stars": 4872,
+      "forks": 167,
+      "starsInPeriod": 62
+    },
+    {
+      "rank": 10,
+      "fullName": "jub0t/Concat",
+      "url": "https://github.com/jub0t/Concat",
+      "description": "The open-source CapCut alternative (with MCP).",
+      "programmingLanguage": "Rust",
+      "stars": 31368,
+      "forks": 3816,
+      "starsInPeriod": 264
+    },
+    {
+      "rank": 11,
+      "fullName": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
+      "programmingLanguage": "Rust",
+      "stars": 20059,
+      "forks": 1623,
+      "starsInPeriod": 429
+    },
+    {
+      "rank": 12,
+      "fullName": "alphaXiv/OpenResearch",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "description": "Turn your coding agents into research agents",
+      "programmingLanguage": "Rust",
+      "stars": 9921,
+      "forks": 730,
+      "starsInPeriod": 113
+    },
+    {
+      "rank": 13,
+      "fullName": "fabio-rovai/open-ontologies",
+      "url": "https://github.com/fabio-rovai/open-ontologies",
+      "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
+      "programmingLanguage": "Rust",
+      "stars": 3710,
+      "forks": 422,
+      "starsInPeriod": 44
+    },
+    {
+      "rank": 14,
+      "fullName": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "description": "Coding agent that runs in your terminal",
+      "programmingLanguage": "Rust",
+      "stars": 140977,
+      "forks": 22351,
+      "starsInPeriod": 144
+    },
+    {
+      "rank": 15,
+      "fullName": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "programmingLanguage": "Rust",
+      "stars": 135044,
+      "forks": 8283,
+      "starsInPeriod": 444
+    },
+    {
+      "rank": 16,
+      "fullName": "AprilNEA/OpenLogi",
+      "url": "https://github.com/AprilNEA/OpenLogi",
+      "description": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
+      "programmingLanguage": "Rust",
+      "stars": 28268,
+      "forks": 1179,
+      "starsInPeriod": 78
     }
   ]
 }

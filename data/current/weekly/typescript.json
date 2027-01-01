@@ -4,7 +4,7 @@
   "period": "weekly",
   "language": "typescript",
   "sourceUrl": "https://github.com/trending/typescript?since=weekly",
-  "observedAt": "2027-01-01T06:51:13Z",
+  "observedAt": "2027-01-01T19:51:06Z",
   "status": "complete",
   "issues": [],
   "items": [
@@ -14,8 +14,8 @@
       "url": "https://github.com/anhao/ai-pose-gallery-zh",
       "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "programmingLanguage": "TypeScript",
-      "stars": 13804,
-      "forks": 3456,
+      "stars": 13981,
+      "forks": 3492,
       "starsInPeriod": 2643
     },
     {
@@ -24,29 +24,29 @@
       "url": "https://github.com/shinyobjectz/raea",
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "programmingLanguage": "TypeScript",
-      "stars": 9835,
-      "forks": 702,
+      "stars": 10219,
+      "forks": 723,
       "starsInPeriod": 2488
     },
     {
       "rank": 3,
-      "fullName": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "programmingLanguage": "TypeScript",
-      "stars": 17051,
-      "forks": 1103,
-      "starsInPeriod": 4689
-    },
-    {
-      "rank": 4,
       "fullName": "anthropics/claude-code-action",
       "url": "https://github.com/anthropics/claude-code-action",
       "description": null,
       "programmingLanguage": "TypeScript",
-      "stars": 11332,
-      "forks": 2455,
+      "stars": 11344,
+      "forks": 2456,
       "starsInPeriod": 922
+    },
+    {
+      "rank": 4,
+      "fullName": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "programmingLanguage": "TypeScript",
+      "stars": 17294,
+      "forks": 1119,
+      "starsInPeriod": 4689
     },
     {
       "rank": 5,
@@ -54,49 +54,49 @@
       "url": "https://github.com/cheaper-inference/OmniRoute",
       "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "programmingLanguage": "TypeScript",
-      "stars": 98498,
-      "forks": 15819,
+      "stars": 98771,
+      "forks": 15866,
       "starsInPeriod": 2401
     },
     {
       "rank": 6,
-      "fullName": "ccch1mneyyy/dsh-TUI",
-      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
-      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "fullName": "cloudflare/kitesurf",
+      "url": "https://github.com/cloudflare/kitesurf",
+      "description": "Kitesurf is an experimental browser engine that runs on Cloudflare Workers.",
       "programmingLanguage": "TypeScript",
-      "stars": 10007,
-      "forks": 496,
-      "starsInPeriod": 608
+      "stars": 3415,
+      "forks": 215,
+      "starsInPeriod": 432
     },
     {
       "rank": 7,
-      "fullName": "nab138/iloader",
-      "url": "https://github.com/nab138/iloader",
-      "description": "User friendly sideloader",
-      "programmingLanguage": "TypeScript",
-      "stars": 6576,
-      "forks": 517,
-      "starsInPeriod": 346
-    },
-    {
-      "rank": 8,
       "fullName": "Bennettxai/FounderOS",
       "url": "https://github.com/Bennettxai/FounderOS",
       "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
       "programmingLanguage": "TypeScript",
-      "stars": 3314,
-      "forks": 747,
+      "stars": 3461,
+      "forks": 773,
       "starsInPeriod": 982
     },
     {
-      "rank": 9,
-      "fullName": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "rank": 8,
+      "fullName": "nab138/iloader",
+      "url": "https://github.com/nab138/iloader",
+      "description": "User friendly sideloader",
       "programmingLanguage": "TypeScript",
-      "stars": 119738,
-      "forks": 19443,
-      "starsInPeriod": 8905
+      "stars": 6613,
+      "forks": 520,
+      "starsInPeriod": 346
+    },
+    {
+      "rank": 9,
+      "fullName": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "programmingLanguage": "TypeScript",
+      "stars": 34347,
+      "forks": 3660,
+      "starsInPeriod": 6279
     },
     {
       "rank": 10,
@@ -104,49 +104,39 @@
       "url": "https://github.com/heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "programmingLanguage": "TypeScript",
-      "stars": 117741,
-      "forks": 11533,
+      "stars": 118119,
+      "forks": 11598,
       "starsInPeriod": 4361
     },
     {
       "rank": 11,
+      "fullName": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "programmingLanguage": "TypeScript",
+      "stars": 9973,
+      "forks": 1502,
+      "starsInPeriod": 1063
+    },
+    {
+      "rank": 12,
       "fullName": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "programmingLanguage": "TypeScript",
-      "stars": 228673,
-      "forks": 14970,
+      "stars": 229683,
+      "forks": 15045,
       "starsInPeriod": 18267
     },
     {
-      "rank": 12,
-      "fullName": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "programmingLanguage": "TypeScript",
-      "stars": 34041,
-      "forks": 3629,
-      "starsInPeriod": 6279
-    },
-    {
       "rank": 13,
-      "fullName": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
+      "fullName": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "programmingLanguage": "TypeScript",
-      "stars": 29247,
-      "forks": 1885,
-      "starsInPeriod": 3910
-    },
-    {
-      "rank": 14,
-      "fullName": "earendil-works/pi",
-      "url": "https://github.com/earendil-works/pi",
-      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "programmingLanguage": "TypeScript",
-      "stars": 130953,
-      "forks": 17082,
-      "starsInPeriod": 1795
+      "stars": 120325,
+      "forks": 19507,
+      "starsInPeriod": 8905
     }
   ]
 }
